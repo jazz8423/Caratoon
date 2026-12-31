@@ -1,0 +1,41 @@
+{
+ "id": "SnowPilot",
+ "slug": "snow-pilot",
+ "topic": "buried in snow with no way out (cinematic pilot)",
+ "title": [
+  "WHAT IF YOU WERE",
+  "BURIED IN SNOW WITH NO WAY OUT?"
+ ],
+ "fps": 30,
+ "lead": 0,
+ "tail": 0,
+ "end": 3048,
+ "script": [
+  {
+   "beat": "PILOT",
+   "text": "A four-scene pilot of the rebuilt snow-buried episode: the drive, the buried science, the mirror, the rescue."
+  }
+ ],
+ "science": [
+  {
+   "claim": "Black ice is a thin layer of water on top of ice that removes almost all grip between tyres and the road.",
+   "working": "Studded-free rubber on wet ice has a coefficient of friction around 0.05 to 0.1, versus about 0.7 on dry asphalt. Tyre pressure and friction melt a microscopic water film (ice near 0 C), which lubricates the contact patch, so the wheel can turn freely with no tyre screech and no steering response.",
+   "source": "National Weather Service, winter driving / black ice guidance; tyre-ice friction measurements (e.g. SAE winter-tyre studies)."
+  },
+  {
+   "claim": "Deep fresh snow is one of the best natural sound blockers on Earth: tiny air pockets trap and soak up sound.",
+   "working": "Fresh snow is porous (90 to 95 percent air). Sound enters the pore network and is scattered and dissipated as heat by viscous friction and by flexing ice grains, so the sound energy is absorbed within the top layers; deep dry snow can absorb well over 90 percent of incident sound energy (normal-incidence measurements depend on frequency, from about 50 to over 90 percent).",
+   "source": "American Geophysical Union / Journal of the Acoustical Society of America studies on sound absorption in snow (e.g. \"Sound absorption in snow\", JASA)."
+  }
+ ],
+ "cast": [
+  "Dad",
+  "Leo",
+  "Sarah",
+  "Handler",
+  "Rescuer"
+ ],
+ "shots": [],
+ "edit": [],
+ "fx": []
+}

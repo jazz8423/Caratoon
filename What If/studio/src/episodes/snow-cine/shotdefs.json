@@ -1,0 +1,4510 @@
+{
+ "shots": {
+  "S1": {
+   "scene": "cab",
+   "p": {
+    "hud": {
+     "title": "ROUTE HOME",
+     "rows": [
+      [
+       "TIME",
+       "2:00 AM"
+      ],
+      [
+       "CAB",
+       "72 F"
+      ],
+      [
+       "OUTSIDE",
+       "-14 F"
+      ]
+     ]
+    },
+    "card": {
+     "at": 18,
+     "hold": 44,
+     "title": "2:00 AM",
+     "size": 84,
+     "y": 150,
+     "sub": "HEATER 72 F",
+     "x": 860
+    },
+    "caps": [
+     [
+      0,
+      65,
+      "THE HEATER IS SET TO SEVENTY- TWO DEGREES"
+     ],
+     [
+      65,
+      135,
+      "WHILE A HEAVY WINTER SNOWSTORM HITS THE WINDSHIELD"
+     ],
+     [
+      127,
+      167,
+      "OUTSIDE."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S2": {
+   "scene": "pass",
+   "p": {
+    "hud": {
+     "title": "ROUTE HOME",
+     "rows": [
+      [
+       "TIME",
+       "2:00 AM"
+      ],
+      [
+       "MILES TO GO",
+       "18 MI"
+      ],
+      [
+       "ROAD",
+       "ICY"
+      ]
+     ]
+    },
+    "card": {
+     "at": 10,
+     "hold": 58,
+     "title": "MONTANA",
+     "size": 104,
+     "y": 400,
+     "sub": "MOUNTAIN PASS - 2:00 AM"
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "OUTSIDE."
+     ],
+     [
+      2,
+      66,
+      "YOU ARE DRIVING NORTH THROUGH A MOUNTAIN PASS"
+     ],
+     [
+      57,
+      125,
+      "IN MONTANA AT TWO IN THE MORNING."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S3": {
+   "scene": "seat",
+   "p": {
+    "hud": {
+     "title": "ROUTE HOME",
+     "rows": [
+      [
+       "TIME",
+       "2:00 AM"
+      ],
+      [
+       "PASSENGER SEAT",
+       "GIFT"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "IN MONTANA AT TWO IN THE MORNING."
+     ],
+     [
+      2,
+      76,
+      "ON THE PASSENGER SEAT SITS A WRAPPED BOX-"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S4": {
+   "scene": "tag",
+   "p": {
+    "hud": {
+     "title": "ROUTE HOME",
+     "rows": [
+      [
+       "TIME",
+       "2:00 AM"
+      ],
+      [
+       "TAG",
+       "FOR LEO"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "ON THE PASSENGER SEAT SITS A WRAPPED BOX-"
+     ],
+     [
+      2,
+      75,
+      "A TOY TRAIN SET FOR YOUR SEVEN- YEAR- OLD SON"
+     ],
+     [
+      72,
+      91,
+      "LEO."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S5": {
+   "scene": "kitchen",
+   "p": {
+    "mode": "family",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "HOME",
+     "rows": [
+      [
+       "TIME",
+       "7:05 AM"
+      ],
+      [
+       "OCCASION",
+       "LEO TURNS 7"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "LEO."
+     ],
+     [
+      2,
+      68,
+      "HIS BIRTHDAY BREAKFAST STARTS AT EIGHT O'CLOCK"
+     ],
+     [
+      60,
+      82,
+      "SHARP"
+     ],
+     [
+      82,
+      120,
+      "AND YOU PROMISED YOUR WIFE, SARAH"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S6": {
+   "scene": "kitchen",
+   "p": {
+    "mode": "phone",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "HOME",
+     "rows": [
+      [
+       "TIME",
+       "6:15 AM"
+      ],
+      [
+       "CALL",
+       "SARAH"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      11,
+      "AND YOU PROMISED YOUR WIFE, SARAH"
+     ],
+     [
+      2,
+      71,
+      "ON THE PHONE AN HOUR AGO THAT YOU WOULD MAKE"
+     ],
+     [
+      62,
+      119,
+      "IT HOME BEFORE HE WOKE UP.\""
+     ],
+     [
+      119,
+      192,
+      "DRIVE SLOW ON THAT PASS,\" SHE TOLD YOU BEFORE"
+     ],
+     [
+      184,
+      199,
+      "HANGING UP.\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S7": {
+   "scene": "living",
+   "p": {
+    "mode": "tracks",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "HOME",
+     "rows": [
+      [
+       "TIME",
+       "7:40 AM"
+      ],
+      [
+       "RUG",
+       "TRAIN TRACKS"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      10,
+      "HANGING UP.\""
+     ],
+     [
+      2,
+      89,
+      "LEO ALREADY HAS HIS TRAIN TRACKS LAID OUT ON"
+     ],
+     [
+      81,
+      133,
+      "THE LIVING ROOM RUG WAITING FOR YOU.\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S8": {
+   "scene": "slide",
+   "p": {
+    "mode": "loose",
+    "hud": {
+     "title": "ROUTE HOME",
+     "rows": [
+      [
+       "ROAD",
+       "CURVE"
+      ],
+      [
+       "STEERING",
+       "LOOSE"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "THE LIVING ROOM RUG WAITING FOR YOU.\""
+     ],
+     [
+      2,
+      81,
+      "HALFWAY THROUGH A CURVE, THE STEERING WHEEL SUDDENLY"
+     ],
+     [
+      73,
+      131,
+      "GOES COMPLETELY LOOSE."
+     ],
+     [
+      131,
+      144,
+      "THERE IS NO TIRE SCREECH AND NO SHAKE FROM THE"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S9": {
+   "scene": "ice",
+   "p": {
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "ROUTE HOME",
+     "rows": [
+      [
+       "ROAD",
+       "BLACK ICE"
+      ],
+      [
+       "GRIP",
+       "0.1 VS 0.7"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      66,
+      "THERE IS NO TIRE SCREECH AND NO SHAKE FROM THE"
+     ],
+     [
+      58,
+      87,
+      "BRAKES."
+     ],
+     [
+      87,
+      170,
+      "BENEATH THE FRESH SNOW SITS A FLAT SHEET OF BLACK"
+     ],
+     [
+      161,
+      255,
+      "ICE, WHERE A THIN LAYER OF WATER REMOVES ALMOST"
+     ],
+     [
+      246,
+      325,
+      "ALL GRIP BETWEEN YOUR TIRES AND THE ROAD."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S10": {
+   "scene": "slide",
+   "p": {
+    "mode": "turn",
+    "hud": {
+     "title": "ROUTE HOME",
+     "rows": [
+      [
+       "WHEEL",
+       "LEFT"
+      ],
+      [
+       "CAR",
+       "STRAIGHT"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "ALL GRIP BETWEEN YOUR TIRES AND THE ROAD."
+     ],
+     [
+      2,
+      76,
+      "YOU TURN THE WHEEL LEFT, AND THE CAR KEEPS SLIDING"
+     ],
+     [
+      67,
+      103,
+      "STRAIGHT AHEAD.\""
+     ],
+     [
+      103,
+      161,
+      "NO, NO, GRAB THE ROAD,\" YOU THINK IN A SUDDEN"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S11": {
+   "scene": "close",
+   "p": {
+    "mode": "panic",
+    "weather": "night",
+    "flakes": 0,
+    "hud": {
+     "title": "ROUTE HOME",
+     "rows": [
+      [
+       "PANIC",
+       "GRAB THE ROAD"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      30,
+      "NO, NO, GRAB THE ROAD,\" YOU THINK IN A SUDDEN"
+     ],
+     [
+      22,
+      75,
+      "FLASH OF PANIC AS THE FRONT BUMPER SMASHES RIGHT"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S12": {
+   "scene": "slide",
+   "p": {
+    "mode": "rail",
+    "hud": {
+     "title": "ROUTE HOME",
+     "rows": [
+      [
+       "GUARDRAIL",
+       "IMPACT"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      35,
+      "FLASH OF PANIC AS THE FRONT BUMPER SMASHES RIGHT"
+     ],
+     [
+      26,
+      72,
+      "THROUGH THE METAL GUARDRAIL."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S13": {
+   "scene": "fall",
+   "p": {
+    "mode": "fall",
+    "hud": {
+     "title": "ROUTE HOME",
+     "rows": [
+      [
+       "HEIGHT",
+       "20 FT"
+      ],
+      [
+       "TYRES",
+       "AIRBORNE"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "THROUGH THE METAL GUARDRAIL."
+     ],
+     [
+      2,
+      90,
+      "FOR TWO SECONDS, YOUR STOMACH DROPS AS ALL FOUR"
+     ],
+     [
+      82,
+      135,
+      "TIRES LEAVE THE ROAD EDGE."
+     ],
+     [
+      135,
+      154,
+      "THEN THE CAR SLAMS NOSE- FIRST INTO THE DEEP"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S14": {
+   "scene": "bury",
+   "p": {
+    "mode": "slide",
+    "hud": {
+     "title": "ROUTE HOME",
+     "rows": [
+      [
+       "DITCH",
+       "NOSE-FIRST"
+      ],
+      [
+       "SNOW",
+       "SLIDING"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      59,
+      "THEN THE CAR SLAMS NOSE- FIRST INTO THE DEEP"
+     ],
+     [
+      53,
+      155,
+      "STEEP DITCH BELOW, AND TONS OF LOOSE SNOW SLIDE"
+     ],
+     [
+      146,
+      212,
+      "DOWN THE HILL TO BURY THE WHOLE CAR."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S15": {
+   "scene": "bury",
+   "p": {
+    "mode": "quiet",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "DEPTH",
+       "15 FT"
+      ],
+      [
+       "ENGINE",
+       "COOLING"
+      ]
+     ]
+    },
+    "card": {
+     "at": 24,
+     "hold": 108,
+     "title": "BURIED",
+     "size": 132,
+     "y": 410,
+     "sub": "15 FEET UNDER THE SNOW"
+    },
+    "caps": [
+     [
+      0,
+      84,
+      "EVERYTHING GOES QUIET, EXCEPT FOR THE ENGINE"
+     ],
+     [
+      76,
+      167,
+      "COOLING DOWN UNDER THE HOOD AND AIR LEAKING FROM"
+     ],
+     [
+      159,
+      209,
+      "A FLAT FRONT TIRE."
+     ],
+     [
+      209,
+      215,
+      "YOUR CHEST HURTS FROM THE SEATBELT"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S16": {
+   "scene": "crack",
+   "p": {
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "DEPTH",
+       "15 FT"
+      ],
+      [
+       "WINDOW",
+       "CRACKED"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      45,
+      "YOUR CHEST HURTS FROM THE SEATBELT"
+     ],
+     [
+      43,
+      126,
+      "AND THE DRIVER'S WINDOW IS CRACKED INTO A WEB"
+     ],
+     [
+      117,
+      194,
+      "OF GLASS HOLDING BACK A WALL OF SNOW."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S17": {
+   "scene": "phone",
+   "p": {
+    "mode": "lock",
+    "weather": "night",
+    "flakes": 0,
+    "hud": {
+     "title": "PHONE",
+     "rows": [
+      [
+       "SIGNAL",
+       "1 BAR"
+      ],
+      [
+       "BATTERY",
+       "12%"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "OF GLASS HOLDING BACK A WALL OF SNOW."
+     ],
+     [
+      2,
+      56,
+      "YOU GRAB YOUR PHONE OFF THE FLOOR."
+     ],
+     [
+      56,
+      123,
+      "THE SCREEN LIGHTS UP WITH ONE BAR OF SIGNAL"
+     ],
+     [
+      123,
+      202,
+      "TWELVE PERCENT BATTERY, AND A LOCK- SCREEN PHOTO"
+     ],
+     [
+      194,
+      236,
+      "OF SARAH AND LEO.\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S18": {
+   "scene": "phone",
+   "p": {
+    "mode": "dial",
+    "weather": "night",
+    "flakes": 0,
+    "hud": {
+     "title": "PHONE",
+     "rows": [
+      [
+       "SIGNAL",
+       "1 BAR"
+      ],
+      [
+       "BATTERY",
+       "12%"
+      ],
+      [
+       "CALL",
+       "911"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "OF SARAH AND LEO.\""
+     ],
+     [
+      2,
+      67,
+      "COME ON, PLEASE WORK, JUST CONNECT,\""
+     ],
+     [
+      67,
+      131,
+      "YOU WHISPER IN YOUR HEAD AS YOU SWIPE TO CALL"
+     ],
+     [
+      123,
+      155,
+      "911."
+     ],
+     [
+      155,
+      169,
+      "BEFORE YOU CAN PRESS CALL"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S19": {
+   "scene": "phone",
+   "p": {
+    "mode": "drain",
+    "weather": "night",
+    "flakes": 0,
+    "hud": {
+     "title": "PHONE",
+     "rows": [
+      [
+       "SIGNAL",
+       "1 BAR"
+      ],
+      [
+       "BATTERY",
+       "0%"
+      ],
+      [
+       "CALL",
+       "FAILED"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      34,
+      "BEFORE YOU CAN PRESS CALL"
+     ],
+     [
+      34,
+      115,
+      "THE FREEZING COLD AIR DRAINS THE BATTERY POWER"
+     ],
+     [
+      106,
+      145,
+      "IN AN INSTANT."
+     ],
+     [
+      145,
+      223,
+      "THE CHARGE DROPS STRAIGHT FROM TWELVE PERCENT"
+     ],
+     [
+      215,
+      296,
+      "TO ZERO, AND THE SCREEN GOES BLACK."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S20": {
+   "scene": "cave",
+   "p": {
+    "mode": "push",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "DEPTH",
+       "15 FT"
+      ],
+      [
+       "DOOR",
+       "SEALED"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "TO ZERO, AND THE SCREEN GOES BLACK."
+     ],
+     [
+      2,
+      86,
+      "THE WARM AIR INSIDE THE CAR LEAKS OUT FAST THROUGH"
+     ],
+     [
+      77,
+      107,
+      "THE CRACKED GLASS."
+     ],
+     [
+      99,
+      176,
+      "YOU THROW YOUR SHOULDER INTO THE DRIVER'S DOOR"
+     ],
+     [
+      168,
+      242,
+      "AND PUSH HARD, BUT IT DOES NOT MOVE."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S21": {
+   "scene": "bury",
+   "p": {
+    "mode": "locked",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "DEPTH",
+       "15 FT"
+      ],
+      [
+       "DOORS",
+       "ALL LOCKED"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "AND PUSH HARD, BUT IT DOES NOT MOVE."
+     ],
+     [
+      2,
+      80,
+      "HEAVY PACKED SNOW PRESSES TIGHT AGAINST THE OUTSIDE"
+     ],
+     [
+      72,
+      162,
+      "OF THE CAR, LOCKING EVERY DOOR SHUT LIKE DRY"
+     ],
+     [
+      153,
+      185,
+      "CONCRETE.\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S22": {
+   "scene": "close",
+   "p": {
+    "mode": "determined",
+    "weather": "night",
+    "flakes": 0,
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "DEPTH",
+       "15 FT"
+      ],
+      [
+       "DECISION",
+       "GET OUT"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "CONCRETE.\""
+     ],
+     [
+      2,
+      90,
+      "IF I STAY IN THIS SEAT, I FREEZE,\" YOU TELL YOURSELF.\""
+     ],
+     [
+      90,
+      136,
+      "I HAVE TO GET OUT NOW.\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S23": {
+   "scene": "gap",
+   "p": {
+    "mode": "break",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "WINDOW",
+       "SMASHED"
+      ],
+      [
+       "TOOL",
+       "FLASHLIGHT"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "I HAVE TO GET OUT NOW.\""
+     ],
+     [
+      2,
+      72,
+      "YOU TAKE YOUR METAL FLASHLIGHT AND SMASH OUT"
+     ],
+     [
+      63,
+      124,
+      "THE REST OF THE CRACKED SIDE WINDOW."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S24": {
+   "scene": "gap",
+   "p": {
+    "mode": "crawl",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "EXIT",
+       "SIDE WINDOW"
+      ],
+      [
+       "GAP",
+       "WAIST-DEEP"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "THE REST OF THE CRACKED SIDE WINDOW."
+     ],
+     [
+      2,
+      69,
+      "THEN YOU CRAWL SIDEWAYS THROUGH THE OPENING."
+     ],
+     [
+      69,
+      149,
+      "INSTEAD OF OPEN GROUND, YOU DROP INTO A TIGHT"
+     ],
+     [
+      146,
+      207,
+      "WAIST- DEEP GAP BETWEEN THE SIDE OF THE CAR AND"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S25": {
+   "scene": "gap",
+   "p": {
+    "mode": "fill",
+    "hud": {
+     "title": "GAP",
+     "rows": [
+      [
+       "SNOW",
+       "PACKING"
+      ],
+      [
+       "FEET",
+       "TRAPPED"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      19,
+      "WAIST- DEEP GAP BETWEEN THE SIDE OF THE CAR AND"
+     ],
+     [
+      11,
+      67,
+      "THE STEEP ROCK WALL OF THE DITCH."
+     ],
+     [
+      67,
+      152,
+      "LOOSE SNOW POURS INTO THE GAP AND PACKS AROUND"
+     ],
+     [
+      143,
+      171,
+      "YOUR LEGS."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S26": {
+   "scene": "gap",
+   "p": {
+    "mode": "liftboot",
+    "hud": {
+     "title": "GAP",
+     "rows": [
+      [
+       "RIGHT FOOT",
+       "STUCK"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "YOUR LEGS."
+     ],
+     [
+      2,
+      48,
+      "YOU TRY TO LIFT YOUR RIGHT FOOT"
+     ],
+     [
+      40,
+      93,
+      "AND IT WILL NOT MOVE."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S27": {
+   "scene": "crystals",
+   "p": {
+    "weather": "none",
+    "flakes": 0,
+    "banner": "PACKED SNOW = SOLID",
+    "l1": "ICE CRYSTALS",
+    "l2": "TRAPPED AIR",
+    "hud": {
+     "title": "SNOW SCIENCE",
+     "rows": [
+      [
+       "PACKED",
+       "UNDER WEIGHT"
+      ],
+      [
+       "RESULT",
+       "HARD BLOCK"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "AND IT WILL NOT MOVE."
+     ],
+     [
+      2,
+      74,
+      "WHEN LOOSE SNOW GETS PACKED DOWN UNDER WEIGHT"
+     ],
+     [
+      65,
+      152,
+      "AND BODY HEAT, THE SNOW CRYSTALS FREEZE TOGETHER"
+     ],
+     [
+      143,
+      203,
+      "INTO ONE SOLID PIECE."
+     ],
+     [
+      203,
+      266,
+      "SOFT POWDER TURNS INTO A HARD"
+     ],
+     [
+      265,
+      333,
+      "CEMENT- LIKE BLOCK AROUND YOUR BOOTS."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S28": {
+   "scene": "gap",
+   "p": {
+    "mode": "cutter",
+    "hud": {
+     "title": "GAP",
+     "rows": [
+      [
+       "TOOL",
+       "SEATBELT CUTTER"
+      ],
+      [
+       "ICE",
+       "CRUST"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "CEMENT- LIKE BLOCK AROUND YOUR BOOTS."
+     ],
+     [
+      2,
+      64,
+      "YOU PULL A FOLDING SEATBELT CUTTER FROM YOUR"
+     ],
+     [
+      55,
+      143,
+      "COAT POCKET AND BEND FORWARD IN THE TIGHT GAP."
+     ],
+     [
+      143,
+      179,
+      "USING THE METAL TIP, YOU CHIP AWAY AT THE ICE"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S29": {
+   "scene": "gap",
+   "p": {
+    "mode": "chip",
+    "hud": {
+     "title": "GAP",
+     "rows": [
+      [
+       "CHIPPING",
+       "ICE CRUST"
+      ],
+      [
+       "BOOT",
+       "WORKING FREE"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      38,
+      "USING THE METAL TIP, YOU CHIP AWAY AT THE ICE"
+     ],
+     [
+      29,
+      88,
+      "CRUST AROUND YOUR ANKLES.\""
+     ],
+     [
+      88,
+      129,
+      "MOVE, JUST MOVE,\""
+     ],
+     [
+      129,
+      210,
+      "YOU REPEAT OVER AND OVER IN YOUR MIND WHILE BREAKING"
+     ],
+     [
+      201,
+      288,
+      "OFF HARD CHUNKS UNTIL YOUR BOOTS FINALLY PULL"
+     ],
+     [
+      279,
+      298,
+      "FREE."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S30": {
+   "scene": "gap",
+   "p": {
+    "mode": "rest",
+    "hud": {
+     "title": "GAP",
+     "rows": [
+      [
+       "REST",
+       "SIDE STEP"
+      ],
+      [
+       "ABOVE",
+       "CREAKING"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "FREE."
+     ],
+     [
+      2,
+      68,
+      "JUST AS YOU PULL YOUR KNEES UP ONTO THE CAR'S"
+     ],
+     [
+      59,
+      101,
+      "SIDE STEP TO REST"
+     ],
+     [
+      101,
+      170,
+      "THE SHAKING FROM YOUR HAMMERING TRAVELS UP THE"
+     ],
+     [
+      162,
+      190,
+      "ROCK WALL."
+     ],
+     [
+      190,
+      246,
+      "A LOUD CRACK SOUNDS ABOVE YOU."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S31": {
+   "scene": "avalanche",
+   "p": {
+    "hud": {
+     "title": "GAP",
+     "rows": [
+      [
+       "ABOVE",
+       "BREAKING LOOSE"
+      ],
+      [
+       "LEGS",
+       "BURIED"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "A LOUD CRACK SOUNDS ABOVE YOU."
+     ],
+     [
+      2,
+      80,
+      "A HEAVY WALL OF SNOW BREAKS LOOSE FROM THE HILL"
+     ],
+     [
+      80,
+      134,
+      "CRASHES DOWN OVER THE CAR ROOF"
+     ],
+     [
+      134,
+      203,
+      "AND BURIES YOUR LEGS IN TOTAL DARKNESS."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S32": {
+   "scene": "cave",
+   "p": {
+    "mode": "shiver",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "TIME BURIED",
+       "3 HR"
+      ],
+      [
+       "BODY",
+       "SHIVERING"
+      ]
+     ]
+    },
+    "card": {
+     "at": 20,
+     "hold": 92,
+     "title": "3 HOURS LATER",
+     "size": 104,
+     "y": 400,
+     "sub": "COLD IN THE BONES"
+    },
+    "caps": [
+     [
+      0,
+      58,
+      "THREE HOURS PASS IN THE DARK"
+     ],
+     [
+      58,
+      137,
+      "AND THE COLD REACHES DEEP INTO YOUR BONES."
+     ],
+     [
+      137,
+      232,
+      "YOUR MUSCLES LOCK INTO HARD, UNCONTROLLABLE SHAKES"
+     ],
+     [
+      224,
+      296,
+      "AS EARLY HYPOTHERMIA SETS IN."
+     ],
+     [
+      296,
+      299,
+      "YOUR BODY BURNS THROUGH ITS STORED ENERGY JUST"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S33": {
+   "scene": "warmth",
+   "p": {
+    "mode": "shiver",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "HYPOTHERMIA",
+     "rows": [
+      [
+       "CORE TEMP",
+       "97 F"
+      ],
+      [
+       "BURNING",
+       "STORED ENERGY"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      76,
+      "YOUR BODY BURNS THROUGH ITS STORED ENERGY JUST"
+     ],
+     [
+      68,
+      114,
+      "TO KEEP YOUR INSIDE TEMPERATURE FROM DROPPING."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S34": {
+   "scene": "cave",
+   "p": {
+    "mode": "creak",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "TIME BURIED",
+       "3 HR"
+      ],
+      [
+       "ROOF",
+       "CREAKING"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      33,
+      "TO KEEP YOUR INSIDE TEMPERATURE FROM DROPPING."
+     ],
+     [
+      33,
+      122,
+      "ABOVE YOU, THE METAL ROOF OF THE CAR CREAKS UNDER"
+     ],
+     [
+      113,
+      162,
+      "THE HEAVY WEIGHT OF THE SNOW."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S35": {
+   "scene": "cave",
+   "p": {
+    "mode": "pocket",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "TIME BURIED",
+       "3 HR"
+      ],
+      [
+       "POCKET",
+       "PAPER LIST"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      80,
+      "YOU REACH INTO YOUR JACKET POCKET AND FEEL THE"
+     ],
+     [
+      71,
+      131,
+      "PAPER LIST YOU WROTE WITH LEO TWO DAYS AGO-"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S36": {
+   "scene": "list",
+   "p": {
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "THE LIST",
+     "rows": [
+      [
+       "WRITTEN",
+       "WITH LEO"
+      ],
+      [
+       "ITEMS",
+       "3"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      23,
+      "PAPER LIST YOU WROTE WITH LEO TWO DAYS AGO-"
+     ],
+     [
+      23,
+      53,
+      "PANCAKES"
+     ],
+     [
+      53,
+      72,
+      "BACON"
+     ],
+     [
+      72,
+      147,
+      "AND OPENING HIS TRAIN SET BEFORE SCHOOL."
+     ],
+     [
+      147,
+      198,
+      "IN YOUR HEAD, YOU HEAR HIS EXCITED VOICE FROM"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S37": {
+   "scene": "kitchen",
+   "p": {
+    "mode": "dadleo",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "MEMORY",
+     "rows": [
+      [
+       "PLACE",
+       "KITCHEN TABLE"
+      ],
+      [
+       "VOICE",
+       "LEO"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      29,
+      "IN YOUR HEAD, YOU HEAR HIS EXCITED VOICE FROM"
+     ],
+     [
+      22,
+      56,
+      "THE KITCHEN TABLE:\""
+     ],
+     [
+      56,
+      147,
+      "DAD, PROMISE YOU WON'T MISS PANCAKES ON MY BIRTHDAY.\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S38": {
+   "scene": "kitchen",
+   "p": {
+    "mode": "sarah",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "HOME",
+     "rows": [
+      [
+       "TIME",
+       "8:05 AM"
+      ],
+      [
+       "PHONE",
+       "VOICEMAIL"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "DAD, PROMISE YOU WON'T MISS PANCAKES ON MY BIRTHDAY.\""
+     ],
+     [
+      2,
+      76,
+      "YOUR THROAT TIGHTENS AS YOU PICTURE SARAH STANDING"
+     ],
+     [
+      68,
+      120,
+      "IN THE KITCHEN WITH HER COFFEE"
+     ],
+     [
+      120,
+      173,
+      "CHECKING THE STOVE CLOCK"
+     ],
+     [
+      173,
+      196,
+      "AND WONDERING WHY YOUR PHONE GOES STRAIGHT TO"
+     ],
+     [
+      173,
+      196,
+      "VOICEMAIL.\""
+     ],
+     [
+      173,
+      220,
+      "I'M TRYING, SARAH,\" YOU THINK IN THE DARK.\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S39": {
+   "scene": "cave",
+   "p": {
+    "mode": "trying",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "TIME BURIED",
+       "3 HR"
+      ],
+      [
+       "PROMISE",
+       "GET HOME"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      44,
+      "I'M TRYING, SARAH,\" YOU THINK IN THE DARK.\""
+     ],
+     [
+      44,
+      119,
+      "JUST HOLD ON, I'M TRYING TO GET HOME.\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S40": {
+   "scene": "cave",
+   "p": {
+    "mode": "rumble",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "ABOVE",
+       "VIBRATION"
+      ],
+      [
+       "SOURCE",
+       "ENGINE?"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "JUST HOLD ON, I'M TRYING TO GET HOME.\""
+     ],
+     [
+      2,
+      68,
+      "THEN YOU FEEL A STEADY SHAKE HUMMING THROUGH"
+     ],
+     [
+      59,
+      118,
+      "THE METAL ROOF ABOVE YOUR SHOULDER."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S41": {
+   "scene": "plow",
+   "p": {
+    "mode": "over",
+    "hud": {
+     "title": "SURFACE",
+     "rows": [
+      [
+       "VEHICLE",
+       "STATE PLOW"
+      ],
+      [
+       "DISTANCE",
+       "20 FT ABOVE"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "THE METAL ROOF ABOVE YOUR SHOULDER."
+     ],
+     [
+      2,
+      84,
+      "A HEAVY STATE SNOWPLOW AND PATROL TRUCK ARE DRIVING"
+     ],
+     [
+      76,
+      127,
+      "UP THE HIGHWAY RIGHT ABOVE YOU."
+     ],
+     [
+      127,
+      202,
+      "YOU CAN HEAR THEIR LOUD ENGINES AND TIRE CHAINS"
+     ],
+     [
+      193,
+      240,
+      "LESS THAN TWENTY FEET OVER YOUR HEAD."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S42": {
+   "scene": "pound",
+   "p": {
+    "mode": "shout",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "PLOW",
+       "OVERHEAD"
+      ],
+      [
+       "ACTION",
+       "YELL"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      10,
+      "LESS THAN TWENTY FEET OVER YOUR HEAD."
+     ],
+     [
+      2,
+      83,
+      "YOU PULL DOWN YOUR SCARF AND YELL AS LOUD AS"
+     ],
+     [
+      74,
+      91,
+      "YOU CAN, SLAMMING YOUR METAL TOOL AGAINST THE"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S43": {
+   "scene": "pound",
+   "p": {
+    "mode": "bang",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "PLOW",
+       "OVERHEAD"
+      ],
+      [
+       "ACTION",
+       "POUND ROOF"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      58,
+      "YOU CAN, SLAMMING YOUR METAL TOOL AGAINST THE"
+     ],
+     [
+      50,
+      103,
+      "CAR ROOF OVER AND OVER.\""
+     ],
+     [
+      103,
+      136,
+      "RIGHT HERE!"
+     ],
+     [
+      136,
+      171,
+      "STOP THE TRUCK!"
+     ],
+     [
+      171,
+      197,
+      "LOOK DOWN!\""
+     ],
+     [
+      197,
+      262,
+      "YOU SCREAM IN YOUR HEAD WITH EVERY HIT AGAINST"
+     ],
+     [
+      253,
+      283,
+      "THE METAL."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S44": {
+   "scene": "plow",
+   "p": {
+    "mode": "pass",
+    "hud": {
+     "title": "SURFACE",
+     "rows": [
+      [
+       "PLOW",
+       "25 MPH"
+      ],
+      [
+       "STOPPING",
+       "NO"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "THE METAL."
+     ],
+     [
+      2,
+      87,
+      "UP ON THE ROAD, THE PLOW'S YELLOW FLASHING LIGHTS"
+     ],
+     [
+      78,
+      158,
+      "SHINE ACROSS THE SNOWBANK, AND THE TRUCK KEEPS"
+     ],
+     [
+      149,
+      218,
+      "DRIVING AT TWENTY- FIVE MILES AN HOUR WITHOUT"
+     ],
+     [
+      210,
+      237,
+      "STOPPING."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S45": {
+   "scene": "diagram",
+   "p": {
+    "mode": "cutaway",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "SOUND IN SNOW",
+     "rows": [
+      [
+       "CAR",
+       "15 FT DEEP"
+      ],
+      [
+       "DID THEY HEAR?",
+       "NO"
+      ]
+     ]
+    },
+    "card": {
+     "at": 2,
+     "hold": 40,
+     "title": "WHY?",
+     "size": 80,
+     "y": 138,
+     "sub": "SOUND IN SNOW",
+     "x": 1290
+    },
+    "caps": [
+     [
+      0,
+      77,
+      "IT SEEMS IMPOSSIBLE THAT THE DRIVER MISSED THAT"
+     ],
+     [
+      68,
+      153,
+      "MUCH NOISE, UNTIL YOU LOOK AT HOW SNOW BLOCKS"
+     ],
+     [
+      145,
+      157,
+      "SOUND."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S46": {
+   "scene": "crystals",
+   "p": {
+    "weather": "none",
+    "flakes": 0,
+    "banner": "MILLIONS OF AIR POCKETS",
+    "l1": "ICE CRYSTALS",
+    "l2": "TRAPPED AIR",
+    "hud": {
+     "title": "SOUND IN SNOW",
+     "rows": [
+      [
+       "FRESH SNOW",
+       "90-95% AIR"
+      ],
+      [
+       "BLOCKER",
+       "TOP-TIER"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      10,
+      "SOUND."
+     ],
+     [
+      2,
+      111,
+      "DEEP, FRESH SNOW IS FULL OF MILLIONS OF TINY"
+     ],
+     [
+      103,
+      188,
+      "AIR POCKETS TRAPPED BETWEEN ICE CRYSTALS."
+     ],
+     [
+      188,
+      254,
+      "THAT MAKES IT ONE OF THE BEST NATURAL SOUND BLOCKERS"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S47": {
+   "scene": "diagram",
+   "p": {
+    "mode": "meter",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "SOUND IN SNOW",
+     "rows": [
+      [
+       "OPEN AIR",
+       "WAVE LEAVES"
+      ],
+      [
+       "PACKED SNOW",
+       "SOAKED UP"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      10,
+      "THAT MAKES IT ONE OF THE BEST NATURAL SOUND BLOCKERS"
+     ],
+     [
+      2,
+      38,
+      "ON EARTH."
+     ],
+     [
+      38,
+      109,
+      "INSTEAD OF LETTING SOUND WAVES REACH THE ROAD"
+     ],
+     [
+      109,
+      207,
+      "THOSE TINY AIR SPACES TRAP AND SOAK UP THE NOISE."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S48": {
+   "scene": "layers",
+   "p": {
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "SOUND IN SNOW",
+     "rows": [
+      [
+       "OPEN AIR",
+       "WAVE LEAVES"
+      ],
+      [
+       "PACKED SNOW",
+       "SOAKED UP"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "THOSE TINY AIR SPACES TRAP AND SOAK UP THE NOISE."
+     ],
+     [
+      2,
+      77,
+      "YOUR SCREAMS GET CUT DOWN TO NOTHING BEFORE THEY"
+     ],
+     [
+      68,
+      127,
+      "EVER REACH THE TOP.\""
+     ],
+     [
+      127,
+      190,
+      "HE DIDN'T HEAR ME,\" YOU THINK AS THE TRUCK DRIVES"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S49": {
+   "scene": "plow",
+   "p": {
+    "mode": "away",
+    "hud": {
+     "title": "SURFACE",
+     "rows": [
+      [
+       "PLOW",
+       "DRIVING AWAY"
+      ],
+      [
+       "BURIED",
+       "ALONE"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      24,
+      "HE DIDN'T HEAR ME,\" YOU THINK AS THE TRUCK DRIVES"
+     ],
+     [
+      15,
+      92,
+      "AWAY DOWN THE MOUNTAIN, LEAVING YOU IN THE DARK"
+     ],
+     [
+      84,
+      106,
+      "AGAIN."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S50": {
+   "scene": "morning",
+   "p": {
+    "hud": {
+     "title": "MORNING",
+     "rows": [
+      [
+       "TIME",
+       "8:40 AM"
+      ],
+      [
+       "SKY",
+       "CLEARING"
+      ]
+     ]
+    },
+    "card": {
+     "at": 12,
+     "hold": 62,
+     "title": "MORNING",
+     "size": 112,
+     "y": 390,
+     "sub": "SUN ON THE SNOW PILE"
+    },
+    "caps": [
+     [
+      0,
+      83,
+      "BY MORNING, THE CLOUDS CLEAR ABOVE THE MOUNTAIN"
+     ],
+     [
+      83,
+      162,
+      "AND WEAK WINTER SUNLIGHT WARMS THE TOP OF THE"
+     ],
+     [
+      154,
+      187,
+      "SNOW PILE."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S51": {
+   "scene": "cave",
+   "p": {
+    "mode": "beam",
+    "hud": {
+     "title": "MORNING",
+     "rows": [
+      [
+       "TIME",
+       "8:40 AM"
+      ],
+      [
+       "LIGHT",
+       "THROUGH THE CRACK"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "SNOW PILE."
+     ],
+     [
+      2,
+      100,
+      "FIFTEEN FEET DOWN, A THIN BEAM OF DAYLIGHT SUDDENLY"
+     ],
+     [
+      92,
+      169,
+      "SHINES THROUGH A CRACK NEAR THE BENT FRONT HOOD"
+     ],
+     [
+      160,
+      187,
+      "OF YOUR CAR."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S52": {
+   "scene": "cave",
+   "p": {
+    "mode": "drip",
+    "hud": {
+     "title": "MORNING",
+     "rows": [
+      [
+       "TIME",
+       "8:45 AM"
+      ],
+      [
+       "DRIPS",
+       "ON HIS NECK"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "OF YOUR CAR."
+     ],
+     [
+      2,
+      89,
+      "SECONDS LATER, AN ICY DROP OF WATER HITS THE"
+     ],
+     [
+      81,
+      120,
+      "BACK OF YOUR NECK."
+     ],
+     [
+      120,
+      186,
+      "THEN MORE COLD WATER DRIPS ONTO YOUR SHOULDER"
+     ],
+     [
+      178,
+      222,
+      "AND CHEST."
+     ],
+     [
+      222,
+      250,
+      "HEAT FROM THE MORNING SUN IS MELTING THE TOP"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S53": {
+   "scene": "melt",
+   "p": {
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "MELTWATER",
+     "rows": [
+      [
+       "SUN",
+       "WARMING TOP"
+      ],
+      [
+       "WATER",
+       "TRICKLING DOWN"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      33,
+      "HEAT FROM THE MORNING SUN IS MELTING THE TOP"
+     ],
+     [
+      25,
+      108,
+      "LAYER OF SNOW, SENDING FREEZING WATER DRIPPING"
+     ],
+     [
+      99,
+      182,
+      "STRAIGHT DOWN THROUGH THE CRACKS ONTO YOUR CLOTHES."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S54": {
+   "scene": "cave",
+   "p": {
+    "mode": "wet",
+    "hud": {
+     "title": "MORNING",
+     "rows": [
+      [
+       "HOODIE",
+       "SOAKED"
+      ],
+      [
+       "JACKET",
+       "WET"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "STRAIGHT DOWN THROUGH THE CRACKS ONTO YOUR CLOTHES."
+     ],
+     [
+      2,
+      74,
+      "YOUR COTTON HOODIE AND WINTER JACKET SOAK UP"
+     ],
+     [
+      66,
+      85,
+      "THE COLD WATER."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S55": {
+   "scene": "water25",
+   "p": {
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "WATER DANGER",
+     "rows": [
+      [
+       "WATER",
+       "25X HEAT LOSS"
+      ],
+      [
+       "VS AIR",
+       "1X"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      14,
+      "THE COLD WATER."
+     ],
+     [
+      14,
+      104,
+      "THAT STARTS THE FASTEST DANGER IN WINTER SURVIVAL:"
+     ],
+     [
+      104,
+      164,
+      "RAPID HEAT LOSS THROUGH WATER."
+     ],
+     [
+      164,
+      240,
+      "WATER PULLS HEAT AWAY FROM HUMAN SKIN ROUGHLY"
+     ],
+     [
+      231,
+      320,
+      "TWENTY- FIVE TIMES FASTER THAN COLD AIR AT THE"
+     ],
+     [
+      311,
+      361,
+      "EXACT SAME TEMPERATURE."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S56": {
+   "scene": "cave",
+   "p": {
+    "mode": "drain",
+    "hud": {
+     "title": "WATER DANGER",
+     "rows": [
+      [
+       "BODY WARMTH",
+       "DRAINING"
+      ],
+      [
+       "CORE TEMP",
+       "96 F"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "EXACT SAME TEMPERATURE."
+     ],
+     [
+      2,
+      75,
+      "YOUR REMAINING BODY WARMTH STARTS DRAINING OUT"
+     ],
+     [
+      67,
+      110,
+      "IN A MATTER OF MOMENTS."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S57": {
+   "scene": "cave",
+   "p": {
+    "mode": "climb",
+    "hud": {
+     "title": "MORNING",
+     "rows": [
+      [
+       "GOAL",
+       "THE CRACK"
+      ],
+      [
+       "CLIMB",
+       "FRONT FENDER"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "IN A MATTER OF MOMENTS."
+     ],
+     [
+      2,
+      58,
+      "WITH YOUR TEETH CHATTERING HARD"
+     ],
+     [
+      58,
+      125,
+      "YOU REACH TOWARD THAT NARROW BEAM OF SUNLIGHT"
+     ],
+     [
+      117,
+      191,
+      "NEAR THE HOOD AND TRY TO CLIMB UP THE TILTED"
+     ],
+     [
+      183,
+      248,
+      "FRONT FENDER TOWARD THE CRACK."
+     ],
+     [
+      248,
+      250,
+      "THE SECOND YOUR WEIGHT SHIFTS ONTO THE BENT METAL"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S58": {
+   "scene": "cave",
+   "p": {
+    "mode": "sag",
+    "hud": {
+     "title": "MORNING",
+     "rows": [
+      [
+       "CEILING",
+       "GROANING"
+      ],
+      [
+       "POCKET",
+       "PINCHING"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      73,
+      "THE SECOND YOUR WEIGHT SHIFTS ONTO THE BENT METAL"
+     ],
+     [
+      73,
+      163,
+      "THE SNOW CEILING ABOVE YOU GROANS AND DROPS."
+     ],
+     [
+      163,
+      227,
+      "TONS OF WET, HEAVY SNOW SAG DOWN BY SIX INCHES."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S59": {
+   "scene": "cave",
+   "p": {
+    "mode": "pinch",
+    "hud": {
+     "title": "WARNING",
+     "rows": [
+      [
+       "SAG",
+       "6 INCHES"
+      ],
+      [
+       "ROOF",
+       "CAVE-IN RISK"
+      ]
+     ],
+     "danger": true
+    },
+    "caps": [
+     [
+      0,
+      52,
+      "TONS OF WET, HEAVY SNOW SAG DOWN BY SIX INCHES."
+     ],
+     [
+      52,
+      105,
+      "THE AIR POCKET PINCHES TIGHTER"
+     ],
+     [
+      105,
+      177,
+      "AND THE ROOF WILL CAVE IN COMPLETELY IF YOU CLIMB"
+     ],
+     [
+      169,
+      197,
+      "ANY HIGHER."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S60": {
+   "scene": "cave",
+   "p": {
+    "mode": "drop",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "OPTIONS",
+       "NONE"
+      ],
+      [
+       "ROOF",
+       "CAVE-IN RISK"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "ANY HIGHER."
+     ],
+     [
+      2,
+      88,
+      "YOU DROP BACK DOWN AGAINST THE COLD FENDER"
+     ],
+     [
+      88,
+      147,
+      "COMPLETELY OUT OF OPTIONS."
+     ],
+     [
+      147,
+      205,
+      "EVERY WAY OUT IS BLOCKED"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S61": {
+   "scene": "cave",
+   "p": {
+    "mode": "slump",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "PLOW",
+       "MISSED HIM"
+      ],
+      [
+       "HOPE",
+       "FADING"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "EVERY WAY OUT IS BLOCKED"
+     ],
+     [
+      2,
+      73,
+      "THE PLOW MISSED YOU, AND THE SNOW ABOVE YOUR"
+     ],
+     [
+      65,
+      119,
+      "HEAD IS READY TO CAVE IN."
+     ],
+     [
+      119,
+      180,
+      "FOR THE FIRST TIME SINCE THE CRASH"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S62": {
+   "scene": "close",
+   "p": {
+    "mode": "giveup",
+    "weather": "night",
+    "flakes": 0,
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "VOICE",
+       "QUIET"
+      ],
+      [
+       "HOPE",
+       "GONE"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "FOR THE FIRST TIME SINCE THE CRASH"
+     ],
+     [
+      2,
+      50,
+      "YOU BREAK DOWN INSIDE.\""
+     ],
+     [
+      50,
+      107,
+      "I CAN'T DO THIS ANYMORE,\""
+     ],
+     [
+      107,
+      182,
+      "A QUIET VOICE GIVES UP INSIDE YOUR HEAD.\""
+     ],
+     [
+      182,
+      229,
+      "NOBODY KNOWS WHERE I AM."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S63": {
+   "scene": "cave",
+   "p": {
+    "mode": "still",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "FIGHT",
+       "STOPPED"
+      ],
+      [
+       "TIME",
+       "PASSING"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "NOBODY KNOWS WHERE I AM."
+     ],
+     [
+      2,
+      37,
+      "IT'S OVER.\""
+     ],
+     [
+      37,
+      107,
+      "YOU STOP FIGHTING AND ACCEPT THAT YOU ARE NEVER"
+     ],
+     [
+      99,
+      149,
+      "MAKING IT OUT OF THIS HOLE."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S64": {
+   "scene": "cave",
+   "p": {
+    "mode": "slow",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "SHIVERING",
+       "SLOWING"
+      ],
+      [
+       "CORE TEMP",
+       "94 F"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      32,
+      "TIME PASSES"
+     ],
+     [
+      32,
+      106,
+      "AND THE HARD SHIVERING IN YOUR ARMS AND LEGS"
+     ],
+     [
+      97,
+      150,
+      "BEGINS TO SLOW DOWN."
+     ],
+     [
+      150,
+      174,
+      "SOON"
+     ],
+     [
+      174,
+      244,
+      "YOUR BODY GOES COMPLETELY STILL."
+     ],
+     [
+      244,
+      248,
+      "TO ANYONE WHO DOES NOT KNOW HOW COLD AFFECTS"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S65": {
+   "scene": "close",
+   "p": {
+    "mode": "calm",
+    "weather": "night",
+    "flakes": 0,
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "SHIVERING",
+       "STOPPED"
+      ],
+      [
+       "LOOKS LIKE",
+       "RELIEF"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      69,
+      "TO ANYONE WHO DOES NOT KNOW HOW COLD AFFECTS"
+     ],
+     [
+      61,
+      138,
+      "THE BODY, STOPPING SHIVERING FEELS LIKE RELIEF."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S66": {
+   "scene": "warmth",
+   "p": {
+    "mode": "stop",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "HYPOTHERMIA",
+     "rows": [
+      [
+       "CORE TEMP",
+       "89 F"
+      ],
+      [
+       "SHIVERING",
+       "STOPPED"
+      ]
+     ],
+     "danger": true
+    },
+    "caps": [
+     [
+      0,
+      22,
+      "THE BODY, STOPPING SHIVERING FEELS LIKE RELIEF."
+     ],
+     [
+      22,
+      53,
+      "IN REALITY"
+     ],
+     [
+      53,
+      122,
+      "IT IS ONE OF THE LAST WARNING SIGNS BEFORE YOUR"
+     ],
+     [
+      114,
+      154,
+      "BODY SHUTS DOWN"
+     ],
+     [
+      154,
+      177,
+      "COMPLETELY."
+     ],
+     [
+      177,
+      247,
+      "YOUR INSIDE BODY TEMPERATURE HAS DROPPED BELOW"
+     ],
+     [
+      239,
+      278,
+      "NINETY DEGREES"
+     ],
+     [
+      278,
+      352,
+      "AND YOUR BRAIN NO LONGER HAS THE ENERGY TO MAKE"
+     ],
+     [
+      343,
+      392,
+      "YOUR MUSCLES SHAKE FOR HEAT."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S67": {
+   "scene": "vessels",
+   "p": {
+    "mode": "open",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "HYPOTHERMIA",
+     "rows": [
+      [
+       "OXYGEN",
+       "LOW"
+      ],
+      [
+       "SKIN VESSELS",
+       "OPENING"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      95,
+      "INSIDE YOUR BRAIN, LOW OXYGEN MAKES YOUR NERVES"
+     ],
+     [
+      86,
+      127,
+      "MISFIRE."
+     ],
+     [
+      127,
+      203,
+      "THE TINY BLOOD VESSELS IN YOUR SKIN FAIL AND"
+     ],
+     [
+      195,
+      225,
+      "OPEN UP, SENDING WARM BLOOD FROM YOUR CHEST RUSHING"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S68": {
+   "scene": "vessels",
+   "p": {
+    "mode": "rush",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "HYPOTHERMIA",
+     "rows": [
+      [
+       "WARM BLOOD",
+       "TO SKIN"
+      ],
+      [
+       "BRAIN",
+       "TRICKED"
+      ]
+     ],
+     "danger": true
+    },
+    "caps": [
+     [
+      0,
+      62,
+      "OPEN UP, SENDING WARM BLOOD FROM YOUR CHEST RUSHING"
+     ],
+     [
+      53,
+      109,
+      "OUT TO YOUR HANDS AND FEET."
+     ],
+     [
+      109,
+      174,
+      "YOUR BRAIN GETS TRICKED INTO THINKING YOU ARE"
+     ],
+     [
+      166,
+      202,
+      "OVERHEATING."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S69": {
+   "scene": "close",
+   "p": {
+    "mode": "tears",
+    "weather": "night",
+    "flakes": 0,
+    "hud": {
+     "title": "MEMORY",
+     "rows": [
+      [
+       "TEARS",
+       "COLD CHEEKS"
+      ],
+      [
+       "MEMORIES",
+       "ALL AT ONCE"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "OVERHEATING."
+     ],
+     [
+      2,
+      90,
+      "TEARS RUN DOWN YOUR COLD CHEEKS AS EVERY GOOD"
+     ],
+     [
+      82,
+      149,
+      "MEMORY YOU HAVE WITH YOUR FAMILY HITS YOU AT"
+     ],
+     [
+      142,
+      149,
+      "ONCE."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S70": {
+   "scene": "memory",
+   "p": {
+    "mode": "bike",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "MEMORY",
+     "rows": [
+      [
+       "DAY",
+       "SUMMER"
+      ],
+      [
+       "BIKE",
+       "NO TRAINING WHEELS"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "MEMORY YOU HAVE WITH YOUR FAMILY HITS YOU AT"
+     ],
+     [
+      0,
+      9,
+      "ONCE."
+     ],
+     [
+      0,
+      84,
+      "YOU REMEMBER TEACHING LEO TO RIDE HIS BIKE WITHOUT"
+     ],
+     [
+      76,
+      128,
+      "TRAINING WHEELS IN THE DRIVEWAY"
+     ],
+     [
+      128,
+      148,
+      "YELLING,\""
+     ],
+     [
+      148,
+      212,
+      "LOOK DAD, I'M DOING IT!\""
+     ],
+     [
+      212,
+      214,
+      "YOU REMEMBER HOW HE ALWAYS HELD YOUR THUMB WHEN"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S71": {
+   "scene": "memory",
+   "p": {
+    "mode": "thumb",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "MEMORY",
+     "rows": [
+      [
+       "PARKING LOT",
+       "HAND IN HAND"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      65,
+      "YOU REMEMBER HOW HE ALWAYS HELD YOUR THUMB WHEN"
+     ],
+     [
+      56,
+      106,
+      "WALKING ACROSS PARKING LOTS"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S72": {
+   "scene": "memory",
+   "p": {
+    "mode": "dinner",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "MEMORY",
+     "rows": [
+      [
+       "SUNDAY",
+       "DINNER"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "WALKING ACROSS PARKING LOTS"
+     ],
+     [
+      2,
+      72,
+      "AND SARAH LAUGHING AT DINNER LAST SUNDAY"
+     ],
+     [
+      51,
+      75,
+      "SAYING,\" YOU TWO ARE JOINED AT THE HIP.\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S73": {
+   "scene": "living",
+   "p": {
+    "mode": "wait",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "HIS BIRTHDAY",
+     "rows": [
+      [
+       "TIME",
+       "8:10 AM"
+      ],
+      [
+       "DRIVEWAY",
+       "EMPTY"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "SAYING,\" YOU TWO ARE JOINED AT THE HIP.\""
+     ],
+     [
+      2,
+      64,
+      "YOU ARE MISSING HIS SEVENTH BIRTHDAY"
+     ],
+     [
+      64,
+      130,
+      "AND THE WORST PART IS KNOWING HE WILL SPEND HIS"
+     ],
+     [
+      122,
+      222,
+      "WHOLE LIFE WONDERING WHY HIS DAD NEVER CAME HOME.\""
+     ],
+     [
+      222,
+      228,
+      "I'M SORRY, LEO,\" YOU THINK AS YOUR EYES START"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S74": {
+   "scene": "close",
+   "p": {
+    "mode": "sorry",
+    "weather": "night",
+    "flakes": 0,
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "PROMISE",
+       "BROKEN"
+      ],
+      [
+       "EYES",
+       "CLOSING"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      78,
+      "I'M SORRY, LEO,\" YOU THINK AS YOUR EYES START"
+     ],
+     [
+      69,
+      97,
+      "TO CLOSE.\""
+     ],
+     [
+      97,
+      159,
+      "I'M SO SORRY I BROKE MY PROMISE.\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S75": {
+   "scene": "cave",
+   "p": {
+    "mode": "glove",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "STATE",
+       "EXHAUSTION"
+      ],
+      [
+       "FINGERS",
+       "PULLING GLOVE"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      9,
+      "I'M SO SORRY I BROKE MY PROMISE.\""
+     ],
+     [
+      0,
+      81,
+      "HEAVY EXHAUSTION PINS YOU DOWN."
+     ],
+     [
+      81,
+      164,
+      "YOU FEEL A STRONG URGE TO PULL OFF YOUR WET GLOVES"
+     ],
+     [
+      164,
+      243,
+      "UNZIP YOUR COAT, AND GO TO SLEEP RIGHT WHERE"
+     ],
+     [
+      234,
+      265,
+      "YOU SIT."
+     ],
+     [
+      265,
+      330,
+      "YOUR STIFF FINGERS ARE ALREADY PULLING AT YOUR"
+     ],
+     [
+      321,
+      337,
+      "LEFT GLOVE WHEN YOU HEAR TWO SHARP BARKS FROM"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S76": {
+   "scene": "surface",
+   "p": {
+    "mode": "dog",
+    "hud": {
+     "title": "RIDGE",
+     "rows": [
+      [
+       "TIME",
+       "8:15 AM"
+      ],
+      [
+       "SOUND",
+       "TWO BARKS"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      70,
+      "LEFT GLOVE WHEN YOU HEAR TWO SHARP BARKS FROM"
+     ],
+     [
+      62,
+      121,
+      "THE TOP EDGE OF THE DITCH ABOVE."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S77": {
+   "scene": "surface",
+   "p": {
+    "mode": "radio",
+    "hud": {
+     "title": "RIDGE",
+     "rows": [
+      [
+       "RADIO",
+       "ON"
+      ],
+      [
+       "SEARCH",
+       "GOING WEST"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "THE TOP EDGE OF THE DITCH ABOVE."
+     ],
+     [
+      2,
+      79,
+      "THEN A RADIO CLICKS ON, AND A RESCUE WORKER'S"
+     ],
+     [
+      70,
+      134,
+      "VOICE CARRIES THROUGH THE TREES:\""
+     ],
+     [
+      134,
+      166,
+      "NOTHING ON THIS STRETCH!"
+     ],
+     [
+      166,
+      237,
+      "LET'S CHECK FIFTY YARDS WEST BEFORE WE CALL IT!\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S78": {
+   "scene": "surface",
+   "p": {
+    "mode": "search",
+    "hud": {
+     "title": "RIDGE",
+     "rows": [
+      [
+       "CALLED",
+       "8:00 AM BY SARAH"
+      ],
+      [
+       "DOG",
+       "ON SCENT"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "LET'S CHECK FIFTY YARDS WEST BEFORE WE CALL IT!\""
+     ],
+     [
+      2,
+      68,
+      "SARAH CALLED STATE TROOPERS THE MOMENT AFTER"
+     ],
+     [
+      60,
+      125,
+      "YOU MISSED EIGHT O'CLOCK, AND A SEARCH- AND-"
+     ],
+     [
+      116,
+      180,
+      "RESCUE DOG HAS PICKED UP YOUR SCENT NEAR THE"
+     ],
+     [
+      172,
+      209,
+      "BROKEN GUARDRAIL."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S79": {
+   "scene": "close",
+   "p": {
+    "mode": "wheeze",
+    "weather": "night",
+    "flakes": 0,
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "TRY",
+       "TO YELL"
+      ],
+      [
+       "VOICE",
+       "WHEEZE"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "BROKEN GUARDRAIL."
+     ],
+     [
+      2,
+      69,
+      "YOU OPEN YOUR MOUTH TO YELL, BUT YOUR THROAT"
+     ],
+     [
+      61,
+      138,
+      "IS SWOLLEN AND STIFF FROM THE COLD."
+     ],
+     [
+      138,
+      217,
+      "ONLY A WEAK, QUIET WHEEZE COMES OUT."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S80": {
+   "scene": "surface",
+   "p": {
+    "mode": "turnaway",
+    "hud": {
+     "title": "RIDGE",
+     "rows": [
+      [
+       "HANDLER",
+       "PACK IT UP"
+      ],
+      [
+       "TEAM",
+       "HEADING WEST"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "ONLY A WEAK, QUIET WHEEZE COMES OUT."
+     ],
+     [
+      2,
+      67,
+      "ABOVE THE TREES, THE HANDLER CALLS OUT TO HIS"
+     ],
+     [
+      59,
+      83,
+      "PARTNER,\""
+     ],
+     [
+      83,
+      148,
+      "ALRIGHT, PACK IT UP, LET'S HEAD WEST,\""
+     ],
+     [
+      148,
+      214,
+      "AND THE SOUND OF BOOTS IN THE SNOW AND BARKING"
+     ],
+     [
+      205,
+      265,
+      "STARTS MOVING AWAY TO THE WEST."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S81": {
+   "scene": "surface",
+   "p": {
+    "mode": "leaving",
+    "hud": {
+     "title": "RIDGE",
+     "rows": [
+      [
+       "TIME LEFT",
+       "30 SEC"
+      ],
+      [
+       "TEAM",
+       "DISAPPEARING"
+      ]
+     ],
+     "danger": true
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "STARTS MOVING AWAY TO THE WEST."
+     ],
+     [
+      2,
+      63,
+      "YOU HAVE LESS THAN THIRTY SECONDS BEFORE THE"
+     ],
+     [
+      55,
+      122,
+      "RESCUE TEAM WALKS OVER THE HILL AND DISAPPEARS"
+     ],
+     [
+      114,
+      157,
+      "OUT OF REACH."
+     ],
+     [
+      157,
+      184,
+      "ON PAPER"
+     ],
+     [
+      184,
+      237,
+      "YOUR BODY IS COMPLETELY DONE."
+     ],
+     [
+      229,
+      245,
+      "YOUR MUSCLES ARE LOCKED, YOUR BODY IS SHUTTING"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S82": {
+   "scene": "body",
+   "p": {
+    "mode": "offline",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "BODY",
+     "rows": [
+      [
+       "MUSCLES",
+       "LOCKED"
+      ],
+      [
+       "ENERGY",
+       "0%"
+      ]
+     ],
+     "danger": true
+    },
+    "caps": [
+     [
+      0,
+      71,
+      "YOUR MUSCLES ARE LOCKED, YOUR BODY IS SHUTTING"
+     ],
+     [
+      62,
+      148,
+      "DOWN, AND YOU HAVE ZERO PHYSICAL ENERGY LEFT"
+     ],
+     [
+      139,
+      163,
+      "TO BURN."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S83": {
+   "scene": "living",
+   "p": {
+    "mode": "wait",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "HIS BIRTHDAY",
+     "rows": [
+      [
+       "TIME",
+       "8:20 AM"
+      ],
+      [
+       "DRIVEWAY",
+       "EMPTY"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "TO BURN."
+     ],
+     [
+      2,
+      75,
+      "THEN YOU PICTURE LEO SITTING BY THE FRONT WINDOW"
+     ],
+     [
+      67,
+      154,
+      "IN HIS PAJAMAS, STARING DOWN THE EMPTY DRIVEWAY"
+     ],
+     [
+      145,
+      240,
+      "ON HIS SEVENTH BIRTHDAY, WAITING FOR A DAD WHO"
+     ],
+     [
+      232,
+      281,
+      "PROMISED HE WOULD BE THERE.\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S84": {
+   "scene": "close",
+   "p": {
+    "mode": "snap",
+    "weather": "night",
+    "flakes": 0,
+    "card": {
+     "at": 30,
+     "hold": 60,
+     "title": "GET UP",
+     "size": 96,
+     "y": 170,
+     "sub": "HE WILL NOT GROW UP WITHOUT HIS DAD"
+    },
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "VOICE",
+       "NO"
+      ],
+      [
+       "DECISION",
+       "GET UP"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "PROMISED HE WOULD BE THERE.\""
+     ],
+     [
+      2,
+      75,
+      "NO,\" A VOICE SNAPS INSIDE YOUR HEAD.\""
+     ],
+     [
+      75,
+      95,
+      "GET UP."
+     ],
+     [
+      95,
+      162,
+      "HE IS NOT GROWING UP WITHOUT HIS DAD.\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S85": {
+   "scene": "body",
+   "p": {
+    "mode": "adrenaline",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "ADRENALINE",
+     "rows": [
+      [
+       "TRIGGER",
+       "LOVE + REFUSAL"
+      ],
+      [
+       "HEART",
+       "POUNDING"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "HE IS NOT GROWING UP WITHOUT HIS DAD.\""
+     ],
+     [
+      2,
+      61,
+      "YOU THINK ABOUT HIM GROWING UP WITHOUT YOU"
+     ],
+     [
+      59,
+      145,
+      "AND A RAW WAVE OF LOVE AND REFUSAL HITS YOUR"
+     ],
+     [
+      137,
+      154,
+      "CHEST."
+     ],
+     [
+      145,
+      223,
+      "THAT FEELING TRIGGERS ONE FINAL"
+     ],
+     [
+      214,
+      227,
+      "MASSIVE RUSH OF EMERGENCY ADRENALINE STRAIGHT"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S86": {
+   "scene": "body",
+   "p": {
+    "mode": "surge",
+    "weather": "none",
+    "flakes": 0,
+    "hud": {
+     "title": "ADRENALINE",
+     "rows": [
+      [
+       "SURGE",
+       "EMERGENCY"
+      ],
+      [
+       "POWER",
+       "ARMS + LEGS"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      69,
+      "MASSIVE RUSH OF EMERGENCY ADRENALINE STRAIGHT"
+     ],
+     [
+      61,
+      100,
+      "THROUGH YOUR BODY."
+     ],
+     [
+      100,
+      182,
+      "A FATHER'S WILL TO GET BACK TO HIS KID OVERRIDES"
+     ],
+     [
+      173,
+      211,
+      "EVERY WARNING SIGNAL IN YOUR FAILING BODY"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S87": {
+   "scene": "cave",
+   "p": {
+    "mode": "pushup",
+    "hud": {
+     "title": "ADRENALINE",
+     "rows": [
+      [
+       "ARMS",
+       "MOVING"
+      ],
+      [
+       "LEGS",
+       "MOVING"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      33,
+      "EVERY WARNING SIGNAL IN YOUR FAILING BODY"
+     ],
+     [
+      30,
+      113,
+      "FORCING A SUDDEN BURST OF POWER INTO ARMS AND"
+     ],
+     [
+      105,
+      180,
+      "LEGS THAT COULD BARELY MOVE TWO SECONDS AGO."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S88": {
+   "scene": "close",
+   "p": {
+    "mode": "resolve",
+    "weather": "night",
+    "flakes": 0,
+    "hud": {
+     "title": "ADRENALINE",
+     "rows": [
+      [
+       "HEART",
+       "POUNDING"
+      ],
+      [
+       "FOCUS",
+       "CLEAR"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "LEGS THAT COULD BARELY MOVE TWO SECONDS AGO."
+     ],
+     [
+      2,
+      77,
+      "YOUR HEART POUNDS AGAINST YOUR RIBS AND CLEAR"
+     ],
+     [
+      69,
+      151,
+      "FOCUS CUTS STRAIGHT THROUGH THE FOG IN YOUR HEAD."
+     ],
+     [
+      151,
+      152,
+      "YOU STOP WASTING AIR TRYING TO YELL."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S89": {
+   "scene": "cave",
+   "p": {
+    "mode": "focus",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "AIR",
+       "SAVED"
+      ],
+      [
+       "EYES ON",
+       "THE BEAM"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      67,
+      "YOU STOP WASTING AIR TRYING TO YELL."
+     ],
+     [
+      67,
+      116,
+      "INSTEAD, YOU LOCK YOUR EYES ONTO THE THIN BEAM"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S90": {
+   "scene": "cave",
+   "p": {
+    "mode": "crawl",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "GOAL",
+       "THE BEAM"
+      ],
+      [
+       "MOVE",
+       "FORWARD"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      32,
+      "INSTEAD, YOU LOCK YOUR EYES ONTO THE THIN BEAM"
+     ],
+     [
+      24,
+      110,
+      "OF AFTERNOON SUNLIGHT SHINING DOWN PAST THE HOOD"
+     ],
+     [
+      102,
+      181,
+      "AND PULL YOURSELF FORWARD WITH EVERYTHING YOU"
+     ],
+     [
+      172,
+      198,
+      "HAVE LEFT."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S91": {
+   "scene": "brace",
+   "p": {
+    "hud": {
+     "title": "PLAN",
+     "rows": [
+      [
+       "STEP 1",
+       "BRACE SHOULDER"
+      ],
+      [
+       "TARGET",
+       "SIDE MIRROR"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "HAVE LEFT."
+     ],
+     [
+      2,
+      63,
+      "BRACING YOUR SHOULDER AGAINST THE BENT METAL"
+     ],
+     [
+      54,
+      74,
+      "FRAME, YOU GRAB THE CAR'S TWISTED SIDE MIRROR"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S92": {
+   "scene": "mirror",
+   "p": {
+    "hud": {
+     "title": "PLAN",
+     "rows": [
+      [
+       "STEP 2",
+       "GRAB + SNAP"
+      ],
+      [
+       "MIRROR",
+       "TWISTED BRACKET"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      61,
+      "FRAME, YOU GRAB THE CAR'S TWISTED SIDE MIRROR"
+     ],
+     [
+      52,
+      124,
+      "AND SNAP IT OFF ITS PLASTIC BRACKET WITH YOUR"
+     ],
+     [
+      116,
+      158,
+      "BODY'S LAST PUSH."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S93": {
+   "scene": "hold",
+   "p": {
+    "hud": {
+     "title": "PLAN",
+     "rows": [
+      [
+       "STEP 3",
+       "TILT INTO BEAM"
+      ],
+      [
+       "HANDS",
+       "BOTH BRUISED"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "BODY'S LAST PUSH."
+     ],
+     [
+      2,
+      51,
+      "HOLDING THE GLASS WITH BOTH STIFF"
+     ],
+     [
+      42,
+      137,
+      "BRUISED HANDS, YOU TILT IT INTO THE BEAM OF SUNLIGHT."
+     ],
+     [
+      137,
+      175,
+      "YOU AIM THE BRIGHT REFLECTION STRAIGHT UP THROUGH"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S94": {
+   "scene": "aim",
+   "p": {
+    "hud": {
+     "title": "PLAN",
+     "rows": [
+      [
+       "STEP 4",
+       "AIM UP THE GAP"
+      ],
+      [
+       "TARGET",
+       "PINES ON TOP"
+      ]
+     ]
+    },
+    "card": {
+     "at": 34,
+     "hold": 36,
+     "title": "SIGNAL",
+     "size": 84,
+     "y": 168,
+     "sub": "THROUGH THE GAP"
+    },
+    "caps": [
+     [
+      0,
+      36,
+      "YOU AIM THE BRIGHT REFLECTION STRAIGHT UP THROUGH"
+     ],
+     [
+      28,
+      101,
+      "THE NARROW GAP IN THE SNOW TOWARD THE PINE TREES"
+     ],
+     [
+      92,
+      131,
+      "ALONG THE TOP EDGE."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S95": {
+   "scene": "flash",
+   "p": {
+    "mode": "triple",
+    "hud": {
+     "title": "RIDGE",
+     "rows": [
+      [
+       "TIME",
+       "3:10 PM"
+      ],
+      [
+       "LIGHT",
+       "1 - 2 - 3 FLASHES"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "ALONG THE TOP EDGE."
+     ],
+     [
+      2,
+      78,
+      "UP ON THE HILL, THE RESCUE WORKER STOPS WALKING"
+     ],
+     [
+      70,
+      151,
+      "WHEN A SHARP FLASH OF LIGHT HITS THE DARK TREE"
+     ],
+     [
+      143,
+      169,
+      "TRUNKS."
+     ],
+     [
+      169,
+      208,
+      "IT FLASHES ONCE"
+     ],
+     [
+      208,
+      238,
+      "TWICE"
+     ],
+     [
+      238,
+      314,
+      "THREE TIMES IN A FAST PATTERN THAT DOES NOT HAPPEN"
+     ],
+     [
+      306,
+      334,
+      "NATURALLY.\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S96": {
+   "scene": "flash",
+   "p": {
+    "mode": "shout",
+    "hud": {
+     "title": "RIDGE",
+     "rows": [
+      [
+       "HANDLER",
+       "LOOK DOWN"
+      ],
+      [
+       "BELOW",
+       "GUARDRAIL"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "NATURALLY.\""
+     ],
+     [
+      2,
+      29,
+      "HOLD ON!"
+     ],
+     [
+      29,
+      94,
+      "LOOK DOWN BY THE GUARDRAIL- SOMETHING'S FLASHING"
+     ],
+     [
+      86,
+      119,
+      "THROUGH THE SNOW!\""
+     ],
+     [
+      119,
+      156,
+      "HE YELLS TO HIS PARTNER."
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S97": {
+   "scene": "flash",
+   "p": {
+    "mode": "turn",
+    "hud": {
+     "title": "RIDGE",
+     "rows": [
+      [
+       "SPOTTED",
+       "BROKEN GUARDRAIL"
+      ],
+      [
+       "DISTANCE",
+       "50 YARDS"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "HE YELLS TO HIS PARTNER."
+     ],
+     [
+      2,
+      83,
+      "HE TURNS AROUND, SPOTS THE BROKEN METAL GUARDRAIL"
+     ],
+     [
+      74,
+      107,
+      "FIFTY YARDS BACK, AND SHOUTS INTO HIS RADIO WHILE"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S98": {
+   "scene": "flash",
+   "p": {
+    "mode": "radio",
+    "hud": {
+     "title": "RIDGE",
+     "rows": [
+      [
+       "RADIO",
+       "DISPATCH"
+      ],
+      [
+       "DOG",
+       "PULLING TO DROP-OFF"
+      ]
+     ]
+    },
+    "card": {
+     "at": 40,
+     "hold": 70,
+     "title": "SHOVEL TEAM",
+     "size": 88,
+     "y": 800,
+     "sub": "SEND THEM NOW"
+    },
+    "caps": [
+     [
+      0,
+      52,
+      "FIFTY YARDS BACK, AND SHOUTS INTO HIS RADIO WHILE"
+     ],
+     [
+      44,
+      128,
+      "THE DOG PULLS TOWARD THE DROP- OFF:\" DISPATCH"
+     ],
+     [
+      128,
+      182,
+      "WE HAVE A MIRROR FLASH IN THE DITCH!"
+     ],
+     [
+      182,
+      232,
+      "SEND THE SHOVEL TEAM RIGHT NOW!\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S99": {
+   "scene": "pole",
+   "p": {
+    "hud": {
+     "title": "RESCUE",
+     "rows": [
+      [
+       "DISTANCE",
+       "15 FT"
+      ],
+      [
+       "POLE",
+       "THROUGH THE ROOF"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "SEND THE SHOVEL TEAM RIGHT NOW!\""
+     ],
+     [
+      2,
+      89,
+      "SECONDS LATER, A LONG METAL SEARCH POLE PUNCHES"
+     ],
+     [
+      80,
+      152,
+      "STRAIGHT THROUGH THE SNOW CEILING THREE INCHES"
+     ],
+     [
+      143,
+      178,
+      "FROM YOUR FACE."
+     ],
+     [
+      178,
+      192,
+      "RIGHT AFTER THAT, YOU HEAR SHOVELS DIGGING FAST"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S100": {
+   "scene": "shovels",
+   "p": {
+    "hud": {
+     "title": "RESCUE",
+     "rows": [
+      [
+       "TEAM",
+       "ABOVE HIM"
+      ],
+      [
+       "SHOVELS",
+       "DIGGING FAST"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      64,
+      "RIGHT AFTER THAT, YOU HEAR SHOVELS DIGGING FAST"
+     ],
+     [
+      56,
+      110,
+      "INTO THE PACKED SNOW OVERHEAD"
+     ],
+     [
+      110,
+      174,
+      "AND A LOUD VOICE SHOUTS THROUGH THE ICE:\""
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S101": {
+   "scene": "voice",
+   "p": {
+    "hud": {
+     "title": "RESCUE",
+     "rows": [
+      [
+       "VOICE",
+       "THROUGH THE ICE"
+      ],
+      [
+       "TEAM",
+       "COMING DOWN"
+      ]
+     ]
+    },
+    "card": {
+     "at": 6,
+     "hold": 38,
+     "title": "WE SEE YOU",
+     "size": 84,
+     "y": 168,
+     "sub": "HANG ON, BUDDY"
+    },
+    "caps": [
+     [
+      0,
+      8,
+      "AND A LOUD VOICE SHOUTS THROUGH THE ICE:\""
+     ],
+     [
+      2,
+      55,
+      "HANG ON, BUDDY, WE SEE YOU!"
+     ],
+     [
+      52,
+      95,
+      "WE'RE COMING DOWN!\""
+     ],
+     [
+      95,
+      96,
+      "A HOLE BREAKS OPEN TO THE BLUE SKY"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S102": {
+   "scene": "hole",
+   "p": {
+    "hud": {
+     "title": "RESCUE",
+     "rows": [
+      [
+       "HOLE",
+       "OPEN TO SKY"
+      ],
+      [
+       "HANDS",
+       "REACHING DOWN"
+      ]
+     ]
+    },
+    "caps": [
+     [
+      0,
+      61,
+      "A HOLE BREAKS OPEN TO THE BLUE SKY"
+     ],
+     [
+      61,
+      115,
+      "AND TWO GLOVED HANDS REACH DOWN INTO THE POCKET"
+     ]
+    ]
+   },
+   "vo": 0
+  },
+  "S103": {
+   "scene": "pull",
+   "p": {
+    "hud": {
+     "title": "RESCUE",
+     "rows": [
+      [
+       "GRIP",
+       "LOCKED"
+      ],
+      [
+       "OUT",
+       "PULLED FREE"
+      ]
+     ]
+    },
+    "card": {
+     "at": 16,
+     "hold": 44,
+     "title": "PULLED FREE",
+     "size": 88,
+     "y": 650,
+     "sub": "HE IS COMING HOME"
+    },
+    "caps": [
+     [
+      0,
+      21,
+      "AND TWO GLOVED HANDS REACH DOWN INTO THE POCKET"
+     ],
+     [
+      13,
+      60,
+      "TO PULL YOU UP OUT OF THE SNOW."
+     ]
+    ]
+   },
+   "vo": 0
+  }
+ }
+}

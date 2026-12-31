@@ -1,0 +1,6447 @@
+{
+ "id": "SnowBuried",
+ "slug": "snow-buried",
+ "topic": "What if you were buried in snow with no way out?",
+ "title": [
+  "WHAT IF YOU WERE",
+  "BURIED IN SNOW WITH NO WAY OUT?"
+ ],
+ "fps": 30,
+ "lead": 2,
+ "tail": 1.2,
+ "end": "f:19147",
+ "script": [
+  {
+   "beat": "P0",
+   "text": "The heater is set to seventy-two degrees while a heavy winter snowstorm hits the windshield outside. You are driving north through a mountain pass in Montana at two in the morning. On the passenger seat sits a wrapped box—a toy train set for your seven-year-old son, Leo."
+  },
+  {
+   "beat": "P1",
+   "text": "His birthday breakfast starts at eight o'clock sharp, and you promised your wife, Sarah, on the phone an hour ago that you would make it home before he woke up.   \"Drive slow on that pass,\" she told you before hanging up. \"Leo already has his train tracks laid out on the living room rug waiting for you.\""
+  },
+  {
+   "beat": "P2",
+   "text": "Halfway through a curve, the steering wheel suddenly goes completely loose.   There is no tire screech and no shake from the brakes. Beneath the fresh snow sits a flat sheet of black ice, where a thin layer of water removes almost all grip between your tires and the road."
+  },
+  {
+   "beat": "P3",
+   "text": "You turn the wheel left, and the car keeps sliding straight ahead.    \"No, no, grab the road,\" you think in a sudden flash of panic as the front bumper smashes right through the metal guardrail. For two seconds, your stomach drops as all four tires leave the road edge. Then the car slams nose-first into the deep, steep ditch below, and tons of loose snow slide down the hill to bury the whole car."
+  },
+  {
+   "beat": "P4",
+   "text": "Everything goes quiet, except for the engine cooling down under the hood and air leaking from a flat front tire. Your chest hurts from the seatbelt, and the driver’s window is cracked into a web of glass holding back a wall of snow.   You grab your phone off the floor. The screen lights up with one bar of signal, twelve percent battery, and a lock-screen photo of Sarah and Leo."
+  },
+  {
+   "beat": "P5",
+   "text": "\"Come on, please work, just connect,\" you whisper in your head as you swipe to call 911.   Before you can press call, the freezing cold air drains the battery power in an instant.   The charge drops straight from twelve percent to zero, and the screen goes black."
+  },
+  {
+   "beat": "P6",
+   "text": "The warm air inside the car leaks out fast through the cracked glass. You throw your shoulder into the driver’s door and push hard, but it does not move. Heavy packed snow presses tight against the outside of the car, locking every door shut like dry concrete.   \"If I stay in this seat, I freeze,\" you tell yourself. \"I have to get out now.\""
+  },
+  {
+   "beat": "P7",
+   "text": "You take your metal flashlight and smash out the rest of the cracked side window. Then you crawl sideways through the opening. Instead of open ground, you drop into a tight, waist-deep gap between the side of the car and the steep rock wall of the ditch."
+  },
+  {
+   "beat": "P8",
+   "text": "Loose snow pours into the gap and packs around your legs. You try to lift your right foot, and it will not move.   When loose snow gets packed down under weight and body heat, the snow crystals freeze together into one solid piece. Soft powder turns into a hard, cement-like block around your boots."
+  },
+  {
+   "beat": "P9",
+   "text": "You pull a folding seatbelt cutter from your coat pocket and bend forward in the tight gap. Using the metal tip, you chip away at the ice crust around your ankles.   \"Move, just move,\" you repeat over and over in your mind while breaking off hard chunks until your boots finally pull free."
+  },
+  {
+   "beat": "P10",
+   "text": "Just as you pull your knees up onto the car’s side step to rest, the shaking from your hammering travels up the rock wall.   A loud crack sounds above you.   A heavy wall of snow breaks loose from the hill, crashes down over the car roof, and buries your legs in total darkness."
+  },
+  {
+   "beat": "P11",
+   "text": "Three hours pass in the dark, and the cold reaches deep into your bones. Your muscles lock into hard, uncontrollable shakes as early hypothermia sets in. Your body burns through its stored energy just to keep your inside temperature from dropping. Above you, the metal roof of the car creaks under the heavy weight of the snow."
+  },
+  {
+   "beat": "P12",
+   "text": "You reach into your jacket pocket and feel the paper list you wrote with Leo two days ago—pancakes, bacon, and opening his train set before school.   In your head, you hear his excited voice from the kitchen table: \"Dad, promise you won't miss pancakes on my birthday.\""
+  },
+  {
+   "beat": "P13",
+   "text": "Your throat tightens as you picture Sarah standing in the kitchen with her coffee, checking the stove clock and wondering why your phone goes straight to voicemail.    \"I'm trying, Sarah,\" you think in the dark. \"Just hold on, I'm trying to get home.\""
+  },
+  {
+   "beat": "P14",
+   "text": "Then you feel a steady shake humming through the metal roof above your shoulder.   A heavy state snowplow and patrol truck are driving up the highway right above you. You can hear their loud engines and tire chains less than twenty feet over your head."
+  },
+  {
+   "beat": "P15",
+   "text": "You pull down your scarf and yell as loud as you can, slamming your metal tool against the car roof over and over.   \"Right here! Stop the truck! Look down!\" you scream in your head with every hit against the metal.   Up on the road, the plow’s yellow flashing lights shine across the snowbank, and the truck keeps driving at twenty-five miles an hour without stopping."
+  },
+  {
+   "beat": "P16",
+   "text": "It seems impossible that the driver missed that much noise, until you look at how snow blocks sound.   Deep, fresh snow is full of millions of tiny air pockets trapped between ice crystals. That makes it one of the best natural sound blockers on earth. Instead of letting sound waves reach the road, those tiny air spaces trap and soak up the noise."
+  },
+  {
+   "beat": "P17",
+   "text": "Your screams get cut down to nothing before they ever reach the top.    \"He didn't hear me,\" you think as the truck drives away down the mountain, leaving you in the dark again."
+  },
+  {
+   "beat": "P18",
+   "text": "By morning, the clouds clear above the mountain, and weak winter sunlight warms the top of the snow pile.   Fifteen feet down, a thin beam of daylight suddenly shines through a crack near the bent front hood of your car."
+  },
+  {
+   "beat": "P19",
+   "text": "Seconds later, an icy drop of water hits the back of your neck. Then more cold water drips onto your shoulder and chest.   Heat from the morning sun is melting the top layer of snow, sending freezing water dripping straight down through the cracks onto your clothes."
+  },
+  {
+   "beat": "P20",
+   "text": "Your cotton hoodie and winter jacket soak up the cold water. That starts the fastest danger in winter survival: rapid heat loss through water. Water pulls heat away from human skin roughly twenty-five times faster than cold air at the exact same temperature.   Your remaining body warmth starts draining out in a matter of moments."
+  },
+  {
+   "beat": "P21",
+   "text": "With your teeth chattering hard, you reach toward that narrow beam of sunlight near the hood and try to climb up the tilted front fender toward the crack.   The second your weight shifts onto the bent metal, the snow ceiling above you groans and drops.   Tons of wet, heavy snow sag down by six inches. The air pocket pinches tighter, and the roof will cave in completely if you climb any higher."
+  },
+  {
+   "beat": "P22",
+   "text": "You drop back down against the cold fender, completely out of options. Every way out is blocked, the plow missed you, and the snow above your head is ready to cave in. For the first time since the crash, you break down inside.    \"I can't do this anymore,\" a quiet voice gives up inside your head. \"Nobody knows where I am. It's over.\" You stop fighting and accept that you are never making it out of this hole."
+  },
+  {
+   "beat": "P23",
+   "text": "Time passes, and the hard shivering in your arms and legs begins to slow down. Soon, your body goes completely still.   To anyone who does not know how cold affects the body, stopping shivering feels like relief. In reality, it is one of the last warning signs before your body shuts down completely. Your inside body temperature has dropped below ninety degrees, and your brain no longer has the energy to make your muscles shake for heat."
+  },
+  {
+   "beat": "P24",
+   "text": "Inside your brain, low oxygen makes your nerves misfire. The tiny blood vessels in your skin fail and open up, sending warm blood from your chest rushing out to your hands and feet. Your brain gets tricked into thinking you are overheating.   Tears run down your cold cheeks as every good memory you have with your family hits you at once."
+  },
+  {
+   "beat": "P25",
+   "text": "You remember teaching Leo to ride his bike without training wheels in the driveway, yelling, \"Look Dad, I'm doing it!\"    You remember how he always held your thumb when walking across parking lots, and Sarah laughing at dinner last Sunday, saying, \"You two are joined at the hip.\""
+  },
+  {
+   "beat": "P26",
+   "text": "You are missing his seventh birthday, and the worst part is knowing he will spend his whole life wondering why his dad never came home.    \"I'm sorry, Leo,\" you think as your eyes start to close. \"I'm so sorry I broke my promise.\""
+  },
+  {
+   "beat": "P27",
+   "text": "Heavy exhaustion pins you down. You feel a strong urge to pull off your wet gloves, unzip your coat, and go to sleep right where you sit.   Your stiff fingers are already pulling at your left glove when you hear two sharp barks from the top edge of the ditch above.   Then a radio clicks on, and a rescue worker's voice carries through the trees: \"Nothing on this stretch! Let's check fifty yards west before we call it!\""
+  },
+  {
+   "beat": "P28",
+   "text": "Sarah called state troopers the moment after you missed eight o'clock, and a search-and-rescue dog has picked up your scent near the broken guardrail.   You open your mouth to yell, but your throat is swollen and stiff from the cold.   Only a weak, quiet wheeze comes out.   Above the trees, the handler calls out to his partner, \"Alright, pack it up, let's head west,\" and the sound of boots in the snow and barking starts moving away to the west."
+  },
+  {
+   "beat": "P29",
+   "text": "You have less than thirty seconds before the rescue team walks over the hill and disappears out of reach.   On paper, your body is completely done. Your muscles are locked, your body is shutting down, and you have zero physical energy left to burn."
+  },
+  {
+   "beat": "P30",
+   "text": "Then you picture Leo sitting by the front window in his pajamas, staring down the empty driveway on his seventh birthday, waiting for a dad who promised he would be there.    \"No,\" a voice snaps inside your head. \"Get up. He is not growing up without his dad.\""
+  },
+  {
+   "beat": "P31",
+   "text": "You think about him growing up without you, and a raw wave of love and refusal hits your chest. That feeling triggers one final, massive rush of emergency adrenaline straight through your body. A father’s will to get back to his kid overrides every warning signal in your failing body, forcing a sudden burst of power into arms and legs that could barely move two seconds ago."
+  },
+  {
+   "beat": "P32",
+   "text": "Your heart pounds against your ribs and clear focus cuts straight through the fog in your head. You stop wasting air trying to yell. Instead, you lock your eyes onto the thin beam of afternoon sunlight shining down past the hood and pull yourself forward with everything you have left."
+  },
+  {
+   "beat": "P33",
+   "text": "Bracing your shoulder against the bent metal frame, you grab the car’s twisted side mirror and snap it off its plastic bracket with your body’s last push. Holding the glass with both stiff, bruised hands, you tilt it into the beam of sunlight. You aim the bright reflection straight up through the narrow gap in the snow toward the pine trees along the top edge."
+  },
+  {
+   "beat": "P34",
+   "text": "Up on the hill, the rescue worker stops walking when a sharp flash of light hits the dark tree trunks. It flashes once, twice, three times in a fast pattern that does not happen naturally.   \"Hold on! Look down by the guardrail—something's flashing through the snow!\" he yells to his partner."
+  },
+  {
+   "beat": "P35",
+   "text": "He turns around, spots the broken metal guardrail fifty yards back, and shouts into his radio while the dog pulls toward the drop-off:   \"Dispatch, we have a mirror flash in the ditch! Send the shovel team right now!\""
+  },
+  {
+   "beat": "P36",
+   "text": "Seconds later, a long metal search pole punches straight through the snow ceiling three inches from your face. Right after that, you hear shovels digging fast into the packed snow overhead, and a loud voice shouts through the ice:    \"Hang on, buddy, we see you! We're coming down!\"   A hole breaks open to the blue sky, and two gloved hands reach down into the pocket to pull you up out of the snow ."
+  },
+  {
+   "beat": "end",
+   "text": "Hang on, buddy. We see you. We are coming down."
+  }
+ ],
+ "science": [
+  {
+   "claim": "Black ice is a thin layer of water on top of ice that removes almost all grip between tyres and the road.",
+   "working": "Studded-free rubber on wet ice has a coefficient of friction around 0.05 to 0.1, versus about 0.7 on dry asphalt. Tyre pressure and friction melt a microscopic water film (ice near 0 C), which lubricates the contact patch, so the wheel can turn freely with no tyre screech and no steering response.",
+   "source": "National Weather Service, winter driving / black ice guidance; tyre-ice friction measurements (e.g. SAE winter-tyre studies)."
+  },
+  {
+   "claim": "Packed snow freezes together into a hard, cement-like crust under weight and body heat.",
+   "working": "Fresh snow is 90 to 95 percent air by volume. Pressure and warmth (near 0 C / body heat) drive sintering: ice grains round off, necks grow and bonds form between crystals, so loose powder turns into a strong, dense mass — the same process that makes a snowball or a snow cave roof hold.",
+   "source": "Fierz et al., The International Classification for Seasonal Snow on the Ground (IHP-VII, 2009); snow sintering literature."
+  },
+  {
+   "claim": "Deep fresh snow is one of the best natural sound blockers on Earth: tiny air pockets trap and soak up sound.",
+   "working": "Fresh snow is porous (90 to 95 percent air). Sound enters the pore network and is scattered and dissipated as heat by viscous friction and by flexing ice grains, so the sound energy is absorbed within the top layers; deep dry snow can absorb well over 90 percent of incident sound energy (normal-incidence measurements depend on frequency, from about 50 to over 90 percent).",
+   "source": "American Geophysical Union / Journal of the Acoustical Society of America studies on sound absorption in snow (e.g. \"Sound absorption in snow\", JASA)."
+  },
+  {
+   "claim": "Water pulls heat away from human skin roughly 25 times faster than cold air at the same temperature.",
+   "working": "Thermal conductivity: water about 0.6 W/m/K, still air about 0.026 W/m/K, so water conducts about 23 times faster (commonly rounded to 25x). Add the heat capacity of water and the fact that wet clothing loses its insulating trapped air, and immersion or soaked clothes drain body heat far faster than air at the same temperature.",
+   "source": "Engineering ToolBox / CRC Handbook thermal conductivity of water and air; cold-water immersion survival literature (e.g. USCG / NOAA cold-water safety)."
+  },
+  {
+   "claim": "Early hypothermia starts below 95 degrees F (35 C); shivering stops below about 90 degrees F (32 C) as the brain runs out of energy to make muscles shake.",
+   "working": "Normal core temperature is about 98.6 F. Mild hypothermia is defined as a core below 95 F, where shivering is the main heat source and can raise heat production several-fold. As core falls below about 90 F (moderate to severe hypothermia) shivering usually stops, consciousness is depressed and the body can no longer generate enough heat; the thermometer card marks 95, 90 and 84 F.",
+   "source": "CDC / NIH StatPearls, Hypothermia (core below 95 F; shivering stops in moderate/severe hypothermia)."
+  },
+  {
+   "claim": "Low oxygen in the brain makes nerves misfire; skin blood vessels open and warm blood rushes to hands and feet, tricking the brain into thinking the body is overheating.",
+   "working": "As the brain cools and oxygen delivery falls, hypothalamic thermoregulation fails. Peripheral blood vessels that were tightly constricted dilate (vasodilation), sending warm core blood to the skin and extremities. This produces a sudden feeling of warmth and the paradoxical-undressing behaviour seen in severe hypothermia, even though it accelerates core heat loss.",
+   "source": "StatPearls, Hypothermia / Paradoxical Undressing; Wilderness Medical Society practice guidelines for accidental hypothermia."
+  },
+  {
+   "claim": "A sudden massive rush of adrenaline (epinephrine) can override exhaustion for a short burst of strength.",
+   "working": "Acute stress triggers the sympatho-adrenal medullary axis: the adrenal medulla releases epinephrine and norepinephrine. Heart rate and contractility rise, airways dilate, blood is shunted from skin and gut to skeletal muscle, and glycogen breaks down for fuel. This fight-or-flight response can briefly restore power and mask pain and fatigue, though it is short-lived and cannot restore lost body heat (the episode treats it as a last burst, not a rescue from hypothermia).",
+   "source": "StatPearls, Physiology of the Fight-or-Flight Response; Cannon, Bodily Changes in Pain, Hunger, Fear and Rage."
+  }
+ ],
+ "cast": [
+  "dad",
+  "leo",
+  "sarah",
+  "rescuer"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "road",
+   "key": 39,
+   "note": "Night mountain pass in a heavy snowstorm; the SUV pushes through falling snow."
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "set": "cab",
+   "key": 30,
+   "note": "Cab: heater set to 72 degrees, storm streaming past the windshield."
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "set": "road",
+   "key": 26,
+   "note": "The SUV drives north through the pass, headlights cutting the snow."
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "set": "road",
+   "key": 20,
+   "note": "Title, stage 1: WHAT IF YOU WERE."
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "set": "road",
+   "key": 48,
+   "note": "Title, stage 2: BURIED IN SNOW WITH NO WAY OUT?"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "set": "cab",
+   "key": 41,
+   "note": "Passenger seat: a wrapped box with a bow, snow sliding past the window."
+  },
+  {
+   "id": "S7",
+   "size": "close",
+   "set": "cab",
+   "key": 50,
+   "note": "Close on the wrapped toy-train set riding beside the driver."
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "set": "home",
+   "key": 31,
+   "note": "Warm kitchen: Dad at the griddle, Leo at the table, Sarah with her coffee."
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "home",
+   "key": 34,
+   "note": "Insert the wall clock: 7:45, forty-five minutes to breakfast."
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "set": "home",
+   "key": 64,
+   "note": "Sarah on the kitchen phone an hour ago, telling him to drive slow on that pass."
+  },
+  {
+   "id": "S11",
+   "size": "close",
+   "set": "home",
+   "key": 45,
+   "note": "Sarah, phone to her ear: Leo already has his train tracks out on the living-room rug."
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "home",
+   "key": 27,
+   "note": "Living room: Leo on the window seat watching the driveway for headlights."
+  },
+  {
+   "id": "S13",
+   "size": "medium",
+   "set": "home",
+   "key": 45,
+   "note": "Leo in profile at the big window, snow falling past the empty driveway."
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "set": "road",
+   "key": 39,
+   "note": "Halfway through a mountain curve at speed, snow drifting across the bend."
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "cab",
+   "key": 40,
+   "note": "Both hands on the wheel: the steering goes light and loose, no feel at all."
+  },
+  {
+   "id": "S16",
+   "size": "wide",
+   "set": "road",
+   "key": 46,
+   "note": "No screech, no shake: the SUV slides wide toward the guardrail."
+  },
+  {
+   "id": "S17",
+   "size": "wide",
+   "set": "sci",
+   "key": 58,
+   "note": "Science: cross-section of fresh snow, black ice and a thin water film on the asphalt."
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "set": "sci",
+   "key": 34,
+   "note": "Magnified tyre on the water film: tread grooves with nothing to grip."
+  },
+  {
+   "id": "S19",
+   "size": "wide",
+   "set": "sci",
+   "key": 39,
+   "note": "The whole road in one card: ice, water film, NO GRIP."
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "road",
+   "key": 55,
+   "note": "You turn left; the car keeps sliding straight toward the rail."
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "set": "road",
+   "key": 33,
+   "note": "Sliding straight at the guardrail, brake lights red, panic rising."
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "set": "cab",
+   "key": 41,
+   "note": "Panic at the wheel, snow filling the windshield."
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "set": "road",
+   "key": 39,
+   "note": "The front bumper smashes through the metal guardrail, sparks flying."
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "set": "road",
+   "key": 61,
+   "note": "Two seconds of falling: the SUV tumbles off the road edge over the dark drop."
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "set": "road",
+   "key": 23,
+   "note": "The last tyres leave the road lip, nose already over the dark."
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "set": "road",
+   "key": 54,
+   "note": "Nose-first into the steep ditch below, snow bursting up around the hood."
+  },
+  {
+   "id": "S27",
+   "size": "wide",
+   "set": "road",
+   "key": 61,
+   "note": "Tons of loose snow slide down the hill and swallow the whole car."
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "set": "road",
+   "key": 46,
+   "note": "Quiet after the slide: only a rounded mound of snow above the ditch."
+  },
+  {
+   "id": "S29",
+   "size": "medium",
+   "set": "cab",
+   "key": 25,
+   "note": "Black cab: engine ticking as it cools, flat tyre hissing somewhere below."
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "set": "road",
+   "key": 47,
+   "note": "The ditch exterior: snow packed tight against the car, the front tyre flat."
+  },
+  {
+   "id": "S31",
+   "size": "close",
+   "set": "cab",
+   "key": 39,
+   "note": "Seatbelt across the chest; a hand pressed to the bruise."
+  },
+  {
+   "id": "S32",
+   "size": "medium",
+   "set": "side",
+   "key": 31,
+   "note": "Driver window spider-webbed with cracks, a wall of packed snow behind it."
+  },
+  {
+   "id": "S33",
+   "size": "close",
+   "set": "side",
+   "key": 35,
+   "note": "The web of glass holding back the snow wall, frost creeping inward."
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "set": "cab",
+   "key": 30,
+   "note": "Reaching down into the footwell for the dropped phone."
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "set": "phone",
+   "key": 35,
+   "note": "Lock screen: one bar of signal, 12 percent battery, photo of Sarah and Leo."
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "set": "phone",
+   "key": 39,
+   "note": "Zoom on the battery: 12 percent, red."
+  },
+  {
+   "id": "S37",
+   "size": "close",
+   "set": "phone",
+   "key": 24,
+   "note": "The lock-screen photo: Sarah and Leo smiling together."
+  },
+  {
+   "id": "S38",
+   "size": "insert",
+   "set": "phone",
+   "key": 56,
+   "note": "Phone unlocked, dialling 911: COME ON, PLEASE WORK."
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "set": "phone",
+   "key": 36,
+   "note": "Thumb hovers over the green call button."
+  },
+  {
+   "id": "S40",
+   "size": "close",
+   "set": "phone",
+   "key": 17,
+   "note": "911 typed in, thumb pressing down."
+  },
+  {
+   "id": "S41",
+   "size": "insert",
+   "set": "phone",
+   "key": 61,
+   "note": "Cold air hits; the battery icon starts to fall from 12."
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "set": "phone",
+   "key": 55,
+   "note": "Battery drops 8... 4... 1... frost racing across the glass."
+  },
+  {
+   "id": "S43",
+   "size": "insert",
+   "set": "phone",
+   "key": 28,
+   "note": "Screen goes black; the call never leaves."
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "set": "cab",
+   "key": 53,
+   "note": "Warm air steaming out through the cracked glass into the cold."
+  },
+  {
+   "id": "S45",
+   "size": "medium",
+   "set": "cab",
+   "key": 40,
+   "note": "Shoulder into the driver door, shoving with everything."
+  },
+  {
+   "id": "S46",
+   "size": "close",
+   "set": "cab",
+   "key": 39,
+   "note": "The door budges not a hair; packed snow presses back from outside."
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "set": "side",
+   "key": 54,
+   "note": "Outside the door: heavy packed snow banked high against the glass like poured concrete."
+  },
+  {
+   "id": "S48",
+   "size": "close",
+   "set": "cab",
+   "key": 47,
+   "note": "Another shove at the door, still locked shut."
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "set": "cab",
+   "key": 31,
+   "note": "If I stay in this seat, I freeze. I have to get out now."
+  },
+  {
+   "id": "S50",
+   "size": "close",
+   "set": "cab",
+   "key": 42,
+   "note": "Eyes harden: get out now."
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "set": "side",
+   "key": 53,
+   "note": "Metal flashlight swings in and smashes the cracked side window."
+  },
+  {
+   "id": "S52",
+   "size": "medium",
+   "set": "side",
+   "key": 14,
+   "note": "Glass gone; snow and night air pour through the hole in the window."
+  },
+  {
+   "id": "S53",
+   "size": "medium",
+   "set": "under",
+   "key": 44,
+   "note": "Crawling sideways out through the window into the narrow gap beside the car."
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "set": "under",
+   "key": 35,
+   "note": "Instead of ground, a drop: into the waist-deep gap between car and rock wall."
+  },
+  {
+   "id": "S55",
+   "size": "wide",
+   "set": "under",
+   "key": 34,
+   "note": "Cutaway: the SUV nose-down in the ditch, Dad squeezed upright in the gap beside it."
+  },
+  {
+   "id": "S56",
+   "size": "medium",
+   "set": "under",
+   "key": 35,
+   "note": "Pressed between the cold car door and the steep rock wall."
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "set": "under",
+   "key": 58,
+   "note": "Loose snow pours into the gap and packs hard around his legs."
+  },
+  {
+   "id": "S58",
+   "size": "medium",
+   "set": "under",
+   "key": 51,
+   "note": "He tries to lift his right foot; it will not move an inch."
+  },
+  {
+   "id": "S59",
+   "size": "wide",
+   "set": "sci",
+   "key": 54,
+   "note": "Science: loose powder snow, 90 to 95 percent air."
+  },
+  {
+   "id": "S60",
+   "size": "wide",
+   "set": "sci",
+   "key": 56,
+   "note": "Weight and body heat press the snow; crystals pack close together."
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "set": "sci",
+   "key": 24,
+   "note": "Panel 2: weight and 37 degree body heat pressing the crystals."
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "set": "sci",
+   "key": 47,
+   "note": "Panel 3: crystals freeze into one cement-hard block around the boots."
+  },
+  {
+   "id": "S63",
+   "size": "medium",
+   "set": "under",
+   "key": 45,
+   "note": "He pulls a folding seatbelt cutter from his coat pocket."
+  },
+  {
+   "id": "S64",
+   "size": "close",
+   "set": "under",
+   "key": 52,
+   "note": "Bending forward in the tight gap, folding the cutter open."
+  },
+  {
+   "id": "S65",
+   "size": "medium",
+   "set": "under",
+   "key": 47,
+   "note": "The metal tip chips at the ice crust around his ankles."
+  },
+  {
+   "id": "S66",
+   "size": "close",
+   "set": "under",
+   "key": 57,
+   "note": "Chips flying: MOVE. JUST MOVE."
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "set": "under",
+   "key": 58,
+   "note": "Breaking off hard chunks until his boots finally pull free."
+  },
+  {
+   "id": "S68",
+   "size": "medium",
+   "set": "under",
+   "key": 54,
+   "note": "Knees pulled up onto the car side step to rest, shaking."
+  },
+  {
+   "id": "S69",
+   "size": "medium",
+   "set": "under",
+   "key": 48,
+   "note": "The shaking travels up through the rock wall."
+  },
+  {
+   "id": "S70",
+   "size": "wide",
+   "set": "under",
+   "key": 31,
+   "note": "A loud crack above: the snow wall on the hillside shifts."
+  },
+  {
+   "id": "S71",
+   "size": "wide",
+   "set": "under",
+   "key": 42,
+   "note": "The heavy wall of snow breaks loose and crashes down to the car roof."
+  },
+  {
+   "id": "S72",
+   "size": "medium",
+   "set": "under",
+   "key": 30,
+   "note": "Snow thunders over the car; his legs disappear under the slide."
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "set": "under",
+   "key": 37,
+   "note": "Cutaway: legs buried, the pocket plunged into total darkness."
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "set": "under",
+   "key": 64,
+   "note": "Three hours later: Dad curled in the pocket, shaking uncontrollably."
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "set": "under",
+   "key": 63,
+   "note": "Muscles locked in hard shakes; cold gone deep into the bones."
+  },
+  {
+   "id": "S76",
+   "size": "wide",
+   "set": "sci",
+   "key": 37,
+   "note": "Science: core temperature thermometer, hypothermia stages."
+  },
+  {
+   "id": "S77",
+   "size": "wide",
+   "set": "sci",
+   "key": 62,
+   "note": "Early hypothermia: the body burns stored fuel to hold its core temperature."
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "set": "under",
+   "key": 33,
+   "note": "Overhead the metal roof of the car creaks under the weight of snow."
+  },
+  {
+   "id": "S79",
+   "size": "medium",
+   "set": "under",
+   "key": 55,
+   "note": "The roof bows a little more; snow dust sifts down."
+  },
+  {
+   "id": "S80",
+   "size": "close",
+   "set": "under",
+   "key": 43,
+   "note": "His hand finds the folded paper list in his jacket pocket."
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "set": "under",
+   "key": 41,
+   "note": "He unfolds the list he wrote with Leo two days ago."
+  },
+  {
+   "id": "S82",
+   "size": "medium",
+   "set": "home",
+   "key": 37,
+   "note": "Memory: Dad and Leo at the table over the birthday list: pancakes, bacon, a train set."
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "set": "home",
+   "key": 35,
+   "note": "Memory: Leo on the living-room rug laying out his new train tracks before school."
+  },
+  {
+   "id": "S84",
+   "size": "close",
+   "set": "under",
+   "key": 24,
+   "note": "Back in the dark, the list shakes in his fingers."
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "set": "home",
+   "key": 48,
+   "note": "Leo at the kitchen table: Dad, promise you won't miss pancakes on my birthday."
+  },
+  {
+   "id": "S86",
+   "size": "close",
+   "set": "home",
+   "key": 31,
+   "note": "Leo nods, solemn: promise? Dad smiles back over the paper list."
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "set": "home",
+   "key": 42,
+   "note": "Sarah standing in the kitchen with her coffee, looking toward the window."
+  },
+  {
+   "id": "S88",
+   "size": "insert",
+   "set": "home",
+   "key": 51,
+   "note": "The stove and wall clock: past eight; the phone goes straight to voicemail."
+  },
+  {
+   "id": "S89",
+   "size": "medium",
+   "set": "home",
+   "key": 26,
+   "note": "Sarah's worried face, mug held tight."
+  },
+  {
+   "id": "S90",
+   "size": "close",
+   "set": "under",
+   "key": 65,
+   "note": "In the dark pocket: I'm trying, Sarah. Just hold on."
+  },
+  {
+   "id": "S91",
+   "size": "wide",
+   "set": "under",
+   "key": 64,
+   "note": "A steady hum through the metal roof above his shoulder."
+  },
+  {
+   "id": "S92",
+   "size": "wide",
+   "set": "road",
+   "key": 35,
+   "note": "Up on the ridge road: a heavy state snowplow with yellow beacons, grinding through the snow."
+  },
+  {
+   "id": "S93",
+   "size": "medium",
+   "set": "road",
+   "key": 47,
+   "note": "Plow blade throwing spray; a patrol truck following behind."
+  },
+  {
+   "id": "S94",
+   "size": "wide",
+   "set": "under",
+   "key": 48,
+   "note": "Cutaway: the plow and patrol truck pass directly over the snow above the pocket."
+  },
+  {
+   "id": "S95",
+   "size": "medium",
+   "set": "under",
+   "key": 50,
+   "note": "He hauls down his scarf and drags in a breath to yell."
+  },
+  {
+   "id": "S96",
+   "size": "medium",
+   "set": "under",
+   "key": 61,
+   "note": "He slams his metal tool against the car roof over and over."
+  },
+  {
+   "id": "S97",
+   "size": "close",
+   "set": "under",
+   "key": 31,
+   "note": "RIGHT HERE! STOP THE TRUCK! LOOK DOWN!"
+  },
+  {
+   "id": "S98",
+   "size": "close",
+   "set": "under",
+   "key": 62,
+   "note": "Every hit rings through the roof; he screams in his head."
+  },
+  {
+   "id": "S99",
+   "size": "wide",
+   "set": "road",
+   "key": 41,
+   "note": "Up on the road the plow's yellow lights sweep across the snowbank."
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "set": "road",
+   "key": 49,
+   "note": "Beacons flashing, blade spraying: the truck rolls on at twenty-five miles an hour."
+  },
+  {
+   "id": "S101",
+   "size": "wide",
+   "set": "road",
+   "key": 38,
+   "note": "Without slowing, without stopping, the plow passes over the buried car."
+  },
+  {
+   "id": "S102",
+   "size": "wide",
+   "set": "sci",
+   "key": 40,
+   "note": "Science: cutaway of the snowpack, the tiny air pockets drawn as bubbles."
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "set": "sci",
+   "key": 46,
+   "note": "How can the driver miss that much noise? Deep fresh snow is full of air pockets."
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "set": "sci",
+   "key": 40,
+   "note": "Zoom: millions of tiny air pockets trapped between ice crystals."
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "set": "sci",
+   "key": 40,
+   "note": "Air pocket inset: snow is one of the best natural sound blockers on earth."
+  },
+  {
+   "id": "S106",
+   "size": "wide",
+   "set": "sci",
+   "key": 58,
+   "note": "The pocket up to the plow: sound waves rising from Dad, dying in the snow."
+  },
+  {
+   "id": "S107",
+   "size": "wide",
+   "set": "sci",
+   "key": 47,
+   "note": "Air spaces trap and soak up the noise before it reaches the road."
+  },
+  {
+   "id": "S108",
+   "size": "medium",
+   "set": "sci",
+   "key": 66,
+   "note": "The plow driver hears none of it; the road is twenty feet away."
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "set": "under",
+   "key": 22,
+   "note": "The screams are cut down to nothing before they ever reach the top."
+  },
+  {
+   "id": "S110",
+   "size": "close",
+   "set": "under",
+   "key": 46,
+   "note": "He didn't hear me."
+  },
+  {
+   "id": "S111",
+   "size": "wide",
+   "set": "road",
+   "key": 35,
+   "note": "Dawn: the plow truck drives away down the mountain, beacons shrinking."
+  },
+  {
+   "id": "S112",
+   "size": "medium",
+   "set": "road",
+   "key": 30,
+   "note": "Tail lights and yellow beacons fade along the ridge road."
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "set": "under",
+   "key": 26,
+   "note": "Cutaway: darkness settles back over the ditch, Dad slumped against the rock."
+  },
+  {
+   "id": "S114",
+   "size": "wide",
+   "set": "road",
+   "key": 48,
+   "note": "Morning: the clouds clear and weak winter sun lays gold across the mountain pass."
+  },
+  {
+   "id": "S115",
+   "size": "wide",
+   "set": "road",
+   "key": 55,
+   "note": "Sunlight warms the top of the snow pile; the buried mound steams faintly."
+  },
+  {
+   "id": "S116",
+   "size": "wide",
+   "set": "under",
+   "key": 25,
+   "note": "Cutaway: fifteen feet down, a thin line of daylight appears at the top."
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "set": "under",
+   "key": 37,
+   "note": "A thin beam of daylight shines through a crack near the bent front hood."
+  },
+  {
+   "id": "S118",
+   "size": "medium",
+   "set": "under",
+   "key": 40,
+   "note": "The beam lands on Dad's face; his eyes open."
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "set": "under",
+   "key": 50,
+   "note": "An icy drop of water hits the back of his neck."
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "set": "under",
+   "key": 50,
+   "note": "More cold water drips onto his shoulder and chest."
+  },
+  {
+   "id": "S121",
+   "size": "wide",
+   "set": "under",
+   "key": 36,
+   "note": "Cutaway: morning sun melting the top layer of snow."
+  },
+  {
+   "id": "S122",
+   "size": "medium",
+   "set": "under",
+   "key": 48,
+   "note": "Meltwater runs down through the cracks in the ceiling."
+  },
+  {
+   "id": "S123",
+   "size": "close",
+   "set": "under",
+   "key": 51,
+   "note": "Freezing water splashes onto his jacket and hoodie."
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "set": "under",
+   "key": 46,
+   "note": "Cotton hoodie and winter jacket soak dark with cold water."
+  },
+  {
+   "id": "S125",
+   "size": "wide",
+   "set": "sci",
+   "key": 40,
+   "note": "Science: heat loss from skin, air versus water, the comparison bars."
+  },
+  {
+   "id": "S126",
+   "size": "wide",
+   "set": "sci",
+   "key": 48,
+   "note": "Same temperature, same skin: water pulls heat away about twenty-five times faster."
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "set": "sci",
+   "key": 46,
+   "note": "Zoom on the water body: heat streaming out of the soaked clothes."
+  },
+  {
+   "id": "S128",
+   "size": "medium",
+   "set": "sci",
+   "key": 63,
+   "note": "The water bar runs off the scale: 1x air, 25x water."
+  },
+  {
+   "id": "S129",
+   "size": "medium",
+   "set": "under",
+   "key": 60,
+   "note": "Remaining body warmth starts draining away in moments."
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "set": "under",
+   "key": 32,
+   "note": "Teeth chattering, Dad reaches toward the narrow beam and starts to climb the tilted fender."
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "set": "under",
+   "key": 41,
+   "note": "Pulling up the bent front fender toward the crack of light."
+  },
+  {
+   "id": "S132",
+   "size": "medium",
+   "set": "under",
+   "key": 63,
+   "note": "His weight shifts onto the bent metal."
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "set": "under",
+   "key": 40,
+   "note": "The snow ceiling above groans; a shower of powder drops."
+  },
+  {
+   "id": "S134",
+   "size": "wide",
+   "set": "under",
+   "key": 47,
+   "note": "Tons of wet, heavy snow sag down by six inches."
+  },
+  {
+   "id": "S135",
+   "size": "medium",
+   "set": "under",
+   "key": 36,
+   "note": "The air pocket pinches tighter; Dad ducks under the pressing snow."
+  },
+  {
+   "id": "S136",
+   "size": "medium",
+   "set": "under",
+   "key": 57,
+   "note": "The roof of the pocket will cave in completely if he climbs any higher."
+  },
+  {
+   "id": "S137",
+   "size": "wide",
+   "set": "under",
+   "key": 50,
+   "note": "Cutaway: the sagging ceiling nearly touches the car roof; he freezes."
+  },
+  {
+   "id": "S138",
+   "size": "medium",
+   "set": "under",
+   "key": 47,
+   "note": "He drops back down against the cold fender, completely out of options."
+  },
+  {
+   "id": "S139",
+   "size": "wide",
+   "set": "under",
+   "key": 65,
+   "note": "Every way out is blocked: the plow missed him, the snow above is ready to cave in."
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "set": "under",
+   "key": 34,
+   "note": "Above him the sagging ceiling hangs; the beam stays out of reach."
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "set": "under",
+   "key": 34,
+   "note": "For the first time since the crash, his face breaks."
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "set": "close",
+   "key": 29,
+   "note": "Close on Dad: eyes wet, jaw trembling."
+  },
+  {
+   "id": "S143",
+   "size": "close",
+   "set": "close",
+   "key": 37,
+   "note": "I can't do this anymore, says the quiet voice giving up inside."
+  },
+  {
+   "id": "S144",
+   "size": "close",
+   "set": "close",
+   "key": 20,
+   "note": "Nobody knows where I am."
+  },
+  {
+   "id": "S145",
+   "size": "close",
+   "set": "close",
+   "key": 41,
+   "note": "It's over. His eyes go distant."
+  },
+  {
+   "id": "S146",
+   "size": "close",
+   "set": "close",
+   "key": 26,
+   "note": "He stops fighting; he accepts the hole is where it ends."
+  },
+  {
+   "id": "S147",
+   "size": "wide",
+   "set": "under",
+   "key": 36,
+   "note": "Cutaway: the small figure slumped in the dark pocket."
+  },
+  {
+   "id": "S148",
+   "size": "wide",
+   "set": "under",
+   "key": 45,
+   "note": "The snow ceiling settles; the pocket goes quiet."
+  },
+  {
+   "id": "S149",
+   "size": "medium",
+   "set": "under",
+   "key": 35,
+   "note": "Time passes; the hard shivering in arms and legs begins to slow."
+  },
+  {
+   "id": "S150",
+   "size": "close",
+   "set": "under",
+   "key": 46,
+   "note": "The shakes grow smaller, slower."
+  },
+  {
+   "id": "S151",
+   "size": "wide",
+   "set": "under",
+   "key": 55,
+   "note": "Soon his body goes completely still."
+  },
+  {
+   "id": "S152",
+   "size": "close",
+   "set": "close",
+   "key": 51,
+   "note": "To anyone who does not know the cold, stopping shivering feels like relief."
+  },
+  {
+   "id": "S153",
+   "size": "wide",
+   "set": "sci",
+   "key": 52,
+   "note": "Science: stopping shivering is one of the last warning signs before the body shuts down."
+  },
+  {
+   "id": "S154",
+   "size": "wide",
+   "set": "sci",
+   "key": 29,
+   "note": "Core temperature keeps sliding down the thermometer."
+  },
+  {
+   "id": "S155",
+   "size": "medium",
+   "set": "under",
+   "key": 52,
+   "note": "Stillness in the pocket; the beam lies across his chest."
+  },
+  {
+   "id": "S156",
+   "size": "wide",
+   "set": "sci",
+   "key": 47,
+   "note": "Inside body temperature has dropped below ninety degrees."
+  },
+  {
+   "id": "S157",
+   "size": "close",
+   "set": "sci",
+   "key": 57,
+   "note": "The brain no longer has the energy to make his muscles shake for heat."
+  },
+  {
+   "id": "S158",
+   "size": "wide",
+   "set": "sci",
+   "key": 26,
+   "note": "Science: inside the brain, low oxygen makes nerves misfire."
+  },
+  {
+   "id": "S159",
+   "size": "wide",
+   "set": "sci",
+   "key": 44,
+   "note": "Tiny blood vessels in the skin fail and open wide."
+  },
+  {
+   "id": "S160",
+   "size": "medium",
+   "set": "sci",
+   "key": 53,
+   "note": "Zoom on the torso: warm blood from the chest rushes out to hands and feet."
+  },
+  {
+   "id": "S161",
+   "size": "medium",
+   "set": "sci",
+   "key": 58,
+   "note": "Hands and feet flush warm; the core keeps cooling."
+  },
+  {
+   "id": "S162",
+   "size": "wide",
+   "set": "sci",
+   "key": 52,
+   "note": "The brain is tricked into thinking he is overheating."
+  },
+  {
+   "id": "S163",
+   "size": "close",
+   "set": "close",
+   "key": 39,
+   "note": "Tears run down his cold cheeks."
+  },
+  {
+   "id": "S164",
+   "size": "close",
+   "set": "close",
+   "key": 41,
+   "note": "Every good memory with his family hits him at once."
+  },
+  {
+   "id": "S165",
+   "size": "wide",
+   "set": "home",
+   "key": 34,
+   "note": "Memory: sunny driveway, Dad teaching Leo to ride without training wheels."
+  },
+  {
+   "id": "S166",
+   "size": "wide",
+   "set": "home",
+   "key": 58,
+   "note": "Leo pedals free for the first time, Dad running behind."
+  },
+  {
+   "id": "S167",
+   "size": "medium",
+   "set": "home",
+   "key": 25,
+   "note": "Leo yelling back: Look Dad, I'm doing it!"
+  },
+  {
+   "id": "S168",
+   "size": "close",
+   "set": "home",
+   "key": 58,
+   "note": "Memory: a small hand holding Dad's thumb across the parking lot."
+  },
+  {
+   "id": "S169",
+   "size": "wide",
+   "set": "home",
+   "key": 41,
+   "note": "Memory: dinner, Sarah laughing, Leo beside Dad: you two are joined at the hip."
+  },
+  {
+   "id": "S170",
+   "size": "wide",
+   "set": "home",
+   "key": 41,
+   "note": "Birthday morning: Leo at the window in his pajamas, staring down the empty driveway."
+  },
+  {
+   "id": "S171",
+   "size": "medium",
+   "set": "home",
+   "key": 35,
+   "note": "He is missing his seventh birthday."
+  },
+  {
+   "id": "S172",
+   "size": "medium",
+   "set": "home",
+   "key": 48,
+   "note": "He will spend his whole life wondering why his dad never came home."
+  },
+  {
+   "id": "S173",
+   "size": "close",
+   "set": "close",
+   "key": 52,
+   "note": "Close on Dad: I'm sorry, Leo."
+  },
+  {
+   "id": "S174",
+   "size": "close",
+   "set": "close",
+   "key": 34,
+   "note": "His eyes begin to close: I'm so sorry I broke my promise."
+  },
+  {
+   "id": "S175",
+   "size": "medium",
+   "set": "under",
+   "key": 54,
+   "note": "Heavy exhaustion pins him down in the pocket."
+  },
+  {
+   "id": "S176",
+   "size": "close",
+   "set": "under",
+   "key": 56,
+   "note": "Stiff fingers pull at the wet left glove; the urge to sleep is huge."
+  },
+  {
+   "id": "S177",
+   "size": "close",
+   "set": "close",
+   "key": 34,
+   "note": "His eyelids droop; he is almost gone."
+  },
+  {
+   "id": "S178",
+   "size": "close",
+   "set": "close",
+   "key": 40,
+   "note": "Then something changes: his eyes flick up."
+  },
+  {
+   "id": "S179",
+   "size": "wide",
+   "set": "res",
+   "key": 33,
+   "note": "Up on the rim: the search dog barking twice, sharp and close."
+  },
+  {
+   "id": "S180",
+   "size": "medium",
+   "set": "res",
+   "key": 33,
+   "note": "Two sharp barks from the top edge of the ditch above."
+  },
+  {
+   "id": "S181",
+   "size": "medium",
+   "set": "res",
+   "key": 37,
+   "note": "A radio clicks on in a rescue worker's glove."
+  },
+  {
+   "id": "S182",
+   "size": "medium",
+   "set": "res",
+   "key": 52,
+   "note": "Voice through the trees: Nothing on this stretch!"
+  },
+  {
+   "id": "S183",
+   "size": "medium",
+   "set": "res",
+   "key": 40,
+   "note": "Let's check fifty yards west before we call it."
+  },
+  {
+   "id": "S184",
+   "size": "wide",
+   "set": "res",
+   "key": 56,
+   "note": "Sarah called the state troopers the moment he missed eight o'clock."
+  },
+  {
+   "id": "S185",
+   "size": "medium",
+   "set": "res",
+   "key": 58,
+   "note": "The search-and-rescue dog sniffs hard at the snow near the broken guardrail."
+  },
+  {
+   "id": "S186",
+   "size": "close",
+   "set": "close",
+   "key": 26,
+   "note": "He opens his mouth to yell, throat swollen and stiff from the cold."
+  },
+  {
+   "id": "S187",
+   "size": "close",
+   "set": "close",
+   "key": 48,
+   "note": "Only a weak, quiet wheeze comes out."
+  },
+  {
+   "id": "S188",
+   "size": "close",
+   "set": "under",
+   "key": 44,
+   "note": "A thin puff of breath rises from his lips: barely a sound."
+  },
+  {
+   "id": "S189",
+   "size": "wide",
+   "set": "res",
+   "key": 44,
+   "note": "Above the trees the handler calls to his partner."
+  },
+  {
+   "id": "S190",
+   "size": "wide",
+   "set": "res",
+   "key": 35,
+   "note": "Alright, pack it up. Let's head west."
+  },
+  {
+   "id": "S191",
+   "size": "medium",
+   "set": "res",
+   "key": 65,
+   "note": "Boots and paws break through the snow, heading away to the west."
+  },
+  {
+   "id": "S192",
+   "size": "wide",
+   "set": "res",
+   "key": 56,
+   "note": "The team walks along the ridge; less than thirty seconds before they disappear."
+  },
+  {
+   "id": "S193",
+   "size": "wide",
+   "set": "res",
+   "key": 51,
+   "note": "They are about to walk over the hill and out of reach."
+  },
+  {
+   "id": "S194",
+   "size": "wide",
+   "set": "sci",
+   "key": 27,
+   "note": "On paper, the body is completely done."
+  },
+  {
+   "id": "S195",
+   "size": "wide",
+   "set": "sci",
+   "key": 50,
+   "note": "Status board: core 88.9, shivering stopped, muscles locked."
+  },
+  {
+   "id": "S196",
+   "size": "medium",
+   "set": "sci",
+   "key": 39,
+   "note": "Zero physical energy left to burn; time left under thirty seconds."
+  },
+  {
+   "id": "S197",
+   "size": "wide",
+   "set": "home",
+   "key": 29,
+   "note": "He pictures Leo by the front window in his pajamas, staring down the empty driveway."
+  },
+  {
+   "id": "S198",
+   "size": "medium",
+   "set": "home",
+   "key": 36,
+   "note": "His seventh birthday, waiting for a dad who promised he would be there."
+  },
+  {
+   "id": "S199",
+   "size": "close",
+   "set": "home",
+   "key": 40,
+   "note": "Leo's small face at the glass, the driveway white and empty behind him."
+  },
+  {
+   "id": "S200",
+   "size": "close",
+   "set": "home",
+   "key": 47,
+   "note": "Waiting, and waiting."
+  },
+  {
+   "id": "S201",
+   "size": "close",
+   "set": "close",
+   "key": 40,
+   "note": "No, a voice snaps inside his head."
+  },
+  {
+   "id": "S202",
+   "size": "close",
+   "set": "close",
+   "key": 48,
+   "note": "Get up. He is not growing up without his dad."
+  },
+  {
+   "id": "S203",
+   "size": "wide",
+   "set": "sci",
+   "key": 63,
+   "note": "Science: a raw wave of love and refusal hits the chest; the brain's alarm fires."
+  },
+  {
+   "id": "S204",
+   "size": "wide",
+   "set": "sci",
+   "key": 61,
+   "note": "One final massive rush of emergency adrenaline straight through the body."
+  },
+  {
+   "id": "S205",
+   "size": "medium",
+   "set": "sci",
+   "key": 53,
+   "note": "The adrenal glands dump the surge; the heart hammers, airways open."
+  },
+  {
+   "id": "S206",
+   "size": "medium",
+   "set": "sci",
+   "key": 62,
+   "note": "A father's will overrides every warning signal in the failing body."
+  },
+  {
+   "id": "S207",
+   "size": "medium",
+   "set": "under",
+   "key": 56,
+   "note": "A sudden burst of power into arms and legs that could barely move a moment ago."
+  },
+  {
+   "id": "S208",
+   "size": "close",
+   "set": "close",
+   "key": 42,
+   "note": "His eyes snap open: resolve."
+  },
+  {
+   "id": "S209",
+   "size": "close",
+   "set": "close",
+   "key": 31,
+   "note": "His heart pounds against his ribs; the fog in his head clears."
+  },
+  {
+   "id": "S210",
+   "size": "close",
+   "set": "close",
+   "key": 51,
+   "note": "Clear focus: stop wasting air trying to yell."
+  },
+  {
+   "id": "S211",
+   "size": "medium",
+   "set": "under",
+   "key": 35,
+   "note": "His eyes lock onto the thin beam of afternoon sunlight shining down past the hood."
+  },
+  {
+   "id": "S212",
+   "size": "close",
+   "set": "under",
+   "key": 28,
+   "note": "The beam glows gold against the blue snow shadow."
+  },
+  {
+   "id": "S213",
+   "size": "medium",
+   "set": "under",
+   "key": 62,
+   "note": "He pulls himself forward with everything he has left."
+  },
+  {
+   "id": "S214",
+   "size": "medium",
+   "set": "under",
+   "key": 46,
+   "note": "Up over the bent fender, dragging himself toward the light."
+  },
+  {
+   "id": "S215",
+   "size": "medium",
+   "set": "under",
+   "key": 40,
+   "note": "He braces his shoulder against the bent metal frame."
+  },
+  {
+   "id": "S216",
+   "size": "medium",
+   "set": "under",
+   "key": 31,
+   "note": "His hand closes on the car's twisted side mirror."
+  },
+  {
+   "id": "S217",
+   "size": "close",
+   "set": "under",
+   "key": 17,
+   "note": "He snaps the mirror off its plastic bracket with his body's last push."
+  },
+  {
+   "id": "S218",
+   "size": "medium",
+   "set": "under",
+   "key": 37,
+   "note": "Holding the glass in both stiff, bruised hands."
+  },
+  {
+   "id": "S219",
+   "size": "medium",
+   "set": "under",
+   "key": 56,
+   "note": "He tilts the mirror into the beam of sunlight."
+  },
+  {
+   "id": "S220",
+   "size": "close",
+   "set": "under",
+   "key": 40,
+   "note": "The reflection flares bright in the glass."
+  },
+  {
+   "id": "S221",
+   "size": "wide",
+   "set": "under",
+   "key": 33,
+   "note": "He aims the bright reflection straight up through the narrow gap in the snow, toward the pines along the top edge."
+  },
+  {
+   "id": "S222",
+   "size": "close",
+   "set": "under",
+   "key": 39,
+   "note": "A thin blade of light climbs the gap toward the trees."
+  },
+  {
+   "id": "S223",
+   "size": "wide",
+   "set": "res",
+   "key": 42,
+   "note": "Up on the hill, the rescue worker stops walking."
+  },
+  {
+   "id": "S224",
+   "size": "medium",
+   "set": "res",
+   "key": 50,
+   "note": "A sharp flash of light hits the dark tree trunks."
+  },
+  {
+   "id": "S225",
+   "size": "medium",
+   "set": "res",
+   "key": 19,
+   "note": "It flashes once, twice..."
+  },
+  {
+   "id": "S226",
+   "size": "medium",
+   "set": "res",
+   "key": 38,
+   "note": "...three times, fast."
+  },
+  {
+   "id": "S227",
+   "size": "close",
+   "set": "res",
+   "key": 31,
+   "note": "A pattern that does not happen naturally."
+  },
+  {
+   "id": "S228",
+   "size": "medium",
+   "set": "res",
+   "key": 36,
+   "note": "He yells to his partner: Hold on! Look down by the guardrail!"
+  },
+  {
+   "id": "S229",
+   "size": "medium",
+   "set": "res",
+   "key": 49,
+   "note": "Something's flashing through the snow!"
+  },
+  {
+   "id": "S230",
+   "size": "medium",
+   "set": "res",
+   "key": 58,
+   "note": "He turns, spots the broken metal guardrail fifty yards back."
+  },
+  {
+   "id": "S231",
+   "size": "medium",
+   "set": "res",
+   "key": 55,
+   "note": "The dog strains at the lead, pulling toward the drop-off."
+  },
+  {
+   "id": "S232",
+   "size": "medium",
+   "set": "res",
+   "key": 44,
+   "note": "He shouts into his radio: Dispatch, we have a mirror flash in the ditch!"
+  },
+  {
+   "id": "S233",
+   "size": "close",
+   "set": "res",
+   "key": 28,
+   "note": "Send the shovel team right now!"
+  },
+  {
+   "id": "S234",
+   "size": "wide",
+   "set": "under",
+   "key": 38,
+   "note": "Seconds later a long metal search pole punches through the snow ceiling inches from his face."
+  },
+  {
+   "id": "S235",
+   "size": "close",
+   "set": "under",
+   "key": 31,
+   "note": "The metal pole slams down through the packed snow in a burst of crystals."
+  },
+  {
+   "id": "S236",
+   "size": "close",
+   "set": "close",
+   "key": 35,
+   "note": "The tip of the pole bursts through the packed snow right beside him."
+  },
+  {
+   "id": "S237",
+   "size": "medium",
+   "set": "under",
+   "key": 39,
+   "note": "Snow chunks rain down as shovels start digging fast overhead."
+  },
+  {
+   "id": "S238",
+   "size": "wide",
+   "set": "res",
+   "key": 56,
+   "note": "Up on the surface the shovel team digs into the packed snow, throwing it aside."
+  },
+  {
+   "id": "S239",
+   "size": "medium",
+   "set": "res",
+   "key": 52,
+   "note": "POV from the pocket: the ceiling gives way to a ragged patch of sky."
+  },
+  {
+   "id": "S240",
+   "size": "medium",
+   "set": "res",
+   "key": 37,
+   "note": "A loud voice through the ice: Hang on, buddy, we see you! We're coming down!"
+  },
+  {
+   "id": "S241",
+   "size": "wide",
+   "set": "res",
+   "key": 34,
+   "note": "The hole breaks wide open to blue sky; two gloved hands reach down."
+  },
+  {
+   "id": "S242",
+   "size": "wide",
+   "set": "res",
+   "key": 38,
+   "note": "Two gloved hands close on his and pull him up out of the snow."
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "f:63"
+  },
+  {
+   "shot": "S3",
+   "at": "f:119"
+  },
+  {
+   "shot": "S4",
+   "at": "f:167"
+  },
+  {
+   "shot": "S5",
+   "at": "f:204"
+  },
+  {
+   "shot": "S6",
+   "at": "f:292"
+  },
+  {
+   "shot": "S7",
+   "at": "f:368"
+  },
+  {
+   "shot": "S8",
+   "at": "f:459"
+  },
+  {
+   "shot": "S9",
+   "at": "f:517"
+  },
+  {
+   "shot": "S10",
+   "at": "f:579"
+  },
+  {
+   "shot": "S11",
+   "at": "f:696"
+  },
+  {
+   "shot": "S12",
+   "at": "f:778"
+  },
+  {
+   "shot": "S13",
+   "at": "f:828"
+  },
+  {
+   "shot": "S14",
+   "at": "f:911"
+  },
+  {
+   "shot": "S15",
+   "at": "f:982"
+  },
+  {
+   "shot": "S16",
+   "at": "f:1055"
+  },
+  {
+   "shot": "S17",
+   "at": "f:1140"
+  },
+  {
+   "shot": "S18",
+   "at": "f:1246"
+  },
+  {
+   "shot": "S19",
+   "at": "f:1309"
+  },
+  {
+   "shot": "S20",
+   "at": "f:1380"
+  },
+  {
+   "shot": "S21",
+   "at": "f:1481"
+  },
+  {
+   "shot": "S22",
+   "at": "f:1541"
+  },
+  {
+   "shot": "S23",
+   "at": "f:1616"
+  },
+  {
+   "shot": "S24",
+   "at": "f:1688"
+  },
+  {
+   "shot": "S25",
+   "at": "f:1799"
+  },
+  {
+   "shot": "S26",
+   "at": "f:1842"
+  },
+  {
+   "shot": "S27",
+   "at": "f:1941"
+  },
+  {
+   "shot": "S28",
+   "at": "f:2053"
+  },
+  {
+   "shot": "S29",
+   "at": "f:2138"
+  },
+  {
+   "shot": "S30",
+   "at": "f:2184"
+  },
+  {
+   "shot": "S31",
+   "at": "f:2270"
+  },
+  {
+   "shot": "S32",
+   "at": "f:2342"
+  },
+  {
+   "shot": "S33",
+   "at": "f:2399"
+  },
+  {
+   "shot": "S34",
+   "at": "f:2464"
+  },
+  {
+   "shot": "S35",
+   "at": "f:2520"
+  },
+  {
+   "shot": "S36",
+   "at": "f:2585"
+  },
+  {
+   "shot": "S37",
+   "at": "f:2656"
+  },
+  {
+   "shot": "S38",
+   "at": "f:2700"
+  },
+  {
+   "shot": "S39",
+   "at": "f:2802"
+  },
+  {
+   "shot": "S40",
+   "at": "f:2869"
+  },
+  {
+   "shot": "S41",
+   "at": "f:2901"
+  },
+  {
+   "shot": "S42",
+   "at": "f:3012"
+  },
+  {
+   "shot": "S43",
+   "at": "f:3113"
+  },
+  {
+   "shot": "S44",
+   "at": "f:3165"
+  },
+  {
+   "shot": "S45",
+   "at": "f:3262"
+  },
+  {
+   "shot": "S46",
+   "at": "f:3336"
+  },
+  {
+   "shot": "S47",
+   "at": "f:3407"
+  },
+  {
+   "shot": "S48",
+   "at": "f:3506"
+  },
+  {
+   "shot": "S49",
+   "at": "f:3592"
+  },
+  {
+   "shot": "S50",
+   "at": "f:3650"
+  },
+  {
+   "shot": "S51",
+   "at": "f:3728"
+  },
+  {
+   "shot": "S52",
+   "at": "f:3825"
+  },
+  {
+   "shot": "S53",
+   "at": "f:3852"
+  },
+  {
+   "shot": "S54",
+   "at": "f:3932"
+  },
+  {
+   "shot": "S55",
+   "at": "f:3996"
+  },
+  {
+   "shot": "S56",
+   "at": "f:4059"
+  },
+  {
+   "shot": "S57",
+   "at": "f:4124"
+  },
+  {
+   "shot": "S58",
+   "at": "f:4230"
+  },
+  {
+   "shot": "S59",
+   "at": "f:4323"
+  },
+  {
+   "shot": "S60",
+   "at": "f:4422"
+  },
+  {
+   "shot": "S61",
+   "at": "f:4524"
+  },
+  {
+   "shot": "S62",
+   "at": "f:4569"
+  },
+  {
+   "shot": "S63",
+   "at": "f:4656"
+  },
+  {
+   "shot": "S64",
+   "at": "f:4739"
+  },
+  {
+   "shot": "S65",
+   "at": "f:4835"
+  },
+  {
+   "shot": "S66",
+   "at": "f:4921"
+  },
+  {
+   "shot": "S67",
+   "at": "f:5026"
+  },
+  {
+   "shot": "S68",
+   "at": "f:5133"
+  },
+  {
+   "shot": "S69",
+   "at": "f:5232"
+  },
+  {
+   "shot": "S70",
+   "at": "f:5321"
+  },
+  {
+   "shot": "S71",
+   "at": "f:5379"
+  },
+  {
+   "shot": "S72",
+   "at": "f:5457"
+  },
+  {
+   "shot": "S73",
+   "at": "f:5513"
+  },
+  {
+   "shot": "S74",
+   "at": "f:5581"
+  },
+  {
+   "shot": "S75",
+   "at": "f:5698"
+  },
+  {
+   "shot": "S76",
+   "at": "f:5813"
+  },
+  {
+   "shot": "S77",
+   "at": "f:5882"
+  },
+  {
+   "shot": "S78",
+   "at": "f:5996"
+  },
+  {
+   "shot": "S79",
+   "at": "f:6056"
+  },
+  {
+   "shot": "S80",
+   "at": "f:6157"
+  },
+  {
+   "shot": "S81",
+   "at": "f:6236"
+  },
+  {
+   "shot": "S82",
+   "at": "f:6311"
+  },
+  {
+   "shot": "S83",
+   "at": "f:6380"
+  },
+  {
+   "shot": "S84",
+   "at": "f:6444"
+  },
+  {
+   "shot": "S85",
+   "at": "f:6488"
+  },
+  {
+   "shot": "S86",
+   "at": "f:6577"
+  },
+  {
+   "shot": "S87",
+   "at": "f:6635"
+  },
+  {
+   "shot": "S88",
+   "at": "f:6712"
+  },
+  {
+   "shot": "S89",
+   "at": "f:6806"
+  },
+  {
+   "shot": "S90",
+   "at": "f:6855"
+  },
+  {
+   "shot": "S91",
+   "at": "f:6974"
+  },
+  {
+   "shot": "S92",
+   "at": "f:7092"
+  },
+  {
+   "shot": "S93",
+   "at": "f:7157"
+  },
+  {
+   "shot": "S94",
+   "at": "f:7244"
+  },
+  {
+   "shot": "S95",
+   "at": "f:7332"
+  },
+  {
+   "shot": "S96",
+   "at": "f:7423"
+  },
+  {
+   "shot": "S97",
+   "at": "f:7534"
+  },
+  {
+   "shot": "S98",
+   "at": "f:7592"
+  },
+  {
+   "shot": "S99",
+   "at": "f:7706"
+  },
+  {
+   "shot": "S100",
+   "at": "f:7782"
+  },
+  {
+   "shot": "S101",
+   "at": "f:7872"
+  },
+  {
+   "shot": "S102",
+   "at": "f:7942"
+  },
+  {
+   "shot": "S103",
+   "at": "f:8016"
+  },
+  {
+   "shot": "S104",
+   "at": "f:8101"
+  },
+  {
+   "shot": "S105",
+   "at": "f:8175"
+  },
+  {
+   "shot": "S106",
+   "at": "f:8249"
+  },
+  {
+   "shot": "S107",
+   "at": "f:8355"
+  },
+  {
+   "shot": "S108",
+   "at": "f:8442"
+  },
+  {
+   "shot": "S109",
+   "at": "f:8562"
+  },
+  {
+   "shot": "S110",
+   "at": "f:8603"
+  },
+  {
+   "shot": "S111",
+   "at": "f:8687"
+  },
+  {
+   "shot": "S112",
+   "at": "f:8752"
+  },
+  {
+   "shot": "S113",
+   "at": "f:8808"
+  },
+  {
+   "shot": "S114",
+   "at": "f:8856"
+  },
+  {
+   "shot": "S115",
+   "at": "f:8945"
+  },
+  {
+   "shot": "S116",
+   "at": "f:9045"
+  },
+  {
+   "shot": "S117",
+   "at": "f:9091"
+  },
+  {
+   "shot": "S118",
+   "at": "f:9159"
+  },
+  {
+   "shot": "S119",
+   "at": "f:9232"
+  },
+  {
+   "shot": "S120",
+   "at": "f:9324"
+  },
+  {
+   "shot": "S121",
+   "at": "f:9415"
+  },
+  {
+   "shot": "S122",
+   "at": "f:9482"
+  },
+  {
+   "shot": "S123",
+   "at": "f:9570"
+  },
+  {
+   "shot": "S124",
+   "at": "f:9664"
+  },
+  {
+   "shot": "S125",
+   "at": "f:9749"
+  },
+  {
+   "shot": "S126",
+   "at": "f:9822"
+  },
+  {
+   "shot": "S127",
+   "at": "f:9911"
+  },
+  {
+   "shot": "S128",
+   "at": "f:9995"
+  },
+  {
+   "shot": "S129",
+   "at": "f:10110"
+  },
+  {
+   "shot": "S130",
+   "at": "f:10220"
+  },
+  {
+   "shot": "S131",
+   "at": "f:10279"
+  },
+  {
+   "shot": "S132",
+   "at": "f:10354"
+  },
+  {
+   "shot": "S133",
+   "at": "f:10470"
+  },
+  {
+   "shot": "S134",
+   "at": "f:10544"
+  },
+  {
+   "shot": "S135",
+   "at": "f:10631"
+  },
+  {
+   "shot": "S136",
+   "at": "f:10697"
+  },
+  {
+   "shot": "S137",
+   "at": "f:10802"
+  },
+  {
+   "shot": "S138",
+   "at": "f:10894"
+  },
+  {
+   "shot": "S139",
+   "at": "f:10980"
+  },
+  {
+   "shot": "S140",
+   "at": "f:11099"
+  },
+  {
+   "shot": "S141",
+   "at": "f:11162"
+  },
+  {
+   "shot": "S142",
+   "at": "f:11225"
+  },
+  {
+   "shot": "S143",
+   "at": "f:11279"
+  },
+  {
+   "shot": "S144",
+   "at": "f:11347"
+  },
+  {
+   "shot": "S145",
+   "at": "f:11384"
+  },
+  {
+   "shot": "S146",
+   "at": "f:11459"
+  },
+  {
+   "shot": "S147",
+   "at": "f:11508"
+  },
+  {
+   "shot": "S148",
+   "at": "f:11574"
+  },
+  {
+   "shot": "S149",
+   "at": "f:11657"
+  },
+  {
+   "shot": "S150",
+   "at": "f:11722"
+  },
+  {
+   "shot": "S151",
+   "at": "f:11807"
+  },
+  {
+   "shot": "S152",
+   "at": "f:11907"
+  },
+  {
+   "shot": "S153",
+   "at": "f:12001"
+  },
+  {
+   "shot": "S154",
+   "at": "f:12096"
+  },
+  {
+   "shot": "S155",
+   "at": "f:12149"
+  },
+  {
+   "shot": "S156",
+   "at": "f:12244"
+  },
+  {
+   "shot": "S157",
+   "at": "f:12330"
+  },
+  {
+   "shot": "S158",
+   "at": "f:12435"
+  },
+  {
+   "shot": "S159",
+   "at": "f:12484"
+  },
+  {
+   "shot": "S160",
+   "at": "f:12565"
+  },
+  {
+   "shot": "S161",
+   "at": "f:12662"
+  },
+  {
+   "shot": "S162",
+   "at": "f:12769"
+  },
+  {
+   "shot": "S163",
+   "at": "f:12864"
+  },
+  {
+   "shot": "S164",
+   "at": "f:12936"
+  },
+  {
+   "shot": "S165",
+   "at": "f:13011",
+   "look": "memory"
+  },
+  {
+   "shot": "S166",
+   "at": "f:13073",
+   "look": "memory"
+  },
+  {
+   "shot": "S167",
+   "at": "f:13180",
+   "look": "memory"
+  },
+  {
+   "shot": "S168",
+   "at": "f:13227",
+   "look": "memory"
+  },
+  {
+   "shot": "S169",
+   "at": "f:13333",
+   "look": "memory"
+  },
+  {
+   "shot": "S170",
+   "at": "f:13408"
+  },
+  {
+   "shot": "S171",
+   "at": "f:13484"
+  },
+  {
+   "shot": "S172",
+   "at": "f:13548"
+  },
+  {
+   "shot": "S173",
+   "at": "f:13636"
+  },
+  {
+   "shot": "S174",
+   "at": "f:13731"
+  },
+  {
+   "shot": "S175",
+   "at": "f:13793"
+  },
+  {
+   "shot": "S176",
+   "at": "f:13892"
+  },
+  {
+   "shot": "S177",
+   "at": "f:13995"
+  },
+  {
+   "shot": "S178",
+   "at": "f:14058"
+  },
+  {
+   "shot": "S179",
+   "at": "f:14132"
+  },
+  {
+   "shot": "S180",
+   "at": "f:14192"
+  },
+  {
+   "shot": "S181",
+   "at": "f:14253"
+  },
+  {
+   "shot": "S182",
+   "at": "f:14321"
+  },
+  {
+   "shot": "S183",
+   "at": "f:14417"
+  },
+  {
+   "shot": "S184",
+   "at": "f:14490"
+  },
+  {
+   "shot": "S185",
+   "at": "f:14592"
+  },
+  {
+   "shot": "S186",
+   "at": "f:14699"
+  },
+  {
+   "shot": "S187",
+   "at": "f:14747"
+  },
+  {
+   "shot": "S188",
+   "at": "f:14835"
+  },
+  {
+   "shot": "S189",
+   "at": "f:14916"
+  },
+  {
+   "shot": "S190",
+   "at": "f:14997"
+  },
+  {
+   "shot": "S191",
+   "at": "f:15062"
+  },
+  {
+   "shot": "S192",
+   "at": "f:15181"
+  },
+  {
+   "shot": "S193",
+   "at": "f:15283"
+  },
+  {
+   "shot": "S194",
+   "at": "f:15376"
+  },
+  {
+   "shot": "S195",
+   "at": "f:15426"
+  },
+  {
+   "shot": "S196",
+   "at": "f:15518"
+  },
+  {
+   "shot": "S197",
+   "at": "f:15589"
+  },
+  {
+   "shot": "S198",
+   "at": "f:15642"
+  },
+  {
+   "shot": "S199",
+   "at": "f:15709"
+  },
+  {
+   "shot": "S200",
+   "at": "f:15783"
+  },
+  {
+   "shot": "S201",
+   "at": "f:15870"
+  },
+  {
+   "shot": "S202",
+   "at": "f:15943"
+  },
+  {
+   "shot": "S203",
+   "at": "f:16032"
+  },
+  {
+   "shot": "S204",
+   "at": "f:16147"
+  },
+  {
+   "shot": "S205",
+   "at": "f:16259"
+  },
+  {
+   "shot": "S206",
+   "at": "f:16357"
+  },
+  {
+   "shot": "S207",
+   "at": "f:16470"
+  },
+  {
+   "shot": "S208",
+   "at": "f:16573"
+  },
+  {
+   "shot": "S209",
+   "at": "f:16650"
+  },
+  {
+   "shot": "S210",
+   "at": "f:16708"
+  },
+  {
+   "shot": "S211",
+   "at": "f:16802"
+  },
+  {
+   "shot": "S212",
+   "at": "f:16867"
+  },
+  {
+   "shot": "S213",
+   "at": "f:16918"
+  },
+  {
+   "shot": "S214",
+   "at": "f:17031"
+  },
+  {
+   "shot": "S215",
+   "at": "f:17116"
+  },
+  {
+   "shot": "S216",
+   "at": "f:17190"
+  },
+  {
+   "shot": "S217",
+   "at": "f:17248"
+  },
+  {
+   "shot": "S218",
+   "at": "f:17280"
+  },
+  {
+   "shot": "S219",
+   "at": "f:17348"
+  },
+  {
+   "shot": "S220",
+   "at": "f:17450"
+  },
+  {
+   "shot": "S221",
+   "at": "f:17523"
+  },
+  {
+   "shot": "S222",
+   "at": "f:17583"
+  },
+  {
+   "shot": "S223",
+   "at": "f:17654"
+  },
+  {
+   "shot": "S224",
+   "at": "f:17732"
+  },
+  {
+   "shot": "S225",
+   "at": "f:17824"
+  },
+  {
+   "shot": "S226",
+   "at": "f:17860"
+  },
+  {
+   "shot": "S227",
+   "at": "f:17930"
+  },
+  {
+   "shot": "S228",
+   "at": "f:17988"
+  },
+  {
+   "shot": "S229",
+   "at": "f:18054"
+  },
+  {
+   "shot": "S230",
+   "at": "f:18144"
+  },
+  {
+   "shot": "S231",
+   "at": "f:18251"
+  },
+  {
+   "shot": "S232",
+   "at": "f:18351"
+  },
+  {
+   "shot": "S233",
+   "at": "f:18431"
+  },
+  {
+   "shot": "S234",
+   "at": "f:18483"
+  },
+  {
+   "shot": "S235",
+   "at": "f:18553"
+  },
+  {
+   "shot": "S236",
+   "at": "f:18610"
+  },
+  {
+   "shot": "S237",
+   "at": "f:18675"
+  },
+  {
+   "shot": "S238",
+   "at": "f:18747"
+  },
+  {
+   "shot": "S239",
+   "at": "f:18849"
+  },
+  {
+   "shot": "S240",
+   "at": "f:18945"
+  },
+  {
+   "shot": "S241",
+   "at": "f:19014"
+  },
+  {
+   "shot": "S242",
+   "at": "f:19077"
+  }
+ ],
+ "fx": [
+  {
+   "at": "f:1618",
+   "kind": "flash",
+   "color": "#FFE9C0",
+   "o": 0.55
+  },
+  {
+   "at": "f:1692",
+   "kind": "shake",
+   "amp": 16,
+   "len": 12
+  },
+  {
+   "at": "f:1845",
+   "kind": "shake",
+   "amp": 20,
+   "len": 14
+  },
+  {
+   "at": "f:1943",
+   "kind": "flash",
+   "color": "#DCEBF9",
+   "o": 0.5
+  },
+  {
+   "at": "f:3828",
+   "kind": "flash",
+   "color": "#E6F4FF",
+   "o": 0.45
+  },
+  {
+   "at": "f:5323",
+   "kind": "shake",
+   "amp": 10,
+   "len": 12
+  },
+  {
+   "at": "f:5457",
+   "kind": "shake",
+   "amp": 16,
+   "len": 16
+  },
+  {
+   "at": "f:14618",
+   "kind": "shake",
+   "amp": 5,
+   "len": 8
+  },
+  {
+   "at": "f:17735",
+   "kind": "flash",
+   "color": "#FFF3C8",
+   "o": 0.4
+  },
+  {
+   "at": "f:17825",
+   "kind": "flash",
+   "color": "#FFF3C8",
+   "o": 0.45
+  },
+  {
+   "at": "f:17896",
+   "kind": "flash",
+   "color": "#FFF3C8",
+   "o": 0.5
+  },
+  {
+   "at": "f:18487",
+   "kind": "shake",
+   "amp": 12,
+   "len": 10
+  },
+  {
+   "at": "f:18612",
+   "kind": "flash",
+   "color": "#EAF6FF",
+   "o": 0.6
+  },
+  {
+   "at": "f:19020",
+   "kind": "flash",
+   "color": "#EAF6FF",
+   "o": 0.55
+  }
+ ],
+ "sound": {
+  "clips": {
+   "title_boom": [
+    "deep cinematic title boom with a cold sub drop and dark tail, short",
+    2
+   ],
+   "glass_shatter": [
+    "car side window glass smashing and shattering into pieces, crash, short",
+    1
+   ],
+   "ice_crack": [
+    "sharp loud crack of packed snow and ice splitting, short",
+    1
+   ],
+   "fall_whoosh": [
+    "long falling rush of air as a car drops off the road, whoosh",
+    1
+   ],
+   "land_thud": [
+    "heavy thud of a car slamming into deep snow, short impact",
+    1
+   ],
+   "tumble_crash": [
+    "car tumbling and crashing down into a ditch, crunching roll, cartoon",
+    1
+   ],
+   "drone_hit": [
+    "dark cinematic low drone hit, ominous, ringing tail, 3 seconds",
+    3
+   ],
+   "sparkle": [
+    "magical bright sparkle shimmer, short, cartoon",
+    1
+   ],
+   "pop": [
+    "soft cartoon pop, short",
+    1
+   ],
+   "big_step": [
+    "heavy boot step on snow, thump, short",
+    1
+   ],
+   "paper_land": [
+    "paper sheet unfolding and rustling, short",
+    1
+   ],
+   "gasp": [
+    "short sharp startled gasp of breath, cartoon",
+    1
+   ],
+   "laugh": [
+    "warm family laughter around a dinner table, short, cartoon",
+    2
+   ],
+   "clink": [
+    "ceramic mug clinking softly on a kitchen table, short",
+    1
+   ],
+   "ding": [
+    "soft small bell ding, bright, short",
+    1
+   ],
+   "power_down": [
+    "electronic device powering down, screen dying with a falling tone, short",
+    2
+   ],
+   "roof_wind": [
+    "wind and snow pressing on a car roof, low rushing pressure, loopable ambience",
+    7
+   ],
+   "room_tone": [
+    "quiet indoor room tone, soft air, loopable ambience",
+    12
+   ],
+   "steam": [
+    "soft warm kitchen simmer and faint murmur, short room bed",
+    1
+   ],
+   "wind_storm": [
+    "howling blizzard wind on a mountain road at night, gusting hard with blowing snow, deep low roar, no voices",
+    48
+   ],
+   "cab_heater": [
+    "car cabin heater fan humming warmly with a soft engine idle underneath, steady cosy road noise, no voices",
+    48
+   ],
+   "kitchen_warm": [
+    "cosy family kitchen room tone in the early morning, soft fridge hum, faint sizzling pan, calm and warm, no voices",
+    22
+   ],
+   "cold_pocket": [
+    "deep muffled quiet inside a snow cavity, low hollow cold air tone, faint ice creaks and settling snow, dark and still, no voices",
+    48
+   ],
+   "morning_air": [
+    "clear cold morning breeze over a snowy mountain pass, light airy wind, gentle and open, no voices",
+    48
+   ],
+   "forest_air": [
+    "light wind moving through snowy pine trees, soft swaying branch hiss, calm winter forest, no voices",
+    48
+   ],
+   "plow_engine": [
+    "heavy diesel snowplow truck engine rumbling and grinding through deep snow, metal blade scraping, passing from a distance, no voices",
+    14
+   ],
+   "radio_static": [
+    "handheld two-way radio static hiss and crackle, squelch noise, no voices",
+    3
+   ],
+   "wind_gust": [
+    "sudden cold wind gust whooshing past, rising and falling swirl",
+    2
+   ],
+   "snow_slide": [
+    "heavy snow avalanche sliding and rumbling down a slope, low thunderous hiss of moving powder, cartoon",
+    4
+   ],
+   "snow_burst": [
+    "soft heavy thud of snow caving in, muffled whump with powder spray",
+    2
+   ],
+   "snow_pour": [
+    "granular snow pouring and pattering down, loose powder sliding in fine grains",
+    3
+   ],
+   "thud_soft": [
+    "soft muffled body thud landing in deep snow",
+    1
+   ],
+   "metal_creak": [
+    "heavy car roof metal groaning and creaking under pressure, slow low metallic strain, cartoon",
+    2
+   ],
+   "metal_bang": [
+    "sharp metal tool banging hard on a car roof, resonant clang with rattle, short",
+    1
+   ],
+   "plastic_snap": [
+    "sharp plastic bracket snapping off with a brittle crack and small clatter",
+    1
+   ],
+   "ice_chip": [
+    "metal blade chipping hard packed ice, short sharp tink and crumble",
+    1
+   ],
+   "ice_crunch": [
+    "hard crusted snow crunching and breaking apart under a boot, crisp",
+    1
+   ],
+   "snow_step": [
+    "boot stepping in fresh snow, crisp crunch, short",
+    1
+   ],
+   "shovel_dig": [
+    "shovel plunging into packed snow and tossing it aside, scrape and soft spray",
+    1
+   ],
+   "pole_punch": [
+    "metal pole stabbing hard through packed snow and ice, sharp impact and powder burst",
+    1
+   ],
+   "glove_rustle": [
+    "stiff wet jacket cloth and leather glove rustling as fingers pull, short",
+    1
+   ],
+   "door_thump": [
+    "shoulder thumping hard against a stuck car door from inside, dull hollow boom with rattle",
+    1
+   ],
+   "phone_tap": [
+    "smartphone touchscreen tap click, short and soft",
+    1
+   ],
+   "phone_dial": [
+    "three quick touch-tone keypad beeps of a phone being dialled, cartoon",
+    1
+   ],
+   "battery_beep": [
+    "low battery warning double beep from a smartphone, small and tinny",
+    1
+   ],
+   "dog_bark": [
+    "two sharp close dog barks, search-and-rescue dog alerting, cartoon",
+    1
+   ],
+   "radio_on": [
+    "walkie-talkie radio button click with a burst of static squelch, short",
+    1
+   ],
+   "wheeze": [
+    "weak thin wheeze of breath, dry raspy exhale, short and quiet",
+    2
+   ],
+   "bike_bell": [
+    "bicycle bell ringing twice, bright cheery ding-ding, cartoon",
+    1
+   ],
+   "flash_chime": [
+    "bright magical mirror reflection flash, shimmering glassy chime sparkle, cartoon",
+    1
+   ],
+   "mirror_shine": [
+    "soft glassy twinkle and rising shimmer of sunlight catching a mirror, magical",
+    2
+   ],
+   "drip": [
+    "single icy water drop falling and plinking on fabric, short, cartoon",
+    1
+   ],
+   "whoosh_cut": [
+    "short soft airy whoosh transition, quick swish, cartoon",
+    1
+   ],
+   "heartbeat": [
+    "slow strong heartbeat, lub-dub, deep low thumps, close and muffled",
+    1
+   ],
+   "zipper": [
+    "coat zipper pulling down quickly, metallic zip, short",
+    1
+   ],
+   "car_horn": [
+    "short distant car horn honk, single, cartoon",
+    1
+   ],
+   "scarf_pull": [
+    "thick scarf and coat fabric yanked quickly, soft whoosh of cloth",
+    1
+   ],
+   "score": [
+    "cold cinematic ambient score for a survival story, slow pads, soft piano, pulsing tension, warm family theme, hopeful finale, no voices",
+    639
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "wind_storm",
+    0.15,
+    "onset",
+    "S8"
+   ],
+   [
+    "S1+5",
+    "wind_gust",
+    0.224,
+    "peak"
+   ],
+   [
+    "S2",
+    "cab_heater",
+    0.052,
+    "onset",
+    "S8"
+   ],
+   [
+    "S4",
+    "whoosh_cut",
+    0.132,
+    "peak"
+   ],
+   [
+    "S4+22",
+    "whoosh_cut",
+    0.072,
+    "peak"
+   ],
+   [
+    "S5+1",
+    "title_boom",
+    0.216,
+    "peak"
+   ],
+   [
+    "S6",
+    "wind_gust",
+    0.154,
+    "peak"
+   ],
+   [
+    "S6+20",
+    "sparkle",
+    0.112
+   ],
+   [
+    "S7",
+    "wind_gust",
+    0.14,
+    "peak"
+   ],
+   [
+    "S7+30",
+    "sparkle",
+    0.091
+   ],
+   [
+    "S8",
+    "kitchen_warm",
+    0.057,
+    "onset",
+    "S14"
+   ],
+   [
+    "S8+10",
+    "clink",
+    0.252
+   ],
+   [
+    "S8+25",
+    "clink",
+    0.198
+   ],
+   [
+    "S10+20",
+    "phone_tap",
+    0.216
+   ],
+   [
+    "S11+40",
+    "phone_tap",
+    0.198
+   ],
+   [
+    "S12",
+    "wind_gust",
+    0.105,
+    "peak"
+   ],
+   [
+    "S13",
+    "wind_gust",
+    0.126,
+    "peak"
+   ],
+   [
+    "S14",
+    "wind_storm",
+    0.135,
+    "onset",
+    "S17"
+   ],
+   [
+    "S14",
+    "wind_gust",
+    0.21,
+    "peak"
+   ],
+   [
+    "S14+30",
+    "snow_pour",
+    0.117
+   ],
+   [
+    "S15",
+    "cab_heater",
+    0.045,
+    "onset",
+    "S17"
+   ],
+   [
+    "S15+12",
+    "whoosh_cut",
+    0.18,
+    "peak"
+   ],
+   [
+    "S16",
+    "wind_gust",
+    0.168,
+    "peak"
+   ],
+   [
+    "S16+30",
+    "whoosh_cut",
+    0.144,
+    "peak"
+   ],
+   [
+    "S17",
+    "room_tone",
+    0.066,
+    "onset",
+    "S20"
+   ],
+   [
+    "S17+10",
+    "pop",
+    0.192
+   ],
+   [
+    "S18",
+    "whoosh_cut",
+    0.15,
+    "peak"
+   ],
+   [
+    "S19+5",
+    "pop",
+    0.176
+   ],
+   [
+    "S20",
+    "wind_storm",
+    0.14,
+    "onset",
+    "S28"
+   ],
+   [
+    "S20+8",
+    "whoosh_cut",
+    0.21,
+    "peak"
+   ],
+   [
+    "S20",
+    "wind_gust",
+    0.168,
+    "peak"
+   ],
+   [
+    "S21+20",
+    "whoosh_cut",
+    0.18,
+    "peak"
+   ],
+   [
+    "S22",
+    "cab_heater",
+    0.049,
+    "onset",
+    "S24"
+   ],
+   [
+    "S22+5",
+    "gasp",
+    0.425
+   ],
+   [
+    "S23+6",
+    "metal_bang",
+    0.72
+   ],
+   [
+    "S23+8",
+    "ice_crack",
+    0.51
+   ],
+   [
+    "S23+16",
+    "sparkle",
+    0.168
+   ],
+   [
+    "S24+1",
+    "fall_whoosh",
+    0.576,
+    "peak"
+   ],
+   [
+    "S24+30",
+    "gasp",
+    0.323
+   ],
+   [
+    "S25",
+    "fall_whoosh",
+    0.44,
+    "peak"
+   ],
+   [
+    "S25+10",
+    "whoosh_cut",
+    0.168,
+    "peak"
+   ],
+   [
+    "S26+2",
+    "land_thud",
+    0.442,
+    "peak"
+   ],
+   [
+    "S26+3",
+    "snow_burst",
+    0.4
+   ],
+   [
+    "S26+8",
+    "tumble_crash",
+    0.306
+   ],
+   [
+    "S27+2",
+    "snow_slide",
+    0.273,
+    "peak"
+   ],
+   [
+    "S27+50",
+    "snow_burst",
+    0.272
+   ],
+   [
+    "S27+70",
+    "thud_soft",
+    0.289
+   ],
+   [
+    "S28",
+    "wind_storm",
+    0.055,
+    "onset",
+    "S30"
+   ],
+   [
+    "S28+30",
+    "snow_pour",
+    0.117
+   ],
+   [
+    "S29+30",
+    "metal_creak",
+    0.13
+   ],
+   [
+    "S29",
+    "room_tone",
+    0.066,
+    "onset",
+    "S44"
+   ],
+   [
+    "f:2500",
+    "room_tone",
+    0.066,
+    "onset",
+    "S44"
+   ],
+   [
+    "f:2860",
+    "room_tone",
+    0.066,
+    "onset",
+    "S44"
+   ],
+   [
+    "S29",
+    "wind_storm",
+    0.035,
+    "onset",
+    "S44"
+   ],
+   [
+    "S30",
+    "wind_gust",
+    0.168,
+    "peak"
+   ],
+   [
+    "S31+10",
+    "gasp",
+    0.289
+   ],
+   [
+    "S31+20",
+    "thud_soft",
+    0.289
+   ],
+   [
+    "S32+30",
+    "ice_crack",
+    0.255
+   ],
+   [
+    "S33+20",
+    "ice_crack",
+    0.221
+   ],
+   [
+    "S33",
+    "wind_gust",
+    0.105,
+    "peak"
+   ],
+   [
+    "S34+15",
+    "glove_rustle",
+    0.272
+   ],
+   [
+    "S34+50",
+    "phone_tap",
+    0.27
+   ],
+   [
+    "S35+2",
+    "phone_tap",
+    0.198
+   ],
+   [
+    "S35+8",
+    "ding",
+    0.196
+   ],
+   [
+    "S36+5",
+    "phone_tap",
+    0.216
+   ],
+   [
+    "S36+36",
+    "battery_beep",
+    0.13
+   ],
+   [
+    "S37+10",
+    "sparkle",
+    0.126
+   ],
+   [
+    "S38+10",
+    "phone_tap",
+    0.288
+   ],
+   [
+    "S38+42",
+    "phone_dial",
+    0.18
+   ],
+   [
+    "S39+30",
+    "phone_tap",
+    0.252
+   ],
+   [
+    "S40+2",
+    "phone_dial",
+    0.156
+   ],
+   [
+    "S40+10",
+    "phone_tap",
+    0.342
+   ],
+   [
+    "S41+10",
+    "wind_gust",
+    0.238,
+    "peak"
+   ],
+   [
+    "S41+30",
+    "battery_beep",
+    0.16
+   ],
+   [
+    "S41+50",
+    "ice_crack",
+    0.204
+   ],
+   [
+    "S42+10",
+    "battery_beep",
+    0.16
+   ],
+   [
+    "S42+20",
+    "ice_crack",
+    0.238
+   ],
+   [
+    "S42+50",
+    "battery_beep",
+    0.18
+   ],
+   [
+    "S43+6",
+    "power_down",
+    0.121
+   ],
+   [
+    "S44",
+    "wind_storm",
+    0.045,
+    "onset",
+    "S51"
+   ],
+   [
+    "S44+10",
+    "wind_gust",
+    0.196,
+    "peak"
+   ],
+   [
+    "S45+20",
+    "door_thump",
+    0.496
+   ],
+   [
+    "S46+15",
+    "door_thump",
+    0.464
+   ],
+   [
+    "S46+40",
+    "ice_crunch",
+    0.21
+   ],
+   [
+    "S47",
+    "wind_gust",
+    0.14,
+    "peak"
+   ],
+   [
+    "S47+30",
+    "ice_crunch",
+    0.21
+   ],
+   [
+    "S48+10",
+    "door_thump",
+    0.528
+   ],
+   [
+    "S48+50",
+    "door_thump",
+    0.384
+   ],
+   [
+    "S49+10",
+    "heartbeat",
+    0.228
+   ],
+   [
+    "S49+34",
+    "heartbeat",
+    0.228
+   ],
+   [
+    "S50+8",
+    "heartbeat",
+    0.252
+   ],
+   [
+    "S50+35",
+    "whoosh_cut",
+    0.144,
+    "peak"
+   ],
+   [
+    "S51+28",
+    "ice_crack",
+    0.306
+   ],
+   [
+    "S51+30",
+    "glass_shatter",
+    0.63
+   ],
+   [
+    "S51+62",
+    "glass_shatter",
+    0.378
+   ],
+   [
+    "S52+2",
+    "wind_gust",
+    0.238,
+    "peak"
+   ],
+   [
+    "S52+4",
+    "snow_pour",
+    0.169
+   ],
+   [
+    "S51",
+    "wind_storm",
+    0.075,
+    "onset",
+    "S57"
+   ],
+   [
+    "S53+10",
+    "glove_rustle",
+    0.304
+   ],
+   [
+    "S53+30",
+    "snow_pour",
+    0.182
+   ],
+   [
+    "S53+50",
+    "snow_step",
+    0.256
+   ],
+   [
+    "S54+2",
+    "fall_whoosh",
+    0.256,
+    "peak"
+   ],
+   [
+    "S54+22",
+    "thud_soft",
+    0.238
+   ],
+   [
+    "S54+25",
+    "gasp",
+    0.306
+   ],
+   [
+    "S55+25",
+    "glove_rustle",
+    0.224
+   ],
+   [
+    "S56+10",
+    "metal_creak",
+    0.182
+   ],
+   [
+    "S56+35",
+    "ice_crunch",
+    0.21
+   ],
+   [
+    "S57",
+    "cold_pocket",
+    0.064,
+    "onset",
+    "S59"
+   ],
+   [
+    "S57+5",
+    "snow_pour",
+    0.221
+   ],
+   [
+    "S57+55",
+    "ice_crunch",
+    0.24
+   ],
+   [
+    "S57+75",
+    "snow_pour",
+    0.208
+   ],
+   [
+    "S58+10",
+    "ice_crunch",
+    0.36
+   ],
+   [
+    "S58+40",
+    "glove_rustle",
+    0.224
+   ],
+   [
+    "S58+60",
+    "thud_soft",
+    0.289
+   ],
+   [
+    "S59",
+    "room_tone",
+    0.066,
+    "onset",
+    "S63"
+   ],
+   [
+    "S59+8",
+    "pop",
+    0.208
+   ],
+   [
+    "S60+2",
+    "whoosh_cut",
+    0.15,
+    "peak"
+   ],
+   [
+    "S60+30",
+    "ice_crunch",
+    0.195
+   ],
+   [
+    "S61+5",
+    "pop",
+    0.192
+   ],
+   [
+    "S61+20",
+    "whoosh_cut",
+    0.12,
+    "peak"
+   ],
+   [
+    "S62+5",
+    "pop",
+    0.208
+   ],
+   [
+    "S62+30",
+    "ice_crack",
+    0.323
+   ],
+   [
+    "S62+55",
+    "ice_chip",
+    0.306
+   ],
+   [
+    "S63",
+    "wind_storm",
+    0.06,
+    "onset",
+    "S74"
+   ],
+   [
+    "S63+15",
+    "glove_rustle",
+    0.304
+   ],
+   [
+    "S63+55",
+    "metal_creak",
+    0.208
+   ],
+   [
+    "S63+70",
+    "clink",
+    0.252
+   ],
+   [
+    "S64+10",
+    "glove_rustle",
+    0.264
+   ],
+   [
+    "S64+30",
+    "clink",
+    0.342
+   ],
+   [
+    "S65+10",
+    "ice_crunch",
+    0.24
+   ],
+   [
+    "S66+20",
+    "ice_crunch",
+    0.285
+   ],
+   [
+    "S67+80",
+    "ice_crunch",
+    0.39
+   ],
+   [
+    "S67+85",
+    "snow_step",
+    0.336
+   ],
+   [
+    "S68+10",
+    "thud_soft",
+    0.357
+   ],
+   [
+    "S68+20",
+    "glove_rustle",
+    0.224
+   ],
+   [
+    "S68+40",
+    "snow_pour",
+    0.13
+   ],
+   [
+    "S69+15",
+    "metal_creak",
+    0.117
+   ],
+   [
+    "S69+50",
+    "snow_pour",
+    0.078
+   ],
+   [
+    "S70+6",
+    "ice_crack",
+    0.323
+   ],
+   [
+    "S70+25",
+    "metal_creak",
+    0.13
+   ],
+   [
+    "S70+35",
+    "snow_pour",
+    0.085
+   ],
+   [
+    "S71+1",
+    "snow_slide",
+    0.163,
+    "peak"
+   ],
+   [
+    "S71+20",
+    "snow_burst",
+    0.368
+   ],
+   [
+    "S71+30",
+    "land_thud",
+    0.323,
+    "peak"
+   ],
+   [
+    "S72+2",
+    "snow_slide",
+    0.085,
+    "peak"
+   ],
+   [
+    "S72+15",
+    "snow_burst",
+    0.192
+   ],
+   [
+    "S72+30",
+    "thud_soft",
+    0.34
+   ],
+   [
+    "S72+36",
+    "snow_pour",
+    0.156
+   ],
+   [
+    "S73+2",
+    "drone_hit",
+    0.168,
+    "peak"
+   ],
+   [
+    "S73+10",
+    "snow_pour",
+    0.137
+   ],
+   [
+    "S74",
+    "cold_pocket",
+    0.083,
+    "onset",
+    "S82"
+   ],
+   [
+    "S74+20",
+    "heartbeat",
+    0.18
+   ],
+   [
+    "S74+50",
+    "wheeze",
+    0.165
+   ],
+   [
+    "S74+70",
+    "heartbeat",
+    0.168
+   ],
+   [
+    "S74+115",
+    "heartbeat",
+    0.156
+   ],
+   [
+    "S75+10",
+    "heartbeat",
+    0.192
+   ],
+   [
+    "S75+55",
+    "heartbeat",
+    0.18
+   ],
+   [
+    "S75+80",
+    "wheeze",
+    0.18
+   ],
+   [
+    "S76",
+    "room_tone",
+    0.066,
+    "onset",
+    "S78"
+   ],
+   [
+    "S76+5",
+    "pop",
+    0.208
+   ],
+   [
+    "S76+20",
+    "whoosh_cut",
+    0.12,
+    "peak"
+   ],
+   [
+    "S77+2",
+    "whoosh_cut",
+    0.15,
+    "peak"
+   ],
+   [
+    "S77+30",
+    "ding",
+    0.154
+   ],
+   [
+    "S78+8",
+    "metal_creak",
+    0.182
+   ],
+   [
+    "S78+45",
+    "snow_pour",
+    0.156
+   ],
+   [
+    "S79+5",
+    "metal_creak",
+    0.234
+   ],
+   [
+    "S79+30",
+    "snow_pour",
+    0.169
+   ],
+   [
+    "S79+65",
+    "snow_pour",
+    0.169
+   ],
+   [
+    "S80+15",
+    "glove_rustle",
+    0.336
+   ],
+   [
+    "S80+50",
+    "paper_land",
+    0.281
+   ],
+   [
+    "S81+8",
+    "paper_land",
+    0.442
+   ],
+   [
+    "S81+40",
+    "glove_rustle",
+    0.192
+   ],
+   [
+    "S82",
+    "kitchen_warm",
+    0.053,
+    "onset",
+    "S84"
+   ],
+   [
+    "S82+2",
+    "whoosh_cut",
+    0.168,
+    "peak"
+   ],
+   [
+    "S82+25",
+    "paper_land",
+    0.281
+   ],
+   [
+    "S82+40",
+    "clink",
+    0.252
+   ],
+   [
+    "S83+5",
+    "sparkle",
+    0.14
+   ],
+   [
+    "S83+40",
+    "clink",
+    0.216
+   ],
+   [
+    "S84+1",
+    "whoosh_cut",
+    0.15,
+    "peak"
+   ],
+   [
+    "S84+10",
+    "paper_land",
+    0.281
+   ],
+   [
+    "S84+30",
+    "glove_rustle",
+    0.224
+   ],
+   [
+    "S85",
+    "kitchen_warm",
+    0.053,
+    "onset",
+    "S90"
+   ],
+   [
+    "S85+20",
+    "clink",
+    0.216
+   ],
+   [
+    "S86+35",
+    "paper_land",
+    0.238
+   ],
+   [
+    "S87+30",
+    "clink",
+    0.216
+   ],
+   [
+    "S88+25",
+    "phone_tap",
+    0.216
+   ],
+   [
+    "S88+50",
+    "ding",
+    0.196
+   ],
+   [
+    "S89+15",
+    "clink",
+    0.234
+   ],
+   [
+    "S90",
+    "cold_pocket",
+    0.08,
+    "onset",
+    "S92"
+   ],
+   [
+    "S90+15",
+    "heartbeat",
+    0.192
+   ],
+   [
+    "S90+65",
+    "heartbeat",
+    0.18
+   ],
+   [
+    "S90+100",
+    "wheeze",
+    0.165
+   ],
+   [
+    "S91+30",
+    "metal_creak",
+    0.195
+   ],
+   [
+    "S91+80",
+    "plow_engine",
+    0.08,
+    "onset",
+    "S96"
+   ],
+   [
+    "S92",
+    "wind_storm",
+    0.04,
+    "onset",
+    "S102"
+   ],
+   [
+    "S92+10",
+    "snow_pour",
+    0.143
+   ],
+   [
+    "S92+30",
+    "ice_crunch",
+    0.21
+   ],
+   [
+    "S93+15",
+    "snow_burst",
+    0.08
+   ],
+   [
+    "S93+40",
+    "snow_pour",
+    0.052
+   ],
+   [
+    "S94",
+    "cold_pocket",
+    0.042,
+    "onset",
+    "S99"
+   ],
+   [
+    "S94+15",
+    "metal_creak",
+    0.195
+   ],
+   [
+    "S94+35",
+    "snow_pour",
+    0.13
+   ],
+   [
+    "S94+50",
+    "thud_soft",
+    0.221
+   ],
+   [
+    "S95+10",
+    "scarf_pull",
+    0.104
+   ],
+   [
+    "S95+15",
+    "glove_rustle",
+    0.224
+   ],
+   [
+    "S95+55",
+    "gasp",
+    0.255
+   ],
+   [
+    "S96+3",
+    "metal_bang",
+    0.45
+   ],
+   [
+    "S97",
+    "heartbeat",
+    0.18
+   ],
+   [
+    "S98",
+    "drone_hit",
+    0.24,
+    "peak"
+   ],
+   [
+    "S99+5",
+    "plow_engine",
+    0.075,
+    "onset",
+    "S102"
+   ],
+   [
+    "S99+20",
+    "snow_pour",
+    0.156
+   ],
+   [
+    "S100+20",
+    "snow_burst",
+    0.192
+   ],
+   [
+    "S100+50",
+    "snow_pour",
+    0.143
+   ],
+   [
+    "S101+30",
+    "metal_creak",
+    0.169
+   ],
+   [
+    "S101+40",
+    "snow_pour",
+    0.13
+   ],
+   [
+    "S102",
+    "room_tone",
+    0.066,
+    "onset",
+    "S109"
+   ],
+   [
+    "S102+5",
+    "pop",
+    0.208
+   ],
+   [
+    "S102+20",
+    "whoosh_cut",
+    0.12,
+    "peak"
+   ],
+   [
+    "f:8302",
+    "room_tone",
+    0.066,
+    "onset",
+    "S109"
+   ],
+   [
+    "S103+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S104+2",
+    "whoosh_cut",
+    0.15,
+    "peak"
+   ],
+   [
+    "S104+25",
+    "sparkle",
+    0.126
+   ],
+   [
+    "S105+5",
+    "pop",
+    0.192
+   ],
+   [
+    "S105+20",
+    "whoosh_cut",
+    0.12,
+    "peak"
+   ],
+   [
+    "S106+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S107+2",
+    "whoosh_cut",
+    0.126,
+    "peak"
+   ],
+   [
+    "S107+20",
+    "snow_pour",
+    0.117
+   ],
+   [
+    "S108+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S108+40",
+    "snow_pour",
+    0.117
+   ],
+   [
+    "S109+1",
+    "metal_bang",
+    0.135
+   ],
+   [
+    "S109+10",
+    "drone_hit",
+    0.16,
+    "peak"
+   ],
+   [
+    "S110",
+    "cold_pocket",
+    0.077,
+    "onset",
+    "S111"
+   ],
+   [
+    "S110+10",
+    "heartbeat",
+    0.204
+   ],
+   [
+    "S110+50",
+    "heartbeat",
+    0.18
+   ],
+   [
+    "S111",
+    "wind_storm",
+    0.07,
+    "onset",
+    "S114"
+   ],
+   [
+    "S111+5",
+    "plow_engine",
+    0.03,
+    "onset",
+    "S114"
+   ],
+   [
+    "S112",
+    "wind_gust",
+    0.035,
+    "peak"
+   ],
+   [
+    "S113",
+    "cold_pocket",
+    0.077,
+    "onset",
+    "S114"
+   ],
+   [
+    "S113+5",
+    "drone_hit",
+    0.176,
+    "peak"
+   ],
+   [
+    "S114",
+    "morning_air",
+    0.1,
+    "onset",
+    "S116"
+   ],
+   [
+    "S114+20",
+    "sparkle",
+    0.126
+   ],
+   [
+    "S115+30",
+    "drip",
+    0.192
+   ],
+   [
+    "S115",
+    "wind_gust",
+    0.105,
+    "peak"
+   ],
+   [
+    "S116",
+    "cold_pocket",
+    0.08,
+    "onset",
+    "S125"
+   ],
+   [
+    "S116+2",
+    "whoosh_cut",
+    0.132,
+    "peak"
+   ],
+   [
+    "S116+25",
+    "drip",
+    0.224
+   ],
+   [
+    "S117+10",
+    "sparkle",
+    0.126
+   ],
+   [
+    "S117+40",
+    "drip",
+    0.192
+   ],
+   [
+    "S118+15",
+    "gasp",
+    0.323
+   ],
+   [
+    "S118+50",
+    "drip",
+    0.192
+   ],
+   [
+    "S119+8",
+    "drip",
+    0.496
+   ],
+   [
+    "S119+12",
+    "gasp",
+    0.408
+   ],
+   [
+    "S120+10",
+    "gasp",
+    0.238
+   ],
+   [
+    "S121+20",
+    "drip",
+    0.224
+   ],
+   [
+    "S121+45",
+    "drip",
+    0.192
+   ],
+   [
+    "S123+10",
+    "snow_pour",
+    0.208
+   ],
+   [
+    "S123+15",
+    "gasp",
+    0.323
+   ],
+   [
+    "S124+15",
+    "snow_pour",
+    0.156
+   ],
+   [
+    "S124+55",
+    "snow_pour",
+    0.13
+   ],
+   [
+    "S125",
+    "room_tone",
+    0.066,
+    "onset",
+    "S129"
+   ],
+   [
+    "S125+5",
+    "pop",
+    0.208
+   ],
+   [
+    "S125+2",
+    "whoosh_cut",
+    0.132,
+    "peak"
+   ],
+   [
+    "S126+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S126+20",
+    "drip",
+    0.224
+   ],
+   [
+    "S127+2",
+    "whoosh_cut",
+    0.15,
+    "peak"
+   ],
+   [
+    "S127+20",
+    "sparkle",
+    0.126
+   ],
+   [
+    "S128+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S128+40",
+    "ding",
+    0.196
+   ],
+   [
+    "S128+60",
+    "drip",
+    0.224
+   ],
+   [
+    "S129",
+    "cold_pocket",
+    0.08,
+    "onset",
+    "S139"
+   ],
+   [
+    "S129+10",
+    "heartbeat",
+    0.192
+   ],
+   [
+    "S129+55",
+    "heartbeat",
+    0.18
+   ],
+   [
+    "S129+70",
+    "drip",
+    0.192
+   ],
+   [
+    "S129+90",
+    "heartbeat",
+    0.168
+   ],
+   [
+    "S130+10",
+    "glove_rustle",
+    0.304
+   ],
+   [
+    "S130+30",
+    "metal_creak",
+    0.221
+   ],
+   [
+    "S130+45",
+    "snow_step",
+    0.272
+   ],
+   [
+    "S131+5",
+    "metal_creak",
+    0.286
+   ],
+   [
+    "S131+35",
+    "glove_rustle",
+    0.264
+   ],
+   [
+    "S131+55",
+    "ice_crunch",
+    0.247
+   ],
+   [
+    "S132+10",
+    "metal_creak",
+    0.312
+   ],
+   [
+    "S132+50",
+    "ice_crunch",
+    0.255
+   ],
+   [
+    "S133+2",
+    "metal_creak",
+    0.182
+   ],
+   [
+    "S133+15",
+    "snow_pour",
+    0.143
+   ],
+   [
+    "S133+40",
+    "ice_crack",
+    0.289
+   ],
+   [
+    "S134+2",
+    "snow_slide",
+    0.273,
+    "peak"
+   ],
+   [
+    "S134+25",
+    "snow_burst",
+    0.272
+   ],
+   [
+    "S134+40",
+    "metal_creak",
+    0.247
+   ],
+   [
+    "S135+10",
+    "snow_pour",
+    0.169
+   ],
+   [
+    "S135+30",
+    "snow_burst",
+    0.24
+   ],
+   [
+    "S135+45",
+    "gasp",
+    0.323
+   ],
+   [
+    "S136+10",
+    "metal_creak",
+    0.169
+   ],
+   [
+    "S136+45",
+    "snow_pour",
+    0.117
+   ],
+   [
+    "S137+15",
+    "ice_crack",
+    0.289
+   ],
+   [
+    "S137+35",
+    "metal_creak",
+    0.195
+   ],
+   [
+    "S137+50",
+    "heartbeat",
+    0.204
+   ],
+   [
+    "S138+5",
+    "fall_whoosh",
+    0.224,
+    "peak"
+   ],
+   [
+    "S138+25",
+    "thud_soft",
+    0.408
+   ],
+   [
+    "S138+35",
+    "snow_pour",
+    0.156
+   ],
+   [
+    "S139+10",
+    "heartbeat",
+    0.192
+   ],
+   [
+    "S139+60",
+    "heartbeat",
+    0.18
+   ],
+   [
+    "S139+90",
+    "wheeze",
+    0.165
+   ],
+   [
+    "S140",
+    "cold_pocket",
+    0.077,
+    "onset",
+    "S153"
+   ],
+   [
+    "S140+15",
+    "metal_creak",
+    0.208
+   ],
+   [
+    "S140+35",
+    "wheeze",
+    0.165
+   ],
+   [
+    "S141+8",
+    "heartbeat",
+    0.18
+   ],
+   [
+    "S141+25",
+    "wheeze",
+    0.21
+   ],
+   [
+    "S142+10",
+    "wheeze",
+    0.21
+   ],
+   [
+    "S142+25",
+    "heartbeat",
+    0.18
+   ],
+   [
+    "S143+10",
+    "heartbeat",
+    0.18
+   ],
+   [
+    "S143+40",
+    "wheeze",
+    0.195
+   ],
+   [
+    "S144+5",
+    "heartbeat",
+    0.144
+   ],
+   [
+    "S145+20",
+    "heartbeat",
+    0.168
+   ],
+   [
+    "S145+40",
+    "wheeze",
+    0.165
+   ],
+   [
+    "S146+5",
+    "whoosh_cut",
+    0.132,
+    "peak"
+   ],
+   [
+    "S147+35",
+    "snow_pour",
+    0.117
+   ],
+   [
+    "S148+20",
+    "snow_pour",
+    0.143
+   ],
+   [
+    "S148+50",
+    "ice_crunch",
+    0.135
+   ],
+   [
+    "S149+10",
+    "heartbeat",
+    0.168
+   ],
+   [
+    "S149+50",
+    "heartbeat",
+    0.144
+   ],
+   [
+    "S150+15",
+    "heartbeat",
+    0.132
+   ],
+   [
+    "S150+50",
+    "wheeze",
+    0.15
+   ],
+   [
+    "S151+20",
+    "wheeze",
+    0.18
+   ],
+   [
+    "S151+55",
+    "heartbeat",
+    0.132
+   ],
+   [
+    "S152+30",
+    "wheeze",
+    0.15
+   ],
+   [
+    "S153",
+    "room_tone",
+    0.066,
+    "onset",
+    "S155"
+   ],
+   [
+    "S153+2",
+    "whoosh_cut",
+    0.132,
+    "peak"
+   ],
+   [
+    "S153+5",
+    "pop",
+    0.208
+   ],
+   [
+    "S154+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S154+20",
+    "heartbeat",
+    0.132
+   ],
+   [
+    "S155",
+    "cold_pocket",
+    0.077,
+    "onset",
+    "S158"
+   ],
+   [
+    "S155+10",
+    "heartbeat",
+    0.132
+   ],
+   [
+    "S155+30",
+    "wheeze",
+    0.165
+   ],
+   [
+    "S156+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S156+20",
+    "drone_hit",
+    0.16,
+    "peak"
+   ],
+   [
+    "S157+2",
+    "whoosh_cut",
+    0.132,
+    "peak"
+   ],
+   [
+    "S158",
+    "room_tone",
+    0.066,
+    "onset",
+    "S163"
+   ],
+   [
+    "f:12795",
+    "room_tone",
+    0.066,
+    "onset",
+    "S163"
+   ],
+   [
+    "S158+2",
+    "whoosh_cut",
+    0.132,
+    "peak"
+   ],
+   [
+    "S158+5",
+    "pop",
+    0.208
+   ],
+   [
+    "S159+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S159+25",
+    "pop",
+    0.176
+   ],
+   [
+    "S160+2",
+    "whoosh_cut",
+    0.15,
+    "peak"
+   ],
+   [
+    "S160+20",
+    "heartbeat",
+    0.192
+   ],
+   [
+    "S160+55",
+    "heartbeat",
+    0.18
+   ],
+   [
+    "S161+15",
+    "sparkle",
+    0.126
+   ],
+   [
+    "S161+60",
+    "heartbeat",
+    0.156
+   ],
+   [
+    "S162+2",
+    "whoosh_cut",
+    0.132,
+    "peak"
+   ],
+   [
+    "S162+5",
+    "pop",
+    0.192
+   ],
+   [
+    "S162+40",
+    "heartbeat",
+    0.144
+   ],
+   [
+    "S163",
+    "cold_pocket",
+    0.07,
+    "onset",
+    "S165"
+   ],
+   [
+    "S163+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S163+40",
+    "drip",
+    0.16
+   ],
+   [
+    "S164+2",
+    "whoosh_cut",
+    0.144,
+    "peak"
+   ],
+   [
+    "S164+20",
+    "sparkle",
+    0.126
+   ],
+   [
+    "S164+35",
+    "heartbeat",
+    0.132
+   ],
+   [
+    "S165",
+    "morning_air",
+    0.075,
+    "onset",
+    "S168"
+   ],
+   [
+    "S165+2",
+    "whoosh_cut",
+    0.168,
+    "peak"
+   ],
+   [
+    "S165+25",
+    "bike_bell",
+    0.228
+   ],
+   [
+    "S166+20",
+    "bike_bell",
+    0.252
+   ],
+   [
+    "S166+70",
+    "laugh",
+    0.12
+   ],
+   [
+    "S167+5",
+    "bike_bell",
+    0.216
+   ],
+   [
+    "S167+25",
+    "laugh",
+    0.14
+   ],
+   [
+    "S168",
+    "kitchen_warm",
+    0.053,
+    "onset",
+    "S175"
+   ],
+   [
+    "S168+2",
+    "whoosh_cut",
+    0.15,
+    "peak"
+   ],
+   [
+    "S169+10",
+    "laugh",
+    0.24
+   ],
+   [
+    "S169+15",
+    "clink",
+    0.297
+   ],
+   [
+    "S169+50",
+    "clink",
+    0.252
+   ],
+   [
+    "S170+2",
+    "whoosh_cut",
+    0.15,
+    "peak"
+   ],
+   [
+    "S170+30",
+    "wind_gust",
+    0.105,
+    "peak"
+   ],
+   [
+    "S171+10",
+    "heartbeat",
+    0.144
+   ],
+   [
+    "S171",
+    "wind_gust",
+    0.098,
+    "peak"
+   ],
+   [
+    "S172+20",
+    "heartbeat",
+    0.144
+   ],
+   [
+    "S172+50",
+    "wheeze",
+    0.15
+   ],
+   [
+    "S173+10",
+    "heartbeat",
+    0.168
+   ],
+   [
+    "S173+50",
+    "wheeze",
+    0.165
+   ],
+   [
+    "S174+15",
+    "heartbeat",
+    0.156
+   ],
+   [
+    "S174+35",
+    "drip",
+    0.176
+   ],
+   [
+    "S175",
+    "cold_pocket",
+    0.077,
+    "onset",
+    "S179"
+   ],
+   [
+    "S175+10",
+    "thud_soft",
+    0.323
+   ],
+   [
+    "S175+30",
+    "glove_rustle",
+    0.224
+   ],
+   [
+    "S177+10",
+    "heartbeat",
+    0.144
+   ],
+   [
+    "S177+30",
+    "wheeze",
+    0.165
+   ],
+   [
+    "S178+8",
+    "gasp",
+    0.374
+   ],
+   [
+    "S179",
+    "morning_air",
+    0.075,
+    "onset",
+    "S186"
+   ],
+   [
+    "S179+4",
+    "dog_bark",
+    0.374
+   ],
+   [
+    "S180+8",
+    "dog_bark",
+    0.357
+   ],
+   [
+    "S181+10",
+    "radio_on",
+    0.434
+   ],
+   [
+    "S181+12",
+    "radio_static",
+    0.12,
+    "onset",
+    "S182"
+   ],
+   [
+    "S182+2",
+    "radio_static",
+    0.09,
+    "onset",
+    "S184"
+   ],
+   [
+    "S182+40",
+    "snow_step",
+    0.192
+   ],
+   [
+    "S183+10",
+    "snow_step",
+    0.224
+   ],
+   [
+    "S184+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S185+10",
+    "snow_pour",
+    0.169
+   ],
+   [
+    "S185+20",
+    "ice_crunch",
+    0.195
+   ],
+   [
+    "S185+70",
+    "dog_bark",
+    0.255
+   ],
+   [
+    "S186+10",
+    "wheeze",
+    0.315
+   ],
+   [
+    "S187+8",
+    "wheeze",
+    0.225
+   ],
+   [
+    "S187+55",
+    "wheeze",
+    0.225
+   ],
+   [
+    "S188+10",
+    "wheeze",
+    0.21
+   ],
+   [
+    "S189+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S189+40",
+    "snow_step",
+    0.208
+   ],
+   [
+    "S190+5",
+    "radio_on",
+    0.238
+   ],
+   [
+    "S190+30",
+    "snow_step",
+    0.224
+   ],
+   [
+    "S191+20",
+    "big_step",
+    0.255
+   ],
+   [
+    "S192+60",
+    "dog_bark",
+    0.204
+   ],
+   [
+    "S193+50",
+    "wheeze",
+    0.21
+   ],
+   [
+    "S194",
+    "room_tone",
+    0.066,
+    "onset",
+    "S197"
+   ],
+   [
+    "S194+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S194+5",
+    "pop",
+    0.088
+   ],
+   [
+    "S194+10",
+    "drone_hit",
+    0.096,
+    "peak"
+   ],
+   [
+    "S195+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S195+30",
+    "heartbeat",
+    0.18
+   ],
+   [
+    "S195+75",
+    "heartbeat",
+    0.156
+   ],
+   [
+    "S196+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S196+30",
+    "heartbeat",
+    0.18
+   ],
+   [
+    "S196+65",
+    "heartbeat",
+    0.192
+   ],
+   [
+    "S197",
+    "kitchen_warm",
+    0.049,
+    "onset",
+    "S201"
+   ],
+   [
+    "S197+2",
+    "whoosh_cut",
+    0.162,
+    "peak"
+   ],
+   [
+    "S197+30",
+    "wind_gust",
+    0.105,
+    "peak"
+   ],
+   [
+    "S198+20",
+    "heartbeat",
+    0.144
+   ],
+   [
+    "S199+10",
+    "wind_gust",
+    0.098,
+    "peak"
+   ],
+   [
+    "S200+20",
+    "heartbeat",
+    0.144
+   ],
+   [
+    "S200+60",
+    "heartbeat",
+    0.144
+   ],
+   [
+    "S201",
+    "cold_pocket",
+    0.077,
+    "onset",
+    "S203"
+   ],
+   [
+    "S201+5",
+    "gasp",
+    0.408
+   ],
+   [
+    "S201+20",
+    "heartbeat",
+    0.144
+   ],
+   [
+    "S201+55",
+    "heartbeat",
+    0.12
+   ],
+   [
+    "S202+5",
+    "heartbeat",
+    0.078
+   ],
+   [
+    "S202+35",
+    "heartbeat",
+    0.078
+   ],
+   [
+    "S202+65",
+    "heartbeat",
+    0.078
+   ],
+   [
+    "S203",
+    "room_tone",
+    0.066,
+    "onset",
+    "S207"
+   ],
+   [
+    "f:16392",
+    "room_tone",
+    0.066,
+    "onset",
+    "S207"
+   ],
+   [
+    "S203+2",
+    "whoosh_cut",
+    0.12,
+    "peak"
+   ],
+   [
+    "S203+5",
+    "pop",
+    0.144
+   ],
+   [
+    "S203+15",
+    "drone_hit",
+    0.16,
+    "peak"
+   ],
+   [
+    "S204+2",
+    "whoosh_cut",
+    0.18,
+    "peak"
+   ],
+   [
+    "S204+5",
+    "drone_hit",
+    0.176,
+    "peak"
+   ],
+   [
+    "S205+2",
+    "whoosh_cut",
+    0.15,
+    "peak"
+   ],
+   [
+    "S206+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S206+60",
+    "gasp",
+    0.323
+   ],
+   [
+    "S207",
+    "cold_pocket",
+    0.077,
+    "onset",
+    "S223"
+   ],
+   [
+    "S207+2",
+    "whoosh_cut",
+    0.174,
+    "peak"
+   ],
+   [
+    "S207+10",
+    "glove_rustle",
+    0.304
+   ],
+   [
+    "S207+20",
+    "gasp",
+    0.289
+   ],
+   [
+    "S207+30",
+    "snow_step",
+    0.304
+   ],
+   [
+    "S207+50",
+    "ice_crunch",
+    0.27
+   ],
+   [
+    "S208+5",
+    "heartbeat",
+    0.204
+   ],
+   [
+    "S208+30",
+    "whoosh_cut",
+    0.132,
+    "peak"
+   ],
+   [
+    "S208+40",
+    "gasp",
+    0.238
+   ],
+   [
+    "S210+20",
+    "heartbeat",
+    0.204
+   ],
+   [
+    "S210+40",
+    "whoosh_cut",
+    0.144,
+    "peak"
+   ],
+   [
+    "S211+2",
+    "whoosh_cut",
+    0.138,
+    "peak"
+   ],
+   [
+    "S211+15",
+    "ding",
+    0.168
+   ],
+   [
+    "S211+20",
+    "sparkle",
+    0.126
+   ],
+   [
+    "S212+8",
+    "sparkle",
+    0.14
+   ],
+   [
+    "S213+10",
+    "glove_rustle",
+    0.336
+   ],
+   [
+    "S213+35",
+    "ice_crunch",
+    0.285
+   ],
+   [
+    "S213+60",
+    "snow_step",
+    0.304
+   ],
+   [
+    "S213+85",
+    "ice_crunch",
+    0.255
+   ],
+   [
+    "S214+10",
+    "metal_creak",
+    0.221
+   ],
+   [
+    "S214+35",
+    "ice_crunch",
+    0.225
+   ],
+   [
+    "S214+50",
+    "glove_rustle",
+    0.264
+   ],
+   [
+    "S214+70",
+    "snow_step",
+    0.264
+   ],
+   [
+    "S215+10",
+    "metal_creak",
+    0.312
+   ],
+   [
+    "S215+15",
+    "thud_soft",
+    0.323
+   ],
+   [
+    "S215+40",
+    "gasp",
+    0.281
+   ],
+   [
+    "S216+15",
+    "clink",
+    0.342
+   ],
+   [
+    "S216+20",
+    "glove_rustle",
+    0.264
+   ],
+   [
+    "S216+40",
+    "metal_creak",
+    0.215
+   ],
+   [
+    "S217+10",
+    "plastic_snap",
+    0.589
+   ],
+   [
+    "S217+14",
+    "clink",
+    0.342
+   ],
+   [
+    "S217+35",
+    "gasp",
+    0.323
+   ],
+   [
+    "S218+15",
+    "glove_rustle",
+    0.264
+   ],
+   [
+    "S218+30",
+    "heartbeat",
+    0.18
+   ],
+   [
+    "S218+40",
+    "clink",
+    0.216
+   ],
+   [
+    "S219+10",
+    "mirror_shine",
+    0.21
+   ],
+   [
+    "S219+30",
+    "sparkle",
+    0.14
+   ],
+   [
+    "S220+8",
+    "sparkle",
+    0.224
+   ],
+   [
+    "S220+25",
+    "flash_chime",
+    0.231
+   ],
+   [
+    "S220+30",
+    "mirror_shine",
+    0.14
+   ],
+   [
+    "S221+5",
+    "mirror_shine",
+    0.165
+   ],
+   [
+    "S221+20",
+    "whoosh_cut",
+    0.132,
+    "peak"
+   ],
+   [
+    "S222+20",
+    "sparkle",
+    0.168
+   ],
+   [
+    "S222+40",
+    "mirror_shine",
+    0.165
+   ],
+   [
+    "S223",
+    "morning_air",
+    0.095,
+    "onset",
+    "S234"
+   ],
+   [
+    "S223+2",
+    "whoosh_cut",
+    0.15,
+    "peak"
+   ],
+   [
+    "S223+10",
+    "flash_chime",
+    0.294
+   ],
+   [
+    "S223+40",
+    "snow_step",
+    0.208
+   ],
+   [
+    "S224+8",
+    "flash_chime",
+    0.364
+   ],
+   [
+    "S224+10",
+    "sparkle",
+    0.182
+   ],
+   [
+    "S225+4",
+    "flash_chime",
+    0.364
+   ],
+   [
+    "S225+22",
+    "flash_chime",
+    0.364
+   ],
+   [
+    "S226+4",
+    "flash_chime",
+    0.364
+   ],
+   [
+    "S226+22",
+    "flash_chime",
+    0.364
+   ],
+   [
+    "S226+40",
+    "flash_chime",
+    0.364
+   ],
+   [
+    "S227+15",
+    "sparkle",
+    0.196
+   ],
+   [
+    "S227+40",
+    "flash_chime",
+    0.266
+   ],
+   [
+    "S228+5",
+    "gasp",
+    0.357
+   ],
+   [
+    "S228+40",
+    "snow_step",
+    0.224
+   ],
+   [
+    "S228+45",
+    "whoosh_cut",
+    0.132,
+    "peak"
+   ],
+   [
+    "S229+20",
+    "flash_chime",
+    0.266
+   ],
+   [
+    "S229+55",
+    "flash_chime",
+    0.231
+   ],
+   [
+    "S230+20",
+    "snow_step",
+    0.264
+   ],
+   [
+    "S230+55",
+    "snow_step",
+    0.24
+   ],
+   [
+    "S230+70",
+    "snow_pour",
+    0.117
+   ],
+   [
+    "S231+8",
+    "dog_bark",
+    0.493
+   ],
+   [
+    "S231+15",
+    "clink",
+    0.216
+   ],
+   [
+    "S231+25",
+    "snow_pour",
+    0.156
+   ],
+   [
+    "S231+55",
+    "dog_bark",
+    0.374
+   ],
+   [
+    "S232+5",
+    "radio_on",
+    0.364
+   ],
+   [
+    "S232+10",
+    "radio_static",
+    0.11,
+    "onset",
+    "S234"
+   ],
+   [
+    "S232+40",
+    "dog_bark",
+    0.238
+   ],
+   [
+    "S233+5",
+    "radio_static",
+    0.09,
+    "onset",
+    "S234"
+   ],
+   [
+    "S233+36",
+    "dog_bark",
+    0.289
+   ],
+   [
+    "S234",
+    "cold_pocket",
+    0.074,
+    "onset",
+    "S239"
+   ],
+   [
+    "S234+20",
+    "pole_punch",
+    0.576
+   ],
+   [
+    "S234+22",
+    "metal_bang",
+    0.432
+   ],
+   [
+    "S234+25",
+    "snow_burst",
+    0.384
+   ],
+   [
+    "S235+12",
+    "pole_punch",
+    0.432
+   ],
+   [
+    "S235+15",
+    "snow_burst",
+    0.272
+   ],
+   [
+    "S235+30",
+    "ice_chip",
+    0.216
+   ],
+   [
+    "S236+8",
+    "snow_burst",
+    0.432
+   ],
+   [
+    "S236+10",
+    "pole_punch",
+    0.486
+   ],
+   [
+    "S236+20",
+    "gasp",
+    0.442
+   ],
+   [
+    "S236+35",
+    "ice_chip",
+    0.342
+   ],
+   [
+    "S237+10",
+    "snow_pour",
+    0.247
+   ],
+   [
+    "S238+20",
+    "snow_burst",
+    0.272
+   ],
+   [
+    "S239+10",
+    "snow_burst",
+    0.368
+   ],
+   [
+    "S239+15",
+    "ice_crack",
+    0.289
+   ],
+   [
+    "S239+25",
+    "snow_pour",
+    0.273
+   ],
+   [
+    "S239+55",
+    "sparkle",
+    0.168
+   ],
+   [
+    "S239",
+    "morning_air",
+    0.095,
+    "onset"
+   ],
+   [
+    "S240+8",
+    "snow_burst",
+    0.384
+   ],
+   [
+    "S240+20",
+    "snow_pour",
+    0.215
+   ],
+   [
+    "S240+30",
+    "whoosh_cut",
+    0.132,
+    "peak"
+   ],
+   [
+    "S240+45",
+    "ice_crunch",
+    0.285
+   ],
+   [
+    "S241+8",
+    "snow_burst",
+    0.368
+   ],
+   [
+    "S241+15",
+    "snow_pour",
+    0.273
+   ],
+   [
+    "S241+25",
+    "gasp",
+    0.357
+   ],
+   [
+    "S241+35",
+    "glove_rustle",
+    0.264
+   ],
+   [
+    "S241+40",
+    "sparkle",
+    0.182
+   ],
+   [
+    "S242+10",
+    "gasp",
+    0.323
+   ],
+   [
+    "S242+20",
+    "glove_rustle",
+    0.336
+   ],
+   [
+    "S242+40",
+    "big_step",
+    0.204
+   ],
+   [
+    "S242+45",
+    "whoosh_cut",
+    0.15,
+    "peak"
+   ],
+   [
+    "S242+50",
+    "sparkle",
+    0.196
+   ]
+  ],
+  "repeats": [
+   {
+    "at": "S65+10",
+    "clip": "ice_chip",
+    "n": 6,
+    "every": 11,
+    "gain": [
+     0.378,
+     0.522
+    ],
+    "pitch": [
+     0.9,
+     1.08
+    ]
+   },
+   {
+    "at": "S66+4",
+    "clip": "ice_chip",
+    "n": 7,
+    "every": 10,
+    "gain": [
+     0.396,
+     0.54
+    ],
+    "pitch": [
+     0.92,
+     1.1
+    ]
+   },
+   {
+    "at": "S67+4",
+    "clip": "ice_chip",
+    "n": 4,
+    "every": 18,
+    "gain": [
+     0.36,
+     0.468
+    ],
+    "pitch": [
+     0.85,
+     1.0
+    ]
+   },
+   {
+    "at": "S96+4",
+    "clip": "metal_bang",
+    "n": 6,
+    "every": 14,
+    "gain": [
+     0.36,
+     0.504
+    ],
+    "pitch": [
+     0.92,
+     1.08
+    ]
+   },
+   {
+    "at": "S97+4",
+    "clip": "metal_bang",
+    "n": 3,
+    "every": 15,
+    "gain": [
+     0.378,
+     0.486
+    ],
+    "pitch": [
+     0.95,
+     1.05
+    ]
+   },
+   {
+    "at": "S98+4",
+    "clip": "metal_bang",
+    "n": 4,
+    "every": 22,
+    "gain": [
+     0.342,
+     0.45
+    ],
+    "pitch": [
+     0.9,
+     1.05
+    ]
+   },
+   {
+    "at": "S106+18",
+    "clip": "metal_bang",
+    "n": 3,
+    "every": 30,
+    "gain": [
+     0.162,
+     0.288
+    ],
+    "pitch": [
+     0.8,
+     0.9
+    ]
+   },
+   {
+    "at": "S120+6",
+    "clip": "drip",
+    "n": 5,
+    "every": 14,
+    "gain": [
+     0.192,
+     0.288
+    ],
+    "pitch": [
+     0.9,
+     1.15
+    ]
+   },
+   {
+    "at": "S122+4",
+    "clip": "drip",
+    "n": 5,
+    "every": 14,
+    "gain": [
+     0.224,
+     0.336
+    ],
+    "pitch": [
+     0.88,
+     1.1
+    ]
+   },
+   {
+    "at": "S123+4",
+    "clip": "drip",
+    "n": 4,
+    "every": 18,
+    "gain": [
+     0.192,
+     0.272
+    ],
+    "pitch": [
+     0.9,
+     1.05
+    ]
+   },
+   {
+    "at": "S176+6",
+    "clip": "glove_rustle",
+    "n": 4,
+    "every": 16,
+    "gain": [
+     0.256,
+     0.368
+    ],
+    "pitch": [
+     0.9,
+     1.05
+    ]
+   },
+   {
+    "at": "S191+4",
+    "clip": "snow_step",
+    "n": 8,
+    "every": 13,
+    "gain": [
+     0.192,
+     0.32
+    ],
+    "pitch": [
+     0.88,
+     1.08
+    ]
+   },
+   {
+    "at": "S192+4",
+    "clip": "snow_step",
+    "n": 7,
+    "every": 14,
+    "gain": [
+     0.144,
+     0.256
+    ],
+    "pitch": [
+     0.9,
+     1.05
+    ]
+   },
+   {
+    "at": "S193+4",
+    "clip": "snow_step",
+    "n": 6,
+    "every": 15,
+    "gain": [
+     0.096,
+     0.192
+    ],
+    "pitch": [
+     0.9,
+     1.05
+    ]
+   },
+   {
+    "at": "S204+10",
+    "clip": "heartbeat",
+    "n": 5,
+    "every": 18,
+    "gain": [
+     0.144,
+     0.192
+    ],
+    "pitch": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "at": "S205+2",
+    "clip": "heartbeat",
+    "n": 6,
+    "every": 12,
+    "gain": [
+     0.18,
+     0.228
+    ],
+    "pitch": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "at": "S206+2",
+    "clip": "heartbeat",
+    "n": 7,
+    "every": 11,
+    "gain": [
+     0.168,
+     0.216
+    ],
+    "pitch": [
+     1.02,
+     1.14
+    ]
+   },
+   {
+    "at": "S209+2",
+    "clip": "heartbeat",
+    "n": 4,
+    "every": 12,
+    "gain": [
+     0.18,
+     0.228
+    ],
+    "pitch": [
+     1.02,
+     1.12
+    ]
+   },
+   {
+    "at": "S237+6",
+    "clip": "shovel_dig",
+    "n": 4,
+    "every": 14,
+    "gain": [
+     0.224,
+     0.308
+    ],
+    "pitch": [
+     0.92,
+     1.08
+    ]
+   },
+   {
+    "at": "S238+4",
+    "clip": "shovel_dig",
+    "n": 7,
+    "every": 13,
+    "gain": [
+     0.224,
+     0.308
+    ],
+    "pitch": [
+     0.9,
+     1.08
+    ]
+   }
+  ],
+  "music": {
+   "clip": "score"
+  },
+  "levels": {
+   "sfx_lu": -12.5,
+   "music_lu": -17.0
+  }
+ }
+}

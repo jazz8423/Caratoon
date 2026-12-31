@@ -1,0 +1,480 @@
+{
+ "shots": {
+  "A1": {
+   "scene": "pass",
+   "p": {
+    "cap": "THE HEATER IS SET TO 72 DEGREES",
+    "hud": {
+     "title": "MONTANA",
+     "rows": [
+      [
+       "TIME",
+       "2:00 AM"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ]
+    },
+    "weather": "night",
+    "fog": 0.9,
+    "card": {
+     "at": 8,
+     "hold": 44,
+     "title": "2:00 AM",
+     "sub": "MOUNTAIN PASS \u00b7 MONTANA",
+     "size": 120
+    }
+   },
+   "vo": 0
+  },
+  "A2": {
+   "scene": "cab",
+   "p": {
+    "cap": "A HEAVY WINTER SNOWSTORM HITS THE WINDSHIELD",
+    "hud": {
+     "title": "MONTANA",
+     "rows": [
+      [
+       "TIME",
+       "2:00 AM"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ]
+    },
+    "weather": "night"
+   },
+   "vo": 48
+  },
+  "A3": {
+   "scene": "road",
+   "p": {
+    "cap": "DRIVING NORTH THROUGH A MOUNTAIN PASS",
+    "hud": {
+     "title": "MONTANA",
+     "rows": [
+      [
+       "TIME",
+       "2:00 AM"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ]
+    },
+    "weather": "night",
+    "fog": 0.8
+   },
+   "vo": 48
+  },
+  "A4": {
+   "scene": "seat",
+   "p": {
+    "cap": "ON THE PASSENGER SEAT SAT A WRAPPED BOX",
+    "hud": {
+     "title": "MONTANA",
+     "rows": [
+      [
+       "TIME",
+       "2:00 AM"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ]
+    },
+    "weather": "night"
+   },
+   "vo": 48
+  },
+  "A5": {
+   "scene": "tag",
+   "p": {
+    "cap": "A TOY TRAIN SET FOR YOUR SEVEN-YEAR-OLD SON, LEO",
+    "hud": {
+     "title": "MONTANA",
+     "rows": [
+      [
+       "TIME",
+       "2:00 AM"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ]
+    },
+    "weather": "night"
+   },
+   "vo": 48
+  },
+  "B1": {
+   "scene": "pocket",
+   "p": {
+    "cap": "IT SEEMS IMPOSSIBLE THE DRIVER MISSED THAT MUCH NOISE",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "AIR POCKET",
+       "LOW"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ],
+     "danger": true
+    },
+    "weather": "none",
+    "mode": "bang",
+    "card": {
+     "at": 4,
+     "hold": 30,
+     "title": "WHY?",
+     "sub": "SOUND IN SNOW",
+     "size": 84,
+     "y": 540,
+     "x": 410
+    }
+   },
+   "vo": 0
+  },
+  "B2": {
+   "scene": "diagram",
+   "p": {
+    "cap": "UNTIL YOU LOOK AT HOW SNOW BLOCKS SOUND",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "AIR POCKET",
+       "LOW"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ],
+     "danger": true
+    },
+    "weather": "none",
+    "mode": "cutaway"
+   },
+   "vo": 48
+  },
+  "B3": {
+   "scene": "crystals",
+   "p": {
+    "cap": "DEEP FRESH SNOW IS FULL OF MILLIONS OF TINY AIR POCKETS",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "AIR POCKET",
+       "LOW"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ],
+     "danger": true
+    },
+    "weather": "none"
+   },
+   "vo": 48
+  },
+  "B4": {
+   "scene": "diagram",
+   "p": {
+    "cap": "ONE OF THE BEST NATURAL SOUND BLOCKERS ON EARTH",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "AIR POCKET",
+       "LOW"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ],
+     "danger": true
+    },
+    "weather": "none",
+    "mode": "meter"
+   },
+   "vo": 48
+  },
+  "B5": {
+   "scene": "pocket",
+   "p": {
+    "cap": "INSTEAD OF LETTING SOUND WAVES REACH THE ROAD",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "AIR POCKET",
+       "LOW"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ],
+     "danger": true
+    },
+    "weather": "none",
+    "mode": "shout"
+   },
+   "vo": 48
+  },
+  "B6": {
+   "scene": "layers",
+   "p": {
+    "cap": "THOSE TINY AIR SPACES TRAP AND SOAK UP THE NOISE",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "AIR POCKET",
+       "LOW"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ],
+     "danger": true
+    },
+    "weather": "none"
+   },
+   "vo": 48
+  },
+  "C1": {
+   "scene": "brace",
+   "p": {
+    "cap": "BRACING YOUR SHOULDER AGAINST THE BENT METAL FRAME",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "AIR POCKET",
+       "LOW"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ],
+     "danger": true
+    },
+    "weather": "none"
+   },
+   "vo": 0
+  },
+  "C2": {
+   "scene": "mirror",
+   "p": {
+    "cap": "YOU GRAB THE CAR'S SIDE MIRROR AND SNAP IT OFF",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "AIR POCKET",
+       "LOW"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ],
+     "danger": true
+    },
+    "weather": "none"
+   },
+   "vo": 48
+  },
+  "C3": {
+   "scene": "hold",
+   "p": {
+    "cap": "HOLDING THE GLASS WITH BOTH STIFF, BRUISED HANDS",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "AIR POCKET",
+       "LOW"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ],
+     "danger": true
+    },
+    "weather": "none"
+   },
+   "vo": 48
+  },
+  "C4": {
+   "scene": "aim",
+   "p": {
+    "cap": "YOU AIM THE BRIGHT REFLECTION THROUGH THE NARROW GAP",
+    "hud": {
+     "title": "BURIED",
+     "rows": [
+      [
+       "AIR POCKET",
+       "LOW"
+      ],
+      [
+       "OUTSIDE",
+       "-14\u00b0F"
+      ]
+     ],
+     "danger": true
+    },
+    "weather": "night",
+    "card": {
+     "at": 38,
+     "hold": 34,
+     "title": "SIGNAL",
+     "sub": "THROUGH THE GAP",
+     "size": 96,
+     "y": 176
+    }
+   },
+   "vo": 48
+  },
+  "D1": {
+   "scene": "pole",
+   "p": {
+    "cap": "A LONG METAL SEARCH POLE PUNCHES THROUGH THE SNOW CEILING",
+    "hud": {
+     "title": "RESCUE",
+     "rows": [
+      [
+       "DEPTH",
+       "15 FT"
+      ],
+      [
+       "ABOVE",
+       "VOICES"
+      ]
+     ]
+    },
+    "weather": "none"
+   },
+   "vo": 0
+  },
+  "D2": {
+   "scene": "shovels",
+   "p": {
+    "cap": "RIGHT AFTER THAT YOU HEAR SHOVELS DIGGING FAST",
+    "hud": {
+     "title": "RESCUE",
+     "rows": [
+      [
+       "DEPTH",
+       "15 FT"
+      ],
+      [
+       "ABOVE",
+       "VOICES"
+      ]
+     ]
+    },
+    "weather": "none"
+   },
+   "vo": 48
+  },
+  "D3": {
+   "scene": "voice",
+   "p": {
+    "cap": "HANG ON, BUDDY \u2014 WE SEE YOU! WE'RE COMING DOWN!",
+    "hud": {
+     "title": "RESCUE",
+     "rows": [
+      [
+       "DEPTH",
+       "15 FT"
+      ],
+      [
+       "ABOVE",
+       "VOICES"
+      ]
+     ]
+    },
+    "weather": "none",
+    "card": {
+     "at": 30,
+     "hold": 40,
+     "title": "WE SEE YOU",
+     "sub": "",
+     "size": 88,
+     "y": 170
+    }
+   },
+   "vo": 48
+  },
+  "D4": {
+   "scene": "hole",
+   "p": {
+    "cap": "A HOLE BREAKS OPEN TO THE BLUE SKY",
+    "hud": {
+     "title": "RESCUE",
+     "rows": [
+      [
+       "DEPTH",
+       "15 FT"
+      ],
+      [
+       "ABOVE",
+       "VOICES"
+      ]
+     ]
+    },
+    "weather": "none"
+   },
+   "vo": 48
+  },
+  "D5": {
+   "scene": "pull",
+   "p": {
+    "cap": "TWO GLOVED HANDS PULL YOU UP OUT OF THE SNOW",
+    "hud": {
+     "title": "RESCUE",
+     "rows": [
+      [
+       "DEPTH",
+       "15 FT"
+      ],
+      [
+       "ABOVE",
+       "VOICES"
+      ]
+     ]
+    },
+    "weather": "day",
+    "card": {
+     "at": 62,
+     "hold": 44,
+     "title": "PULLED FREE",
+     "sub": "",
+     "size": 108,
+     "y": 640
+    }
+   },
+   "vo": 48
+  }
+ }
+}

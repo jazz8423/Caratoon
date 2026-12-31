@@ -1,0 +1,242 @@
+  0 S1       0-   63  2.1s | the heater is set to seventy two degrees
+  1 S2      63-  119  1.9s | while a heavy winter snowstorm hits the
+  2 S3     119-  167  1.6s | windshield outside
+  3 S4     167-  204  1.2s | you are driving north through
+  4 S5     204-  292  2.9s | a mountain pass in montana at two in the morning
+  5 S6     292-  368  2.5s | on the passenger seat sits a wrapped box
+  6 S7     368-  459  3.0s | a toy train set for your seven year old son leo
+  7 S8     459-  517  1.9s | his birthday breakfast starts at eight o clock
+  8 S9     517-  579  2.1s | sharp and you promised your wife sarah
+  9 S10    579-  696  3.9s | on the phone an hour ago that you would make it home before he woke up
+ 10 S11    696-  778  2.7s | drive slow on that pass she told you before hanging up
+ 11 S12    778-  828  1.7s | leo already has his train
+ 12 S13    828-  911  2.8s | tracks laid out on the living room rug waiting for you
+ 13 S14    911-  982  2.4s | halfway through a curve the steering wheel suddenly
+ 14 S15    982- 1055  2.4s | goes completely loose there is no
+ 15 S16   1055- 1140  2.8s | tire screech and no shake from the brakes
+ 16 S17   1140- 1246  3.5s | beneath the fresh snow sits a flat sheet of black ice where
+ 17 S18   1246- 1309  2.1s | a thin layer of water removes almost all
+ 18 S19   1309- 1380  2.4s | grip between your tires and the road
+ 19 S20   1380- 1481  3.4s | you turn the wheel left and the car keeps sliding straight ahead
+ 20 S21   1481- 1541  2.0s | no no grab the road you
+ 21 S22   1541- 1616  2.5s | think in a sudden flash of panic as the front bumper
+ 22 S23   1616- 1688  2.4s | smashes right through the metal guardrail
+ 23 S24   1688- 1799  3.7s | for two seconds your stomach drops as all four tires leave the road
+ 24 S25   1799- 1842  1.4s | edge then the car slams
+ 25 S26   1842- 1941  3.3s | nose first into the deep steep ditch below and
+ 26 S27   1941- 2053  3.7s | tons of loose snow slide down the hill to bury the whole car
+ 27 S28   2053- 2138  2.8s | everything goes quiet except for the engine cooling
+ 28 S29   2138- 2184  1.5s | down under the hood and
+ 29 S30   2184- 2270  2.9s | air leaking from a flat front tire your
+ 30 S31   2270- 2342  2.4s | chest hurts from the seatbelt and the driver s
+ 31 S32   2342- 2399  1.9s | window is cracked into a web of glass
+ 32 S33   2399- 2464  2.2s | holding back a wall of snow
+ 33 S34   2464- 2520  1.9s | you grab your phone off the floor
+ 34 S35   2520- 2585  2.2s | the screen lights up with one bar of signal
+ 35 S36   2585- 2656  2.4s | twelve percent battery and a lock screen photo
+ 36 S37   2656- 2700  1.5s | of sarah and leo
+ 37 S38   2700- 2802  3.4s | come on please work just connect you whisper in your head as
+ 38 S39   2802- 2869  2.2s | you swipe to call 911 before you
+ 39 S40   2869- 2901  1.1s | can press call
+ 40 S41   2901- 3012  3.7s | the freezing cold air drains the battery power in an instant
+ 41 S42   3012- 3113  3.4s | the charge drops straight from twelve percent to zero
+ 42 S43   3113- 3165  1.7s | and the screen goes black
+ 43 S44   3165- 3262  3.2s | the warm air inside the car leaks out fast through the cracked glass
+ 44 S45   3262- 3336  2.5s | you throw your shoulder into the driver s door and
+ 45 S46   3336- 3407  2.4s | push hard but it does not move
+ 46 S47   3407- 3506  3.3s | heavy packed snow presses tight against the outside of the car
+ 47 S48   3506- 3592  2.9s | locking every door shut like dry concrete
+ 48 S49   3592- 3650  1.9s | if i stay in this seat i freeze
+ 49 S50   3650- 3728  2.6s | you tell yourself i have to get out now
+ 50 S51   3728- 3825  3.2s | you take your metal flashlight and smash out the rest of the cracked side
+ 51 S52   3825- 3852  0.9s | window
+ 52 S53   3852- 3932  2.7s | then you crawl sideways through the opening instead of
+ 53 S54   3932- 3996  2.1s | open ground you drop into a tight
+ 54 S55   3996- 4059  2.1s | waist deep gap between the side of the car
+ 55 S56   4059- 4124  2.2s | and the steep rock wall of the ditch
+ 56 S57   4124- 4230  3.5s | loose snow pours into the gap and packs around your legs
+ 57 S58   4230- 4323  3.1s | you try to lift your right foot and it will not move
+ 58 S59   4323- 4422  3.3s | when loose snow gets packed down under weight and body heat
+ 59 S60   4422- 4524  3.4s | the snow crystals freeze together into one solid piece
+ 60 S61   4524- 4569  1.5s | soft powder turns into
+ 61 S62   4569- 4656  2.9s | a hard cement like block around your boots
+ 62 S63   4656- 4739  2.8s | you pull a folding seatbelt cutter from your coat pocket and
+ 63 S64   4739- 4835  3.2s | bend forward in the tight gap using the metal tip
+ 64 S65   4835- 4921  2.9s | you chip away at the ice crust around your ankles
+ 65 S66   4921- 5026  3.5s | move just move you repeat over and over in your mind while
+ 66 S67   5026- 5133  3.6s | breaking off hard chunks until your boots finally pull free
+ 67 S68   5133- 5232  3.3s | just as you pull your knees up onto the car s side step to rest
+ 68 S69   5232- 5321  3.0s | the shaking from your hammering travels up the rock wall
+ 69 S70   5321- 5379  1.9s | a loud crack sounds above you
+ 70 S71   5379- 5457  2.6s | a heavy wall of snow breaks loose from the hill
+ 71 S72   5457- 5513  1.9s | crashes down over the car roof
+ 72 S73   5513- 5581  2.3s | and buries your legs in total darkness
+ 73 S74   5581- 5698  3.9s | three hours pass in the dark and the cold reaches deep into your
+ 74 S75   5698- 5813  3.8s | bones your muscles lock into hard uncontrollable shakes as
+ 75 S76   5813- 5882  2.3s | early hypothermia sets in your
+ 76 S77   5882- 5996  3.8s | body burns through its stored energy just to keep your inside temperature from
+ 77 S78   5996- 6056  2.0s | dropping above you the
+ 78 S79   6056- 6157  3.4s | metal roof of the car creaks under the heavy weight of the snow
+ 79 S80   6157- 6236  2.6s | you reach into your jacket pocket and feel the paper
+ 80 S81   6236- 6311  2.5s | list you wrote with leo two days ago
+ 81 S82   6311- 6380  2.3s | pancakes bacon and opening his
+ 82 S83   6380- 6444  2.1s | train set before school in
+ 83 S84   6444- 6488  1.5s | your head you hear his excited
+ 84 S85   6488- 6577  3.0s | voice from the kitchen table dad promise you
+ 85 S86   6577- 6635  1.9s | won t miss pancakes on my birthday
+ 86 S87   6635- 6712  2.6s | your throat tightens as you picture sarah standing in
+ 87 S88   6712- 6806  3.1s | the kitchen with her coffee checking the stove clock
+ 88 S89   6806- 6855  1.6s | and wondering why your phone goes straight to voicemail i m trying sarah
+ 89 S90   6855- 6974  4.0s | you think in the dark just hold on i m trying to get home
+ 90 S91   6974- 7092  3.9s | then you feel a steady shake humming through the metal roof above your shoulder
+ 91 S92   7092- 7157  2.2s | a heavy state snowplow and patrol truck are
+ 92 S93   7157- 7244  2.9s | driving up the highway right above you you can hear their loud
+ 93 S94   7244- 7332  2.9s | engines and tire chains less than twenty feet over your head
+ 94 S95   7332- 7423  3.0s | you pull down your scarf and yell as loud as you can
+ 95 S96   7423- 7534  3.7s | slamming your metal tool against the car roof over and over right
+ 96 S97   7534- 7592  1.9s | here stop the truck
+ 97 S98   7592- 7706  3.8s | look down you scream in your head with every hit against the metal
+ 98 S99   7706- 7782  2.5s | up on the road the plow s yellow flashing lights
+ 99 S100  7782- 7872  3.0s | shine across the snowbank and the truck keeps driving at
+100 S101  7872- 7942  2.3s | twenty five miles an hour without stopping
+101 S102  7942- 8016  2.5s | it seems impossible that the driver missed that much
+102 S103  8016- 8101  2.8s | noise until you look at how snow blocks sound
+103 S104  8101- 8175  2.5s | deep fresh snow is full
+104 S105  8175- 8249  2.5s | of millions of tiny air pockets trapped between
+105 S106  8249- 8355  3.5s | ice crystals that makes it one of the best natural sound blockers
+106 S107  8355- 8442  2.9s | on earth instead of letting sound waves reach the
+107 S108  8442- 8562  4.0s | road those tiny air spaces trap and soak up the noise
+108 S109  8562- 8603  1.4s | your screams get cut down
+109 S110  8603- 8687  2.8s | to nothing before they ever reach the top
+110 S111  8687- 8752  2.2s | he didn t hear me you think as
+111 S112  8752- 8808  1.9s | the truck drives away down the mountain
+112 S113  8808- 8856  1.6s | leaving you in the dark again
+113 S114  8856- 8945  3.0s | by morning the clouds clear above the mountain and
+114 S115  8945- 9045  3.3s | weak winter sunlight warms the top of the snow pile
+115 S116  9045- 9091  1.5s | fifteen feet down a
+116 S117  9091- 9159  2.3s | thin beam of daylight suddenly shines through
+117 S118  9159- 9232  2.4s | a crack near the bent front hood of your car
+118 S119  9232- 9324  3.1s | seconds later an icy drop of water hits the back of
+119 S120  9324- 9415  3.0s | your neck then more cold water drips onto your shoulder and
+120 S121  9415- 9482  2.2s | chest heat from the morning sun is
+121 S122  9482- 9570  2.9s | melting the top layer of snow sending freezing water
+122 S123  9570- 9664  3.1s | dripping straight down through the cracks onto your clothes
+123 S124  9664- 9749  2.8s | your cotton hoodie and winter jacket soak up the cold
+124 S125  9749- 9822  2.4s | water that starts the fastest danger in winter
+125 S126  9822- 9911  3.0s | survival rapid heat loss through water
+126 S127  9911- 9995  2.8s | water pulls heat away from human skin roughly twenty five
+127 S128  9995-10110  3.8s | times faster than cold air at the exact same temperature
+128 S129 10110-10220  3.7s | your remaining body warmth starts draining out in a matter of moments
+129 S130 10220-10279  2.0s | with your teeth chattering hard
+130 S131 10279-10354  2.5s | you reach toward that narrow beam of sunlight near the hood
+131 S132 10354-10470  3.9s | and try to climb up the tilted front fender toward the crack
+132 S133 10470-10544  2.5s | the second your weight shifts onto the bent metal
+133 S134 10544-10631  2.9s | the snow ceiling above you groans and drops
+134 S135 10631-10697  2.2s | tons of wet heavy snow sag
+135 S136 10697-10802  3.5s | down by six inches the air pocket pinches tighter
+136 S137 10802-10894  3.1s | and the roof will cave in completely if you climb any higher
+137 S138 10894-10980  2.9s | you drop back down against the cold fender
+138 S139 10980-11099  4.0s | completely out of options every way out is blocked
+139 S140 11099-11162  2.1s | the plow missed you and the snow above your
+140 S141 11162-11225  2.1s | head is ready to cave in for
+141 S142 11225-11279  1.8s | the first time since the crash
+142 S143 11279-11347  2.3s | you break down inside i can t
+143 S144 11347-11384  1.2s | do this anymore
+144 S145 11384-11459  2.5s | a quiet voice gives up inside your head
+145 S146 11459-11508  1.6s | nobody knows where i am
+146 S147 11508-11574  2.2s | it s over you stop fighting and
+147 S148 11574-11657  2.8s | accept that you are never making it out of this hole
+148 S149 11657-11722  2.2s | time passes and the hard shivering
+149 S150 11722-11807  2.8s | in your arms and legs begins to slow down
+150 S151 11807-11907  3.3s | soon your body goes completely still to
+151 S152 11907-12001  3.1s | anyone who does not know how cold affects the body stopping
+152 S153 12001-12096  3.2s | shivering feels like relief in reality
+153 S154 12096-12149  1.8s | it is one of the last warning signs before
+154 S155 12149-12244  3.2s | your body shuts down completely your inside body
+155 S156 12244-12330  2.9s | temperature has dropped below ninety degrees and
+156 S157 12330-12435  3.5s | your brain no longer has the energy to make your muscles shake for heat
+157 S158 12435-12484  1.6s | inside your brain low
+158 S159 12484-12565  2.7s | oxygen makes your nerves misfire
+159 S160 12565-12662  3.2s | the tiny blood vessels in your skin fail and open up sending
+160 S161 12662-12769  3.6s | warm blood from your chest rushing out to your hands and feet
+161 S162 12769-12864  3.2s | your brain gets tricked into thinking you are overheating
+162 S163 12864-12936  2.4s | tears run down your cold cheeks as every
+163 S164 12936-13011  2.5s | good memory you have with your family hits you at once
+164 S165 13011-13073  2.1s | you remember teaching leo to ride
+165 S166 13073-13180  3.6s | his bike without training wheels in the driveway yelling look dad
+166 S167 13180-13227  1.6s | i m doing it
+167 S168 13227-13333  3.5s | you remember how he always held your thumb when walking across parking lots
+168 S169 13333-13408  2.5s | and sarah laughing at dinner last sunday saying you two are joined at the hip
+169 S170 13408-13484  2.5s | you are missing his seventh birthday and the worst
+170 S171 13484-13548  2.1s | part is knowing he will spend his whole life
+171 S172 13548-13636  2.9s | wondering why his dad never came home i m
+172 S173 13636-13731  3.2s | sorry leo you think as your eyes start to close
+173 S174 13731-13793  2.1s | i m so sorry i broke my promise
+174 S175 13793-13892  3.3s | heavy exhaustion pins you down you feel a strong
+175 S176 13892-13995  3.4s | urge to pull off your wet gloves unzip your coat
+176 S177 13995-14058  2.1s | and go to sleep right where you sit
+177 S178 14058-14132  2.5s | your stiff fingers are already pulling at your left glove
+178 S179 14132-14192  2.0s | when you hear two sharp barks from
+179 S180 14192-14253  2.0s | the top edge of the ditch above
+180 S181 14253-14321  2.3s | then a radio clicks on and a rescue worker s
+181 S182 14321-14417  3.2s | voice carries through the trees nothing on this stretch
+182 S183 14417-14490  2.4s | let s check fifty yards west before we call it
+183 S184 14490-14592  3.4s | sarah called state troopers the moment after you missed eight o clock and
+184 S185 14592-14699  3.6s | a search and rescue dog has picked up your scent near the broken guardrail
+185 S186 14699-14747  1.6s | you open your mouth to yell
+186 S187 14747-14835  2.9s | but your throat is swollen and stiff from the cold
+187 S188 14835-14916  2.7s | only a weak quiet wheeze comes out
+188 S189 14916-14997  2.7s | above the trees the handler calls out to his partner
+189 S190 14997-15062  2.2s | alright pack it up let s head west
+190 S191 15062-15181  4.0s | and the sound of boots in the snow and barking starts moving away to the west
+191 S192 15181-15283  3.4s | you have less than thirty seconds before the rescue team walks over the hill and
+192 S193 15283-15376  3.1s | disappears out of reach on paper your body
+193 S194 15376-15426  1.7s | is completely done your
+194 S195 15426-15518  3.1s | muscles are locked your body is shutting down and you
+195 S196 15518-15589  2.4s | have zero physical energy left to burn
+196 S197 15589-15642  1.8s | then you picture leo sitting by the front
+197 S198 15642-15709  2.2s | window in his pajamas staring down
+198 S199 15709-15783  2.5s | the empty driveway on his seventh birthday
+199 S200 15783-15870  2.9s | waiting for a dad who promised he would be there
+200 S201 15870-15943  2.4s | no a voice snaps inside your head
+201 S202 15943-16032  3.0s | get up he is not growing up without his dad
+202 S203 16032-16147  3.8s | you think about him growing up without you and a raw wave of love and refusal
+203 S204 16147-16259  3.7s | hits your chest that feeling triggers one final massive
+204 S205 16259-16357  3.3s | rush of emergency adrenaline straight through your body
+205 S206 16357-16470  3.8s | a father s will to get back to his kid overrides every warning signal in
+206 S207 16470-16573  3.4s | your failing body forcing a sudden burst of power into arms and
+207 S208 16573-16650  2.6s | legs that could barely move two seconds ago
+208 S209 16650-16708  1.9s | your heart pounds against your ribs and
+209 S210 16708-16802  3.1s | clear focus cuts straight through the fog in your head
+210 S211 16802-16867  2.2s | you stop wasting air trying to yell
+211 S212 16867-16918  1.7s | instead you lock your eyes onto
+212 S213 16918-17031  3.8s | the thin beam of afternoon sunlight shining down past the hood and
+213 S214 17031-17116  2.8s | pull yourself forward with everything you have left
+214 S215 17116-17190  2.5s | bracing your shoulder against the bent metal frame
+215 S216 17190-17248  1.9s | you grab the car s twisted side mirror and
+216 S217 17248-17280  1.1s | snap it off its plastic
+217 S218 17280-17348  2.3s | bracket with your body s last push
+218 S219 17348-17450  3.4s | holding the glass with both stiff bruised hands you tilt it into
+219 S220 17450-17523  2.4s | the beam of sunlight you aim the bright reflection
+220 S221 17523-17583  2.0s | straight up through the narrow gap in the snow
+221 S222 17583-17654  2.4s | toward the pine trees along the top edge
+222 S223 17654-17732  2.6s | up on the hill the rescue worker stops walking when
+223 S224 17732-17824  3.1s | a sharp flash of light hits the dark tree trunks
+224 S225 17824-17860  1.2s | it flashes once
+225 S226 17860-17930  2.3s | twice three times in a fast pattern
+226 S227 17930-17988  1.9s | that does not happen naturally
+227 S228 17988-18054  2.2s | hold on look down by the guardrail
+228 S229 18054-18144  3.0s | something s flashing through the snow he yells to his partner
+229 S230 18144-18251  3.6s | he turns around spots the broken metal guardrail fifty yards back
+230 S231 18251-18351  3.3s | and shouts into his radio while the dog pulls toward the drop off
+231 S232 18351-18431  2.7s | dispatch we have a mirror flash in the ditch
+232 S233 18431-18483  1.7s | send the shovel team right now
+233 S234 18483-18553  2.3s | seconds later a long metal search pole
+234 S235 18553-18610  1.9s | punches straight through the snow ceiling
+235 S236 18610-18675  2.2s | three inches from your face right after
+236 S237 18675-18747  2.4s | that you hear shovels digging fast into the packed
+237 S238 18747-18849  3.4s | snow overhead and a loud voice shouts through the ice
+238 S239 18849-18945  3.2s | hang on buddy we see you we re coming down
+239 S240 18945-19014  2.3s | a hole breaks open to the blue sky and two
+240 S241 19014-19077  2.1s | gloved hands reach down into the pocket to
+241 S242 19077-19147  2.3s | pull you up out of the snow

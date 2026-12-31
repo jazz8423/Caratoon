@@ -1,0 +1,404 @@
+{
+ "slug": "snow-pilot",
+ "title": "SNOW PILOT",
+ "fps": 30,
+ "total": 3048,
+ "segments": [
+  {
+   "shot": "A1",
+   "a": 0,
+   "b": 65,
+   "t0": 0,
+   "t1": 65,
+   "vo": 0,
+   "line": "the heater is set to 72 degrees"
+  },
+  {
+   "shot": "A2",
+   "a": 65,
+   "b": 217,
+   "t0": 0,
+   "t1": 152,
+   "vo": 48,
+   "line": "a heavy winter snowstorm hits the windshield"
+  },
+  {
+   "shot": "A3",
+   "a": 217,
+   "b": 390,
+   "t0": 0,
+   "t1": 173,
+   "vo": 48,
+   "line": "driving north through a mountain pass"
+  },
+  {
+   "shot": "A4",
+   "a": 390,
+   "b": 514,
+   "t0": 0,
+   "t1": 124,
+   "vo": 48,
+   "line": "on the passenger seat sat a wrapped box"
+  },
+  {
+   "shot": "A5",
+   "a": 514,
+   "b": 653,
+   "t0": 0,
+   "t1": 139,
+   "vo": 48,
+   "line": "a toy train set for your seven-year-old son, leo"
+  },
+  {
+   "shot": "B1",
+   "a": 653,
+   "b": 750,
+   "t0": 0,
+   "t1": 97,
+   "vo": 0,
+   "line": "it seems impossible the driver missed that much noise"
+  },
+  {
+   "shot": "B2",
+   "a": 750,
+   "b": 888,
+   "t0": 0,
+   "t1": 138,
+   "vo": 48,
+   "line": "until you look at how snow blocks sound"
+  },
+  {
+   "shot": "B3",
+   "a": 888,
+   "b": 1094,
+   "t0": 0,
+   "t1": 206,
+   "vo": 48,
+   "line": "deep fresh snow is full of millions of tiny air pockets"
+  },
+  {
+   "shot": "B4",
+   "a": 1094,
+   "b": 1246,
+   "t0": 0,
+   "t1": 152,
+   "vo": 48,
+   "line": "one of the best natural sound blockers on earth"
+  },
+  {
+   "shot": "B5",
+   "a": 1246,
+   "b": 1364,
+   "t0": 0,
+   "t1": 118,
+   "vo": 48,
+   "line": "instead of letting sound waves reach the road"
+  },
+  {
+   "shot": "B6",
+   "a": 1364,
+   "b": 1511,
+   "t0": 0,
+   "t1": 147,
+   "vo": 48,
+   "line": "those tiny air spaces trap and soak up the noise"
+  },
+  {
+   "shot": "C1",
+   "a": 1511,
+   "b": 1583,
+   "t0": 0,
+   "t1": 72,
+   "vo": 0,
+   "line": "bracing your shoulder against the bent metal frame"
+  },
+  {
+   "shot": "C2",
+   "a": 1583,
+   "b": 1791,
+   "t0": 0,
+   "t1": 208,
+   "vo": 48,
+   "line": "you grab the car's side mirror and snap it off"
+  },
+  {
+   "shot": "C3",
+   "a": 1791,
+   "b": 1974,
+   "t0": 0,
+   "t1": 183,
+   "vo": 48,
+   "line": "holding the glass with both stiff, bruised hands"
+  },
+  {
+   "shot": "C4",
+   "a": 1974,
+   "b": 2222,
+   "t0": 0,
+   "t1": 248,
+   "vo": 48,
+   "line": "you aim the bright reflection through the narrow gap"
+  },
+  {
+   "shot": "D1",
+   "a": 2222,
+   "b": 2397,
+   "t0": 0,
+   "t1": 175,
+   "vo": 0,
+   "line": "a long metal search pole punches through the snow ceiling"
+  },
+  {
+   "shot": "D2",
+   "a": 2397,
+   "b": 2570,
+   "t0": 0,
+   "t1": 173,
+   "vo": 48,
+   "line": "right after that you hear shovels digging fast"
+  },
+  {
+   "shot": "D3",
+   "a": 2570,
+   "b": 2776,
+   "t0": 0,
+   "t1": 206,
+   "vo": 48,
+   "line": "hang on, buddy \u2014 we see you! we're coming down!"
+  },
+  {
+   "shot": "D4",
+   "a": 2776,
+   "b": 2886,
+   "t0": 0,
+   "t1": 110,
+   "vo": 48,
+   "line": "a hole breaks open to the blue sky"
+  },
+  {
+   "shot": "D5",
+   "a": 2886,
+   "b": 3048,
+   "t0": 0,
+   "t1": 162,
+   "vo": 48,
+   "line": "two gloved hands pull you up out of the snow"
+  }
+ ],
+ "shots": [
+  {
+   "id": "A1",
+   "size": "wide",
+   "key": 35,
+   "len": 65,
+   "first": 0,
+   "line": "the heater is set to 72 degrees",
+   "note": "Night pass: the SUV pushes through the storm."
+  },
+  {
+   "id": "A2",
+   "size": "medium",
+   "key": 83,
+   "len": 152,
+   "first": 65,
+   "line": "a heavy winter snowstorm hits the windshield",
+   "note": "Cab: the storm streams past the windshield."
+  },
+  {
+   "id": "A3",
+   "size": "wide",
+   "key": 95,
+   "len": 173,
+   "first": 217,
+   "line": "driving north through a mountain pass",
+   "note": "The SUV drives north, headlights in the snow."
+  },
+  {
+   "id": "A4",
+   "size": "close",
+   "key": 68,
+   "len": 124,
+   "first": 390,
+   "line": "on the passenger seat sat a wrapped box",
+   "note": "Passenger seat: the wrapped box."
+  },
+  {
+   "id": "A5",
+   "size": "insert",
+   "key": 76,
+   "len": 139,
+   "first": 514,
+   "line": "a toy train set for your seven-year-old son, leo",
+   "note": "The gift tag: FOR LEO, seven today."
+  },
+  {
+   "id": "B1",
+   "size": "medium",
+   "key": 53,
+   "len": 97,
+   "first": 653,
+   "line": "it seems impossible the driver missed that much noise",
+   "note": "Buried cab: he hammers the roof; the driver never heard."
+  },
+  {
+   "id": "B2",
+   "size": "diagram",
+   "key": 75,
+   "len": 138,
+   "first": 750,
+   "line": "until you look at how snow blocks sound",
+   "note": "Cutaway: sound leaving the buried car."
+  },
+  {
+   "id": "B3",
+   "size": "macro",
+   "key": 113,
+   "len": 206,
+   "first": 888,
+   "line": "deep fresh snow is full of millions of tiny air pockets",
+   "note": "Macro: ice crystals and trapped air pockets."
+  },
+  {
+   "id": "B4",
+   "size": "diagram",
+   "key": 83,
+   "len": 152,
+   "first": 1094,
+   "line": "one of the best natural sound blockers on earth",
+   "note": "Meter: the wave dies in packed snow."
+  },
+  {
+   "id": "B5",
+   "size": "medium",
+   "key": 64,
+   "len": 118,
+   "first": 1246,
+   "line": "instead of letting sound waves reach the road",
+   "note": "He shouts; the sound never reaches the road."
+  },
+  {
+   "id": "B6",
+   "size": "diagram",
+   "key": 80,
+   "len": 147,
+   "first": 1364,
+   "line": "those tiny air spaces trap and soak up the noise",
+   "note": "The air spaces soak up the noise."
+  },
+  {
+   "id": "C1",
+   "size": "medium",
+   "key": 39,
+   "len": 72,
+   "first": 1511,
+   "line": "bracing your shoulder against the bent metal frame",
+   "note": "Shoulder braced against the bent frame."
+  },
+  {
+   "id": "C2",
+   "size": "close",
+   "key": 114,
+   "len": 208,
+   "first": 1583,
+   "line": "you grab the car's side mirror and snap it off",
+   "note": "He grabs the side mirror and snaps it off."
+  },
+  {
+   "id": "C3",
+   "size": "close",
+   "key": 100,
+   "len": 183,
+   "first": 1791,
+   "line": "holding the glass with both stiff, bruised hands",
+   "note": "Two bruised hands tilt the glass into the beam."
+  },
+  {
+   "id": "C4",
+   "size": "wide",
+   "key": 136,
+   "len": 248,
+   "first": 1974,
+   "line": "you aim the bright reflection through the narrow gap",
+   "note": "The reflection climbs the gap toward the pines."
+  },
+  {
+   "id": "D1",
+   "size": "close",
+   "key": 96,
+   "len": 175,
+   "first": 2222,
+   "line": "a long metal search pole punches through the snow ceiling",
+   "note": "The search pole punches through beside his face."
+  },
+  {
+   "id": "D2",
+   "size": "wide",
+   "key": 95,
+   "len": 173,
+   "first": 2397,
+   "line": "right after that you hear shovels digging fast",
+   "note": "Shovels dig fast overhead; snow rains down."
+  },
+  {
+   "id": "D3",
+   "size": "medium",
+   "key": 113,
+   "len": 206,
+   "first": 2570,
+   "line": "hang on, buddy \u2014 we see you! we're coming down!",
+   "note": "A voice through the ice: we see you."
+  },
+  {
+   "id": "D4",
+   "size": "pov",
+   "key": 60,
+   "len": 110,
+   "first": 2776,
+   "line": "a hole breaks open to the blue sky",
+   "note": "The hole breaks open to blue sky."
+  },
+  {
+   "id": "D5",
+   "size": "wide",
+   "key": 89,
+   "len": 162,
+   "first": 2886,
+   "line": "two gloved hands pull you up out of the snow",
+   "note": "Gloved hands pull him up into the light."
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#FFF0C8",
+   "o": 0.6,
+   "f": 653
+  },
+  {
+   "kind": "flash",
+   "color": "#FFF0C8",
+   "o": 0.6,
+   "f": 1511
+  },
+  {
+   "kind": "flash",
+   "color": "#FFF0C8",
+   "o": 0.6,
+   "f": 2222
+  },
+  {
+   "kind": "shake",
+   "amp": 10,
+   "len": 8,
+   "f": 2238
+  }
+ ],
+ "audio": {
+  "voice": "snow-pilot/voice.wav",
+  "sfx": "snow-pilot/sfx.wav",
+  "music": "snow-pilot/music.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.6731,
+  "musicVol": 0.1578
+ }
+}
