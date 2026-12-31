@@ -10,3 +10,11 @@ renders/
 output/
 *.mp4
 *.blend1
+
+Items Upscaled/
+*.wav
+*.mp4
+*.mov
+*.blend
+*.blend1
+*.zip
